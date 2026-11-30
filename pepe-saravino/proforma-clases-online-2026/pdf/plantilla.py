@@ -185,7 +185,7 @@ ITEM_C = fila("c",
      "Carga de alumnos y profesores actuales, capacitaci&oacute;n y un mes de soporte"],
     "120.00")
 
-NOTA = ("Forma de pago: 60% al iniciar ($432.00) y 40% a la entrega ($288.00).<br>"
+NOTA = ("Forma de pago: 70% al iniciar ($504.00) y 30% a la entrega ($216.00).<br>"
         "Desde el segundo mes: $25.00 + IVA mensuales o $250.00 + IVA anuales (servidor, base de datos, "
         "copias de seguridad y soporte). Los mensajes de WhatsApp los cobra Meta directamente "
         "(aprox. $0.01 por mensaje).<br>"
