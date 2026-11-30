@@ -3,7 +3,7 @@ session_start();
 $error = '';
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $pass = $_POST['password'] ?? '';
-    if ($pass === 'Saravino-2026') {
+    if ($pass === 'Pepe-2026') {
         $_SESSION['auth_saravino'] = true;
         header('Location: index.php');
         exit;
