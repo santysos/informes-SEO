@@ -131,3 +131,16 @@ Los 143 posts informativos tienen tráfico y autoridad; hoy se enlazan solo entr
 ## 7. Meta a medir
 Línea base 90 días: **23 registros · 6 onboarding · 9 registros orgánicos · ~0 pagos nuevos
 PayPhone.** Medición a 30-60 días tras aplicar las palancas.
+
+## 8. Revisión 2026-11-30
+- **Búsqueda:** clics/día 24,7 (sep) → 28,9 (oct) → 30,4 (nov). 90 días: 2.447 clics vs 1.260 de la base.
+- **Los 3 posts de compra del 16-sep seguían sin indexar** («desconocida para Google» / «descubierta»).
+  El 30-nov: enlaces internos desde formulario 104, comprobante de retención, servicios profesionales
+  y honorarios de contadora (commit `3a1ffac` en main) + IndexNow (192 URLs, 202). Pedir indexación
+  a mano en Search Console. Medir el 30-dic.
+- **Registros reales (tabla `companies`):** jun 2 · jul 9 · ago 12 · sep 15 · oct 12 · nov 6 (2 de ellas
+  del 27-nov, probablemente altas manuales con `create-account-prepaid.mjs`). Autorregistros de
+  noviembre: ~4, la tercera parte de octubre.
+- **GA4 perdió 3 de esos 4** (`sign_up_completed` solo registra el del 26-nov). Coincide con el arreglo
+  del 19-nov (c04389f, eventos que se perdían antes de cargar gtag). Para informes, contar altas en
+  la base, no en GA4.
