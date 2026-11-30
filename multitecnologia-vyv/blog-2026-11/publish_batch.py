@@ -34,8 +34,8 @@ REGISTRO = "https://multitecnologiavyv.com/registro-clientes-b2b/"
 PRODUCTOS = json.load(open(os.path.join(AQUI, "productos.json")))
 POR_ID = {p["id"]: p for p in PRODUCTOS}
 
-# Calendario mes 2: uno por día del 23-nov al 12-dic, a las 08:00 Ecuador (13:00 UTC)
-INICIO = dt.datetime(2026, 11, 23, 13, 0)
+# Calendario mes 2: uno por día del 1-dic al 20-dic (movido el 30-nov; antes 23-nov), a las 08:00 Ecuador (13:00 UTC)
+INICIO = dt.datetime(2026, 12, 1, 13, 0)
 DIAS = 19
 ENLACES = json.load(open(os.path.join(AQUI, "enlaces.json")))
 URLS_OK = ({p["url"].rstrip("/") for p in PRODUCTOS} | {c["url"].rstrip("/") for c in ENLACES["categorias"]}
