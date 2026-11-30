@@ -3,8 +3,8 @@ session_start();
 $error = '';
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $pass = $_POST['password'] ?? '';
-    if ($pass === 'Suenos-2026') {
-        $_SESSION['auth_suenos'] = true;
+    if ($pass === 'Saravino-2026') {
+        $_SESSION['auth_saravino'] = true;
         header('Location: index.php');
         exit;
     }
@@ -17,7 +17,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Propuesta &middot; Sueños Bilingües</title>
+<title>Propuesta &middot; Pepe Saravino</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -48,8 +48,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   <div class="caja">
     <img class="logo" src="/informes/assets/creativeweb-iso.png" alt="Creative Web">
     <p class="et">Proforma 1-2-1339</p>
-    <h1>Sueños Bilingües</h1>
-    <p class="sub">Sistema de clases en línea</p>
+    <h1>Pepe Saravino</h1>
+    <p class="sub">Sistema para clases de inglés en línea</p>
     <form method="post">
       <label for="password">Clave de acceso</label>
       <input type="password" name="password" id="password" autofocus required placeholder="Ingrese la clave">

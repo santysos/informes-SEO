@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Genera la cotizacion del sistema de clases en linea de Suenos Bilingues en el formato oficial
+Genera la cotizacion del sistema de clases en linea de Pepe Saravino en el formato oficial
 de proforma de Creative Web: una sola hoja A4, sin carta de presentación.
 """
 import os, base64
@@ -10,7 +10,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 # ─── Datos que se cambian a mano ────────────────────────────────────────────
 PROFORMA   = "1-2-1339"
-CLIENTE    = "Sueños Bilingües — Saravino"
+CLIENTE    = "Pepe Saravino — clases de inglés en línea"
 FECHA      = "30 de noviembre de 2026"
 VALIDEZ    = "30 días"
 COBERTURA  = "3 a 4 semanas"
@@ -165,7 +165,7 @@ ITEM_A = fila("a",
     "AGENDA DE CLASES EN L&Iacute;NEA Y PROFESORES",
     ["Usuario para el director y para cada profesor, con su disponibilidad semanal",
      "Horario fijo por alumno sin cruces de clases por profesor",
-     "Reprogramaci&oacute;n por el alumno con enlace personal y reglas de la academia",
+     "Reprogramaci&oacute;n por el alumno con enlace personal y reglas del director",
      "Registro de cada clase (dada, no asisti&oacute;, cancelada) y nota de clase",
      "Reporte de horas dictadas por profesor"],
     "360.00")
@@ -190,7 +190,7 @@ NOTA = ("Forma de pago: 60% al iniciar ($432.00) y 40% a la entrega ($288.00).<b
         "copias de seguridad y soporte). Los mensajes de WhatsApp los cobra Meta directamente "
         "(aprox. $0.01 por mensaje).<br>"
         "No incluye cursos grabados (fase 2), pago con tarjeta en l&iacute;nea, facturaci&oacute;n electr&oacute;nica "
-        "ni dominio ($21.99 + IVA anual si la academia no tiene uno).")
+        "ni dominio ($21.99 + IVA anual si no tiene uno).")
 
 DOCS = {
  "cotizacion": documento(

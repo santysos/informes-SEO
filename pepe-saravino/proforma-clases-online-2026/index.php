@@ -1,6 +1,6 @@
 <?php
 session_start();
-if (empty($_SESSION['auth_suenos'])) {
+if (empty($_SESSION['auth_saravino'])) {
     header('Location: login.php');
     exit;
 }
@@ -11,7 +11,7 @@ if (empty($_SESSION['auth_suenos'])) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Sistema de clases en línea &middot; Sueños Bilingües</title>
+<title>Sistema de clases en línea &middot; Pepe Saravino</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -55,10 +55,10 @@ if (empty($_SESSION['auth_suenos'])) {
 <header class="pt-14 pb-10">
   <p class="mono text-xs tracking-[.2em] uppercase text-[#2f9aa2] mb-4">Proforma 1-2-1339 &middot; 30 de noviembre de 2026</p>
   <h1 class="text-4xl md:text-5xl font-bold leading-[1.08] mb-5 text-[#263485]">
-    Clases en línea organizadas<br>para Sueños Bilingües
+    Sus clases de inglés en línea,<br>organizadas
   </h1>
   <p class="text-lg text-[#5a6a9c] max-w-2xl leading-relaxed">
-    Un sistema propio de la academia donde cada clase en vivo tiene su profesor, su horario y su
+    Un sistema propio donde cada clase en vivo tiene su profesor, su horario y su
     enlace de Google Meet; cada alumno sabe cuántas clases le quedan; y los recordatorios salen
     solos por WhatsApp.
   </p>
@@ -105,11 +105,11 @@ if (empty($_SESSION['auth_suenos'])) {
       ['Se le asigna profesor y horario fijo',
        'Por ejemplo, martes y jueves a las 18:00 con la teacher Ana. El sistema solo ofrece las horas en que ese profesor está libre: <strong>no hay forma de cruzar dos clases</strong>.'],
       ['Cada clase tiene su enlace de Meet',
-       'Se crea solo, en la cuenta de Google de la academia, y queda en el calendario del profesor y del alumno.'],
+       'Se crea solo, en su cuenta de Google, y queda en el calendario del profesor y del alumno.'],
       ['Recordatorio por WhatsApp',
        'Antes de cada clase el alumno recibe la hora y el enlace. Sin que nadie lo escriba.'],
       ['El profesor marca la clase',
-       'Dada, el alumno no se conectó, o cancelada con aviso. Con eso se descuenta la clase según las reglas de la academia.'],
+       'Dada, el alumno no se conectó, o cancelada con aviso. Con eso se descuenta la clase según las reglas que usted defina.'],
       ['Aviso de renovación',
        'Cuando al alumno le quedan dos clases, o su mensualidad está por vencer, el sistema le avisa a él y a usted.'],
     ];
@@ -131,7 +131,7 @@ if (empty($_SESSION['auth_suenos'])) {
         El recordatorio trae un enlace personal, sin usuario ni contraseña, donde el alumno ve los
         horarios libres de <strong>su</strong> profesor y elige otro. Usted define las reglas: con
         cuántas horas de anticipación se puede mover y cuántas veces al mes. Fuera de esas reglas,
-        el cambio lo hace solo la academia.
+        el cambio lo hace solo usted.
       </p>
     </div>
     <div class="md:col-span-5 card p-5 bg-[#f0f9fa]">
@@ -139,7 +139,7 @@ if (empty($_SESSION['auth_suenos'])) {
       <p class="text-sm text-[#3a4a7c] leading-relaxed">
         Hi, Daniela! Tu clase con <strong>teacher Ana</strong> es hoy a las <strong>18:00</strong>.
         Entra aquí: meet.google.com/abc-defg-hij. Te quedan <strong>5 clases</strong> de tu paquete.
-        ¿Necesitas moverla? [enlace] — Sueños Bilingües
+        ¿Necesitas moverla? [enlace]
       </p>
     </div>
   </div>
@@ -309,7 +309,7 @@ if (empty($_SESSION['auth_suenos'])) {
       <p class="disp font-semibold text-[#263485] mb-2">Lo que se paga directo a terceros</p>
       <p class="text-[#5a6a9c] text-sm leading-relaxed">
         <strong class="text-[#263485]">WhatsApp:</strong> Meta cobra cerca de un centavo de dólar
-        por cada mensaje automático, a la tarjeta de la academia. Con diez clases al día y un
+        por cada mensaje automático, a su tarjeta. Con diez clases al día y un
         recordatorio por clase son unos $3 al mes.
         <strong class="text-[#263485]">Google Meet</strong> no tiene costo para clases uno a uno.
       </p>
@@ -329,7 +329,7 @@ if (empty($_SESSION['auth_suenos'])) {
           'Todo lo descrito en las secciones 02 a 04',
           'Usuarios para usted y para cada profesor, sin límite',
           'Funciona en celular, tablet y computadora',
-          'Una dirección propia de la academia (por ejemplo, clases.sudominio.com)',
+          'Una dirección propia (por ejemplo, clases.sudominio.com)',
           'Carga de los alumnos y profesores actuales desde una lista',
           'Capacitación para usted y los profesores',
           'Un mes de soporte incluido tras la entrega',
@@ -346,7 +346,7 @@ if (empty($_SESSION['auth_suenos'])) {
           'Pago con tarjeta en línea',
           'Facturación electrónica',
           'Clases grupales de más de 60 minutos en Meet: requieren una cuenta de Google Workspace, que se paga a Google',
-          'Dominio, si la academia no tiene uno: $21,99 + IVA al año',
+          'Dominio, si no tiene uno: $21,99 + IVA al año',
         ] as $i): ?>
           <li class="flex gap-3"><span class="text-[#c3ccdf] shrink-0">·</span><span><?= $i ?></span></li>
         <?php endforeach; ?>
@@ -377,7 +377,7 @@ if (empty($_SESSION['auth_suenos'])) {
   </div>
   <p class="text-sm text-[#93a1c4] mt-5 max-w-3xl">
     Para empezar necesitamos: la lista de profesores y alumnos actuales, los planes con sus
-    precios, la cuenta de Google de la academia y el número de WhatsApp desde el que saldrán los avisos.
+    precios, su cuenta de Google y el número de WhatsApp desde el que saldrán los avisos.
   </p>
 
   <div class="card p-6 mt-8 border-l-4 border-l-[#88ccd0]">
@@ -396,10 +396,10 @@ if (empty($_SESSION['auth_suenos'])) {
   <div class="rounded-2xl bg-[#263485] text-white p-8 md:p-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
     <div>
       <h2 class="text-2xl font-semibold mb-2">¿Arrancamos?</h2>
-      <p class="text-[#b8c4ea]">En un mes la academia tiene su agenda, sus profesores y sus alumnos en un solo lugar.</p>
+      <p class="text-[#b8c4ea]">En un mes tiene su agenda, sus profesores y sus alumnos en un solo lugar.</p>
     </div>
     <div class="flex flex-wrap gap-3 shrink-0">
-      <a href="https://wa.me/593999174980?text=Hola%20Santiago%2C%20le%20escribo%20de%20Sue%C3%B1os%20Biling%C3%BCes.%20Revisamos%20la%20propuesta%20del%20sistema%20de%20clases%20en%20l%C3%ADnea."
+      <a href="https://wa.me/593999174980?text=Hola%20Santiago%2C%20soy%20Pepe%20Saravino.%20Revisamos%20la%20propuesta%20del%20sistema%20de%20clases%20en%20l%C3%ADnea."
          target="_blank"
          class="inline-flex items-center gap-2 rounded-lg bg-[#88ccd0] hover:bg-[#6fbfc4] text-[#1b2668] font-semibold px-6 py-3 transition">
         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
