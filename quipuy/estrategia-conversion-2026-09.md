@@ -156,10 +156,17 @@ Fuentes: `auth.users` + `profiles` + `companies` (solo lectura), GA4 536146659, 
 
 - **La caída empezó en octubre**, no en noviembre: 27 → 18 → 14 cuentas.
 - **La home y la marca no cayeron.** Lo que cae es el paso home → `/registro` (70 → 43) y el
-  paso cuenta → empresa: en noviembre 8 de 12 autorregistros crearon la cuenta y **no
-  completaron `/auth/completar`** (en octubre, 6 de 18).
+  paso cuenta → empresa. **Corregido:** parte de las «cuentas» eran empleados agregados a una
+  empresa ajena (ago 12, sep 4, oct 2, nov 2). Registros reales sin empresa: sep 8/23 · oct
+  4/16 · **nov 5/11** (sin contar la contadora). De los 5: 3 con Google y 2 del post de descargas.
 - **ChatGPT/IA:** nuevos usuarios 40 → 22; trajo 2 cuentas en octubre y 0 en noviembre.
 - **Intención equivocada:** 2 de los abandonos llegaron por `/blog/descargar-facturas-sri-gratis-emitidas-recibidas`
   (buscan descargar comprobantes = SRIFlow, no un facturador).
 - **Atribución rota:** 8 de 14 perfiles de noviembre tienen `acq_*` en null.
 - Los números son chicos: la diferencia oct→nov está dentro del ruido; la tendencia sep→nov no.
+
+**Ejecutado 2026-12-01** (Quipuy `d3c884b`, en main): `/auth/completar` autocompleta dirección y
+nombre comercial desde la consulta del RUC; eventos GA4 `company_form_viewed` y
+`company_form_error` (parámetro `error_code`); el callback de Google guarda `acq_*` en el perfil
+al registrarse; CTA a SRIFlow (con UTM) en el post de descargar facturas. Los abandonados no se
+contactan (decisión del usuario).
