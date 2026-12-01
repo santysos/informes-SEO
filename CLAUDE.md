@@ -316,6 +316,24 @@ Muñoz Cervantes, C.I. 1003084082, Ibarra, +593 99 108 9666. Escribir en **usted
 - **Quipuy:** `first_invoice_authorized` cuenta ~500/mes, se dispara con cada factura y no con la
   primera: revisar en el código antes de usarlo como métrica de activación.
 
+### 14. Multitecnología VYV — multitecnologiavyv.com (mayorista de tecnología, B2B)
+
+Plan SEO de 20 artículos/mes (proforma 1-2-1330). Escribir en **tú**. WhatsApp 593984072123.
+Credencial `.env` `MVYV_WP_*` (usuario admin@creativeweb.com.ec). GA4 551482124.
+Publicador: `multitecnologia-vyv/blog-2026-11/publish_batch.py` (specs JSON → HTML con tarjetas
+de productos reales, CTA medidos, FAQ con schema; `--validate`, `--dry-run`, `--solo n`).
+El sitio **descarta categorías, imagen destacada y metas al crear**: el script las guarda en una
+segunda actualización. Usar esa copia como base del mes 3.
+
+- **Mes 1 (oct-2026):** 20 posts en `blog-2026-10/`. Resultado a 16-nov: 6.969 impr., 74 clics,
+  solo 2 whatsapp_click desde posts. Títulos a revisar: pasta térmica, teclado laptop.
+- **Mes 2:** 20 posts **programados el 2026-11-30**, ids 14132-14208, uno diario del **1 al
+  20-dic a las 08:00** (`blog-2026-11/publicados.json`). 12 temas del cliente + 8 de Search
+  Console. Catálogo: solo vende Deltatech, Tiandy, Aplus y 1Hora; las comparativas con otras
+  marcas usan datos oficiales y las tarjetas de producto son solo de lo que vende VYV.
+- La Application Password anterior estaba revocada (401). Si vuelve a fallar, pedir una nueva
+  y que el usuario la guarde en `.env` desde su Terminal, no por el chat.
+
 ## Stack técnico
 
 ### Sitios WordPress de los clientes
