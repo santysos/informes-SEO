@@ -144,3 +144,22 @@ PayPhone.** Medición a 30-60 días tras aplicar las palancas.
 - **GA4 perdió 3 de esos 4** (`sign_up_completed` solo registra el del 26-nov). Coincide con el arreglo
   del 19-nov (c04389f, eventos que se perdían antes de cargar gtag). Para informes, contar altas en
   la base, no en GA4.
+
+## 9. Por qué bajaron los registros en noviembre (análisis 2026-12-01)
+Fuentes: `auth.users` + `profiles` + `companies` (solo lectura), GA4 536146659, Search Console.
+
+| Mes | Cuentas creadas | Empresas completadas | Usuarios en `/registro` (GA4) | Usuarios en `/` | Clics de marca (GSC) |
+|---|---|---|---|---|---|
+| sep | 27 | 15 | 64 | 146 | 110 |
+| oct | 18 | 12 | 70 | 146 | 237 |
+| nov | 14 (2 manuales) | 6 | 43 | 130 | 241 |
+
+- **La caída empezó en octubre**, no en noviembre: 27 → 18 → 14 cuentas.
+- **La home y la marca no cayeron.** Lo que cae es el paso home → `/registro` (70 → 43) y el
+  paso cuenta → empresa: en noviembre 8 de 12 autorregistros crearon la cuenta y **no
+  completaron `/auth/completar`** (en octubre, 6 de 18).
+- **ChatGPT/IA:** nuevos usuarios 40 → 22; trajo 2 cuentas en octubre y 0 en noviembre.
+- **Intención equivocada:** 2 de los abandonos llegaron por `/blog/descargar-facturas-sri-gratis-emitidas-recibidas`
+  (buscan descargar comprobantes = SRIFlow, no un facturador).
+- **Atribución rota:** 8 de 14 perfiles de noviembre tienen `acq_*` en null.
+- Los números son chicos: la diferencia oct→nov está dentro del ruido; la tendencia sep→nov no.
