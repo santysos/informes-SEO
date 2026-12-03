@@ -165,14 +165,14 @@ def documento(numero, filas_items, filas_tot, nota):
 # ─── Contenido de los ítems ─────────────────────────────────────────────────
 ITEMS = (
   fila("a", "PLATAFORMA DE VENTA Y VALIDACI&Oacute;N DE BOLETOS &ndash; MODELO A (POR COMISI&Oacute;N)", [
-    "P&aacute;gina de venta propia y dominio .com &middot; localidades, preventa, c&oacute;digos de descuento y cortes&iacute;as &middot; eventos sin l&iacute;mite",
-    "Pago con PayPhone a la cuenta de la productora &middot; boleto con QR &uacute;nico por correo y bot&oacute;n para WhatsApp",
+    "P&aacute;gina de venta propia y dominio .com &middot; localidades con boletos numerados, preventa, c&oacute;digos de descuento y cortes&iacute;as",
+    "Pago con PayPhone a la cuenta de la productora, reserva de 15 min &middot; QR &uacute;nico por correo y bot&oacute;n para WhatsApp &middot; base de compradores de la productora",
     "Validaci&oacute;n en el celular, porteros sin l&iacute;mite, f&iacute;sicos y online en el mismo sistema, respaldo sin internet",
     "Panel en tiempo real &middot; servidores, simulacro y acompa&ntilde;amiento el d&iacute;a del evento &middot; sin costo de desarrollo",
   ], "0.00")
   + fila("b", "CARGO POR BOLETO VENDIDO EN L&Iacute;NEA", [
-    "Lo paga el comprador como cargo por servicio &middot; sin cargo en cortes&iacute;as",
-  ], "1.50 c/u")
+    "Lo paga el comprador como cargo por servicio no reembolsable &middot; sin cargo en cortes&iacute;as",
+  ], "1.00 c/u")
   + fila("c", "VALIDACI&Oacute;N DE BOLETO F&Iacute;SICO", [
     "Solo por cada boleto f&iacute;sico que entra al evento; los que no se usan no pagan",
   ], "0.25 c/u")

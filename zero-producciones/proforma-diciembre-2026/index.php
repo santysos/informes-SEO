@@ -162,7 +162,7 @@ input[type=range]{accent-color:#d946ef;width:100%}
               <!-- 2 boleto -->
               <div class="pantalla p-5 text-sm">
                 <p class="text-xs text-slate-500">Correo recibido</p>
-                <p class="font-bold mt-1">Tu entrada · Localidad 2</p>
+                <p class="font-bold mt-1">Tu entrada · Localidad 2 · N.º 0148</p>
                 <div class="mt-4 mx-auto w-36 h-36 rounded-xl bg-[repeating-conic-gradient(#0f172a_0_25%,#fff_0_50%)] bg-[length:18px_18px] border-8 border-white shadow"></div>
                 <p class="text-center font-mono tracking-widest mt-3">K7QM-4XRT-9WP</p>
                 <p class="text-[11px] text-slate-500 text-center mt-1">Un código único por persona</p>
@@ -246,12 +246,13 @@ input[type=range]{accent-color:#d946ef;width:100%}
         <p class="text-white font-semibold text-lg mb-4">La venta</p>
         <ul class="space-y-2 text-slate-300">
           <li>✓ Página de venta propia y dominio .com el primer año</li>
-          <li>✓ Localidades, precios, preventa y códigos de descuento</li>
+          <li>✓ Localidades con boletos numerados, preventa y códigos de descuento</li>
           <li>✓ Cortesías registradas en el mismo panel</li>
-          <li>✓ Pago con PayPhone directo a tu cuenta</li>
+          <li>✓ Pago con PayPhone directo a tu cuenta, con reserva de 15 minutos mientras pagan</li>
           <li>✓ Boleto con QR por correo y botón para WhatsApp</li>
           <li>✓ Factura electrónica de cada venta con Quipuy</li>
           <li>✓ Eventos sin límite: el próximo se crea en minutos</li>
+          <li>✓ <b class="text-white">Tu base de compradores es tuya:</b> la exportas cuando quieras y nadie más la usa</li>
         </ul>
       </div>
       <div class="reveal rounded-3xl border border-slate-700/60 glass p-7" style="transition-delay:.1s">
@@ -303,7 +304,7 @@ input[type=range]{accent-color:#d946ef;width:100%}
                 <p class="text-white font-bold">$0 <span class="text-sm font-normal text-slate-400">para empezar</span></p>
               </div>
               <ul class="text-sm text-slate-400 mt-2 space-y-1">
-                <li>· <b class="text-slate-200">$1,50 + IVA por boleto vendido en línea</b>, que paga el comprador como cargo por servicio</li>
+                <li>· <b class="text-slate-200">$1 + IVA por boleto vendido en línea</b>, que paga el comprador como cargo por servicio no reembolsable</li>
                 <li>· <b class="text-slate-200">$0,25 + IVA por boleto físico que entra</b>, validado en la puerta</li>
                 <li>· Plataforma, servidores, Quipuy, simulacro y acompañamiento incluidos</li>
               </ul>
@@ -386,6 +387,7 @@ input[type=range]{accent-color:#d946ef;width:100%}
         <ul class="space-y-1.5 text-slate-400">
           <li>· El dinero de las entradas va a tu cuenta de PayPhone; las comisiones se liquidan cada semana según el panel</li>
           <li>· En el modelo A, toda la venta en línea del evento se hace por la plataforma; la tarifa por boleto queda fija por 12 meses</li>
+          <li>· Los datos de los compradores son de Zero Producciones; Creative Web solo los procesa para operar la venta</li>
           <li>· PayPhone aprueba una cuenta nueva en algunos días: conviene pedirla ya</li>
           <li>· El permiso de boletaje del Municipio de Otavalo lo tramita la productora; te damos los reportes y listados que pida</li>
           <li>· Los teléfonos de los porteros y el internet en el lugar los pone la productora</li>
@@ -447,7 +449,7 @@ function calc(){
     $('ini').textContent='$0'; $('iniIva').textContent='';
     $('iniDet').textContent='Sin desarrollo, sin servidores y sin mensualidad.';
     $('anio').textContent=fmt(0.25*fis*ev);
-    $('det').textContent='Solo los boletos físicos que entran: '+num(fis*ev)+' × $0,25. Los compradores en línea pagan el cargo por servicio de $1,50 ('+fmt(1.5*bol*ev)+' en total).';
+    $('det').textContent='Solo los boletos físicos que entran: '+num(fis*ev)+' × $0,25. Los compradores en línea pagan el cargo por servicio de $1 + IVA ('+fmt(1*bol*ev)+' en total).';
   }else{
     $('ini').textContent='$4.000'; $('iniIva').textContent=' + IVA';
     $('iniDet').textContent='60 % al empezar ($2.400) y 40 % a la entrega ($1.600).';
