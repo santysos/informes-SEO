@@ -71,7 +71,7 @@ input[type=range]{accent-color:#d946ef;width:100%}
     <img src="/informes/assets/creativeweb-blanco.png" alt="Creative Web" class="h-8 w-auto mb-8 md:hidden">
     <p class="eyebrow text-marca-400 mb-5">Propuesta para Zero Producciones &middot; Fabián Maldonado</p>
     <h1 class="text-[40px] md:text-7xl font-bold text-white leading-[1.03] tracking-tight max-w-4xl">Cero filas eternas.<br><span class="text-marca-400">Cero boletos falsos.</span></h1>
-    <p class="text-lg md:text-xl text-slate-400 mt-6 max-w-2xl">Tu propia plataforma para vender en línea y validar en la puerta, lista para el concierto del 13 de febrero en Peguche y para todos los eventos que vengan. Sin pagar nada para empezar.</p>
+    <p class="text-lg md:text-xl text-slate-400 mt-6 max-w-2xl">Tu propia plataforma para vender en línea y validar en la puerta, lista para el concierto de febrero en Peguche y para todos los eventos que vengan. Sin pagar nada para empezar.</p>
     <a href="#reto" class="inline-flex items-center gap-2 mt-10 px-7 py-4 rounded-2xl bg-gradient-to-r from-marca-700 to-marca-500 text-white font-semibold hover:brightness-110 transition">Empezar el recorrido <span aria-hidden="true">↓</span></a>
   </div>
 </header>
@@ -124,18 +124,14 @@ input[type=range]{accent-color:#d946ef;width:100%}
         </button>
         <button data-p="2" class="paso-btn shrink-0 w-64 lg:w-auto text-left rounded-2xl border border-slate-700/60 px-4 py-3.5 flex gap-3 items-start">
           <span class="num w-7 h-7 rounded-full bg-slate-800 text-slate-300 grid place-items-center text-sm font-bold shrink-0">3</span>
-          <span><span class="block text-white font-semibold">Sale su factura</span><span class="block text-sm text-slate-400">Electrónica, a nombre de Zero Producciones</span></span>
+          <span><span class="block text-white font-semibold">La imprenta recibe sus códigos</span><span class="block text-sm text-slate-400">Para los boletos físicos</span></span>
         </button>
         <button data-p="3" class="paso-btn shrink-0 w-64 lg:w-auto text-left rounded-2xl border border-slate-700/60 px-4 py-3.5 flex gap-3 items-start">
           <span class="num w-7 h-7 rounded-full bg-slate-800 text-slate-300 grid place-items-center text-sm font-bold shrink-0">4</span>
-          <span><span class="block text-white font-semibold">La imprenta recibe sus códigos</span><span class="block text-sm text-slate-400">Para los boletos físicos</span></span>
+          <span><span class="block text-white font-semibold">El portero escanea</span><span class="block text-sm text-slate-400">Verde, rojo o amarillo en un segundo</span></span>
         </button>
         <button data-p="4" class="paso-btn shrink-0 w-64 lg:w-auto text-left rounded-2xl border border-slate-700/60 px-4 py-3.5 flex gap-3 items-start">
           <span class="num w-7 h-7 rounded-full bg-slate-800 text-slate-300 grid place-items-center text-sm font-bold shrink-0">5</span>
-          <span><span class="block text-white font-semibold">El portero escanea</span><span class="block text-sm text-slate-400">Verde, rojo o amarillo en un segundo</span></span>
-        </button>
-        <button data-p="5" class="paso-btn shrink-0 w-64 lg:w-auto text-left rounded-2xl border border-slate-700/60 px-4 py-3.5 flex gap-3 items-start">
-          <span class="num w-7 h-7 rounded-full bg-slate-800 text-slate-300 grid place-items-center text-sm font-bold shrink-0">6</span>
           <span><span class="block text-white font-semibold">Tú ves todo en vivo</span><span class="block text-sm text-slate-400">Ventas, entradas y reportes</span></span>
         </button>
       </div>
@@ -148,7 +144,7 @@ input[type=range]{accent-color:#d946ef;width:100%}
               <!-- 1 compra -->
               <div class="pantalla on p-5 text-sm">
                 <p class="text-[11px] font-bold tracking-widest text-fuchsia-600">CONCIERTO · PEGUCHE</p>
-                <p class="font-bold text-lg mt-1">13 de febrero de 2027</p>
+                <p class="font-bold text-lg mt-1">Febrero de 2027</p>
                 <div class="mt-4 space-y-2">
                   <div class="rounded-xl border p-3 flex justify-between"><span>General</span><span class="text-slate-500">$ —</span></div>
                   <div class="rounded-xl border-2 border-fuchsia-500 bg-fuchsia-50 p-3 flex justify-between font-semibold"><span>Localidad 2 · x2</span><span>$ —</span></div>
@@ -168,19 +164,6 @@ input[type=range]{accent-color:#d946ef;width:100%}
                 <p class="text-[11px] text-slate-500 text-center mt-1">Un código único por persona</p>
                 <div class="mt-4 rounded-xl bg-emerald-500 text-white text-center py-2.5 text-xs font-semibold">Enviar por WhatsApp</div>
                 <p class="text-[10px] text-slate-400 text-center mt-2">Tu equipo lo envía desde WhatsApp Web con un clic</p>
-              </div>
-
-              <!-- 3 factura -->
-              <div class="pantalla p-5 text-sm">
-                <p class="text-xs text-slate-500">Factura electrónica</p>
-                <p class="font-bold mt-1">ZERO PRODUCCIONES</p>
-                <div class="mt-3 rounded-xl border p-3 text-xs space-y-1.5">
-                  <div class="flex justify-between"><span>2 entradas · Localidad 2</span><span>$ —</span></div>
-                  <div class="flex justify-between"><span>Descuento preventa</span><span>– $ —</span></div>
-                  <div class="flex justify-between"><span>IVA</span><span>según el evento</span></div>
-                </div>
-                <div class="mt-4 rounded-xl bg-emerald-50 border border-emerald-200 p-3 text-xs text-emerald-700 font-semibold text-center">✓ Autorizada por el SRI</div>
-                <p class="text-[11px] text-slate-500 text-center mt-3">Llega al correo del comprador junto con su boleto</p>
               </div>
 
               <!-- 4 imprenta -->
@@ -221,7 +204,6 @@ input[type=range]{accent-color:#d946ef;width:100%}
           <div>
             <div class="pantalla on"><p class="text-2xl font-bold text-white">La venta abre cuando tú digas</p><p class="text-slate-400 mt-3">Tu página de venta con las tres localidades, la preventa con fecha de cierre y los códigos de descuento que crees. El pago lo procesa PayPhone y el dinero llega a la cuenta de Zero Producciones.</p></div>
             <div class="pantalla"><p class="text-2xl font-bold text-white">El QR llega solo al correo</p><p class="text-slate-400 mt-3">Apenas se confirma el pago, cada entrada sale con su código único. Para WhatsApp, tu equipo lo envía desde WhatsApp Web con un botón, sin copiar ni pegar.</p></div>
-            <div class="pantalla"><p class="text-2xl font-bold text-white">Facturación sin tocarla</p><p class="text-slate-400 mt-3">Cada venta se factura en el momento con Quipuy, nuestro sistema de facturación electrónica, a nombre de Zero Producciones y con la tarifa de IVA que la productora defina para cada evento.</p></div>
             <div class="pantalla"><p class="text-2xl font-bold text-white">Los físicos, con el mismo control</p><p class="text-slate-400 mt-3">Generamos los códigos de los boletos impresos y se los entregamos a tu imprenta en un archivo. Las cortesías salen del mismo panel y quedan registradas.</p></div>
             <div class="pantalla"><p class="text-2xl font-bold text-white">Un boleto, una sola entrada</p><p class="text-slate-400 mt-3">Si dos porteros escanean el mismo boleto al mismo tiempo, solo uno lo deja pasar. El otro ve en amarillo a qué hora y por qué puerta ya entró. Cada portero tiene su usuario.</p></div>
             <div class="pantalla"><p class="text-2xl font-bold text-white">El concierto, en números</p><p class="text-slate-400 mt-3">Ventas por canal y localidad mientras dura la venta, y la gente que va entrando en tiempo real la noche del evento. Al final, el reporte que necesitas para el municipio.</p></div>
@@ -250,7 +232,6 @@ input[type=range]{accent-color:#d946ef;width:100%}
           <li>✓ Cortesías registradas en el mismo panel</li>
           <li>✓ Pago con PayPhone directo a tu cuenta, con reserva de 15 minutos mientras pagan</li>
           <li>✓ Boleto con QR por correo y botón para WhatsApp</li>
-          <li>✓ Factura electrónica de cada venta con Quipuy</li>
           <li>✓ Eventos sin límite: el próximo se crea en minutos</li>
           <li>✓ <b class="text-white">Tu base de compradores es tuya:</b> la exportas cuando quieras y nadie más la usa</li>
         </ul>
@@ -275,23 +256,14 @@ input[type=range]{accent-color:#d946ef;width:100%}
     <div class="reveal max-w-3xl mb-10">
       <p class="eyebrow text-marca-400 mb-3">Arma tu plan</p>
       <h2 class="text-3xl md:text-5xl font-bold text-white leading-tight">Nosotros ganamos cuando tú vendes</h2>
-      <p class="text-lg text-slate-400 mt-5">Sin costo de desarrollo y sin mensualidad. Mueve los valores para verlo con tus números.</p>
+      <p class="text-lg text-slate-400 mt-5">En el modelo A no pagas desarrollo ni mensualidad. Mueve los valores para comparar con tus números.</p>
     </div>
 
-    <div class="reveal grid sm:grid-cols-3 gap-3 mb-8">
-      <div class="rounded-2xl border border-marca-500/30 bg-marca-500/5 px-5 py-4">
-        <p class="text-3xl font-bold text-white">$0</p>
-        <p class="text-marca-300 font-semibold text-sm mt-1">para empezar: desarrollo e infraestructura van por nuestra cuenta</p>
-      </div>
-      <div class="rounded-2xl border border-slate-700/60 glass px-5 py-4">
-        <p class="text-3xl font-bold text-white">$0</p>
-        <p class="text-marca-300 font-semibold text-sm mt-1">por cortesías y por facturar con Quipuy</p>
-      </div>
-      <div class="rounded-2xl border border-slate-700/60 glass px-5 py-4">
-        <p class="text-3xl font-bold text-white">$0</p>
-        <p class="text-marca-300 font-semibold text-sm mt-1">por boletos físicos que no se usan</p>
-      </div>
-    </div>
+    <ul class="reveal flex flex-wrap gap-x-8 gap-y-2 mb-8 text-slate-300">
+      <li><span class="text-marca-400 font-bold">$0</span> para empezar: desarrollo e infraestructura van por nuestra cuenta</li>
+      <li><span class="text-marca-400 font-bold">$0</span> por cortesías</li>
+      <li><span class="text-marca-400 font-bold">$0</span> por boletos físicos que no se usan</li>
+    </ul>
 
     <div class="grid lg:grid-cols-12 gap-6 items-start">
       <div class="lg:col-span-7 space-y-3">
@@ -306,7 +278,7 @@ input[type=range]{accent-color:#d946ef;width:100%}
               <ul class="text-sm text-slate-400 mt-2 space-y-1">
                 <li>· <b class="text-slate-200">$1 + IVA por boleto vendido en línea</b>, que paga el comprador como cargo por servicio no reembolsable</li>
                 <li>· <b class="text-slate-200">$0,25 + IVA por boleto físico que entra</b>, validado en la puerta</li>
-                <li>· Plataforma, servidores, Quipuy, simulacro y acompañamiento incluidos</li>
+                <li>· Plataforma, servidores, simulacro y acompañamiento incluidos</li>
               </ul>
             </div>
           </div>
@@ -316,14 +288,13 @@ input[type=range]{accent-color:#d946ef;width:100%}
             <input type="radio" name="modelo" value="b" class="mt-1.5 accent-fuchsia-500">
             <div class="flex-1">
               <div class="flex justify-between gap-4 flex-wrap">
-                <p class="text-white font-semibold text-lg">B · Licencia anual, sin comisión</p>
-                <p class="text-white font-bold">$4.000 <span class="text-sm font-normal text-slate-400">+ IVA</span></p>
+                <p class="text-white font-semibold text-lg">B · Sistema propio, sin comisión</p>
+                <p class="text-white font-bold">$2.800 <span class="text-sm font-normal text-slate-400">+ IVA</span></p>
               </div>
               <ul class="text-sm text-slate-400 mt-2 space-y-1">
-                <li>· Primer año: puesta en marcha, uso, validación de todos los eventos y capacitación</li>
+                <li>· Desarrollo completo, puesta en marcha, capacitación y validación de todos los eventos</li>
                 <li>· Sin cargo por boleto, ni en línea ni físico</li>
-                <li>· Desde el segundo año: $1.800 + IVA al año</li>
-                <li>· Quipuy con el plan que corresponda al volumen de facturas</li>
+                <li>· Primer año de servidores incluido; desde el segundo, $300 + IVA al año</li>
               </ul>
             </div>
           </div>
@@ -354,6 +325,12 @@ input[type=range]{accent-color:#d946ef;width:100%}
           <p class="text-sm text-slate-400">Lo que paga Zero Producciones en el año</p>
           <p class="text-3xl font-bold text-white mt-1"><span id="anio">$0</span><span class="text-base font-normal text-slate-400"> + IVA</span></p>
           <p id="det" class="text-sm text-slate-400 mt-1"></p>
+          <div class="mt-5 rounded-2xl border border-slate-700/60 p-4 text-sm space-y-2">
+            <p class="text-slate-400">Con estos números, en el año:</p>
+            <div class="flex justify-between"><span class="text-slate-300">A · Por comisión</span><span id="cmpA" class="text-white font-semibold"></span></div>
+            <div class="flex justify-between"><span class="text-slate-300">B · Sistema propio</span><span id="cmpB" class="text-white font-semibold"></span></div>
+            <p id="cmpCli" class="text-xs text-slate-500 pt-1"></p>
+          </div>
           <p class="text-xs text-slate-500 mt-3">La comisión de PayPhone por cada pago la cobra PayPhone.</p>
           <a href="https://wa.me/593999174980?text=Hola%20Santiago%2C%20vi%20la%20propuesta%20de%20boletos%20para%20Zero%20Producciones%20y%20quiero%20conversar" class="block text-center mt-6 px-6 py-4 rounded-2xl bg-gradient-to-r from-marca-700 to-marca-500 text-white font-semibold hover:brightness-110 transition">Quiero empezar</a>
         </div>
@@ -363,22 +340,21 @@ input[type=range]{accent-color:#d946ef;width:100%}
     <!-- detalles finos -->
     <div class="grid md:grid-cols-3 gap-4 mt-12 text-sm">
       <div class="rounded-2xl border border-slate-700/60 p-6">
-        <p class="text-white font-semibold mb-3">Rumbo al 13 de febrero</p>
+        <p class="text-white font-semibold mb-3">Rumbo a febrero</p>
         <ol class="space-y-2 text-slate-400">
           <li><span class="text-marca-400">Semana 1</span> · Códigos de los boletos físicos para la imprenta</li>
           <li><span class="text-marca-400">Semana 3</span> · Venta en línea abierta, con preventa</li>
           <li><span class="text-marca-400">2 semanas antes</span> · Simulacro con los porteros</li>
-          <li><span class="text-marca-400">13 de febrero</span> · Te acompañamos en la puerta</li>
+          <li><span class="text-marca-400">El día del concierto</span> · Te acompañamos en la puerta</li>
         </ol>
         <p class="text-slate-500 mt-3">Semanas contadas desde la aprobación.</p>
       </div>
       <div class="rounded-2xl border border-slate-700/60 p-6">
         <p class="text-white font-semibold mb-3">Para empezar necesitamos</p>
         <ul class="space-y-1.5 text-slate-400">
-          <li>› RUC y datos de facturación de la productora</li>
+          <li>› RUC y razón social de la productora</li>
           <li>› Logo, arte del concierto, localidades y precios</li>
           <li>› Cuenta de PayPhone a nombre de Zero Producciones</li>
-          <li>› Firma electrónica, para facturar con Quipuy</li>
           <li>› Cuántos boletos físicos se imprimen por localidad</li>
         </ul>
       </div>
@@ -445,16 +421,21 @@ function calc(){
   const m=document.querySelector('input[name=modelo]:checked').value;
   const bol=+$('bol').value, fis=+$('fis').value, ev=+$('ev').value;
   $('vBol').textContent=num(bol); $('vFis').textContent=num(fis); $('vEv').textContent=ev;
+  const a=0.25*fis*ev, cargo=1*bol*ev;
+  $('cmpA').textContent=fmt(a)+' + IVA'; $('cmpB').textContent='$2.800 + IVA';
+  $('cmpA').classList.toggle('text-marca-300',m==='a'); $('cmpB').classList.toggle('text-marca-300',m==='b');
   if(m==='a'){
     $('ini').textContent='$0'; $('iniIva').textContent='';
     $('iniDet').textContent='Sin desarrollo, sin servidores y sin mensualidad.';
-    $('anio').textContent=fmt(0.25*fis*ev);
-    $('det').textContent='Solo los boletos físicos que entran: '+num(fis*ev)+' × $0,25. Los compradores en línea pagan el cargo por servicio de $1 + IVA ('+fmt(1*bol*ev)+' en total).';
+    $('anio').textContent=fmt(a);
+    $('det').textContent='Solo los boletos físicos que entran: '+num(fis*ev)+' × $0,25.';
+    $('cmpCli').textContent='En el modelo A tus compradores en línea pagan el cargo por servicio: '+num(bol*ev)+' × $1 = '+fmt(cargo)+' + IVA. No sale de tu bolsillo.';
   }else{
-    $('ini').textContent='$4.000'; $('iniIva').textContent=' + IVA';
-    $('iniDet').textContent='60 % al empezar ($2.400) y 40 % a la entrega ($1.600).';
-    $('anio').textContent='$4.000';
-    $('det').textContent='Sin cargo por boleto. Desde el segundo año, $1.800 + IVA.';
+    $('ini').textContent='$2.800'; $('iniIva').textContent=' + IVA';
+    $('iniDet').textContent='60 % al empezar ($1.680) y 40 % a la entrega ($1.120).';
+    $('anio').textContent='$2.800';
+    $('det').textContent='Sin cargo por boleto, vendas lo que vendas. Desde el segundo año, $300 + IVA.';
+    $('cmpCli').textContent='En el modelo B tus compradores no pagan cargo por servicio: el ahorro para ellos es de '+fmt(cargo)+' + IVA en el año.';
   }
 }
 document.querySelectorAll('input[name=modelo],#bol,#fis,#ev').forEach(c=>{c.addEventListener('input',calc);c.addEventListener('change',calc)});

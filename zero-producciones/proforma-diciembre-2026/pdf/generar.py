@@ -15,7 +15,7 @@ PROFORMA  = "1-2-1340"
 CLIENTE    = "Zero Producciones &ndash; Fabi&aacute;n Maldonado"
 FECHA      = "3 de diciembre de 2026"
 VALIDEZ    = "10 d&iacute;as"
-COBERTURA  = "Concierto Peguche 13-feb-2027"
+COBERTURA  = "Concierto Peguche febrero 2027"
 TELEFONO   = "099 250 3306"
 RENOVACION = "COMISIONES CON LIQUIDACI&Oacute;N SEMANAL"
 
@@ -176,14 +176,11 @@ ITEMS = (
   + fila("c", "VALIDACI&Oacute;N DE BOLETO F&Iacute;SICO", [
     "Solo por cada boleto f&iacute;sico que entra al evento; los que no se usan no pagan",
   ], "0.25 c/u")
-  + fila("d", "FACTURACI&Oacute;N ELECTR&Oacute;NICA CON QUIPUY", [
-    "Cada venta facturada en el momento a nombre de Zero Producciones &middot; incluida en el modelo A",
-  ], "0.00")
 )
 
 NOTA = ("Valores por boleto + IVA, liquidados cada semana seg&uacute;n el panel. La comisi&oacute;n de PayPhone la cobra PayPhone.<br>"
         "Modelo A: toda la venta en l&iacute;nea del evento por la plataforma; tarifa fija por 12 meses; la plataforma es de Creative Web y se entrega en licencia de uso.<br>"
-        "<b>Modelo B, licencia sin comisi&oacute;n:</b> $4.000 + IVA el primer a&ntilde;o (60/40) con validaci&oacute;n de todos los eventos; desde el segundo a&ntilde;o $1.800 + IVA.<br>"
+        "<b>Modelo B, sin comisi&oacute;n:</b> sistema propio por $2.800 + IVA (60/40), sin cargo por boleto, validaci&oacute;n de todos los eventos y primer a&ntilde;o de servidores; desde el segundo a&ntilde;o $300 + IVA.<br>"
         "No incluye: tel&eacute;fonos de los porteros, internet en el lugar, impresi&oacute;n de boletos ni permiso de boletaje municipal. Venta abierta 3 semanas despu&eacute;s de aprobada.")
 
 DOCS = {
