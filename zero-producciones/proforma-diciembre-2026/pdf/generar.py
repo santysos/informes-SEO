@@ -17,7 +17,7 @@ FECHA      = "3 de diciembre de 2026"
 VALIDEZ    = "10 d&iacute;as"
 COBERTURA  = "Concierto Peguche 13-feb-2027"
 TELEFONO   = "099 250 3306"
-RENOVACION = "FORMA DE PAGO 60 % / 40 %"
+RENOVACION = "COMISIONES CON LIQUIDACI&Oacute;N SEMANAL"
 
 def _b64(nombre):
     ruta = os.path.join(HERE, "assets", nombre)
@@ -165,32 +165,30 @@ def documento(numero, filas_items, filas_tot, nota):
 # ─── Contenido de los ítems ─────────────────────────────────────────────────
 ITEMS = (
   fila("a", "PLATAFORMA DE VENTA Y VALIDACI&Oacute;N DE BOLETOS &ndash; MODELO A (POR COMISI&Oacute;N)", [
-    "P&aacute;gina de venta propia y dominio .com el primer a&ntilde;o &middot; eventos sin l&iacute;mite",
-    "Localidades, precios, preventa, c&oacute;digos de descuento y cortes&iacute;as &middot; pago con PayPhone a la cuenta de la productora",
-    "Boleto con QR &uacute;nico por correo y bot&oacute;n para WhatsApp &middot; c&oacute;digos de boletos f&iacute;sicos para la imprenta",
-    "Panel en tiempo real: ventas por canal y localidad, entradas, reporte para el impuesto municipal",
-  ], "1,500.00")
-  + fila("b", "VALIDACI&Oacute;N EN PUERTA &ndash; POR EVENTO", [
-    "Esc&aacute;ner en el navegador del celular, porteros sin l&iacute;mite con usuario propio, f&iacute;sicos y online en el mismo sistema",
-    "Un boleto no entra dos veces &middot; respaldo sin internet &middot; simulacro y acompa&ntilde;amiento el d&iacute;a del evento",
-  ], "300.00")
-  + fila("c", "COMISI&Oacute;N POR BOLETO VENDIDO EN L&Iacute;NEA", [
-    "Se puede trasladar al comprador como cargo por servicio &middot; sin comisi&oacute;n en cortes&iacute;as ni boletos f&iacute;sicos &middot; se factura al cierre de cada evento",
-  ], "0.75 c/u")
+    "P&aacute;gina de venta propia y dominio .com &middot; localidades, preventa, c&oacute;digos de descuento y cortes&iacute;as &middot; eventos sin l&iacute;mite",
+    "Pago con PayPhone a la cuenta de la productora &middot; boleto con QR &uacute;nico por correo y bot&oacute;n para WhatsApp",
+    "Validaci&oacute;n en el celular, porteros sin l&iacute;mite, f&iacute;sicos y online en el mismo sistema, respaldo sin internet",
+    "Panel en tiempo real &middot; servidores, simulacro y acompa&ntilde;amiento el d&iacute;a del evento &middot; sin costo de desarrollo",
+  ], "0.00")
+  + fila("b", "CARGO POR BOLETO VENDIDO EN L&Iacute;NEA", [
+    "Lo paga el comprador como cargo por servicio &middot; sin cargo en cortes&iacute;as",
+  ], "1.50 c/u")
+  + fila("c", "VALIDACI&Oacute;N DE BOLETO F&Iacute;SICO", [
+    "Solo por cada boleto f&iacute;sico que entra al evento; los que no se usan no pagan",
+  ], "0.25 c/u")
   + fila("d", "FACTURACI&Oacute;N ELECTR&Oacute;NICA CON QUIPUY", [
-    "Cada venta facturada en el momento a nombre de Zero Producciones &middot; incluida sin costo en el modelo A",
+    "Cada venta facturada en el momento a nombre de Zero Producciones &middot; incluida en el modelo A",
   ], "0.00")
 )
 
-NOTA = ("Servidores: <b>$40 + IVA por cada mes con un evento en venta</b>. La comisi&oacute;n de PayPhone la cobra PayPhone.<br>"
-        "<b>Modelo B, sin comisi&oacute;n:</b> $5.500 + IVA con validaci&oacute;n incluida en todos los eventos de los primeros 12 meses; "
-        "desde el segundo a&ntilde;o $1.800 + IVA al a&ntilde;o; Quipuy seg&uacute;n el volumen de facturas.<br>"
-        "No incluye: tel&eacute;fonos de los porteros, internet en el lugar, impresi&oacute;n de boletos ni el permiso de boletaje municipal.<br>"
-        "Venta en l&iacute;nea abierta 3 semanas despu&eacute;s del anticipo. El total no incluye la comisi&oacute;n por boleto (&iacute;tem c), que depende de las ventas.")
+NOTA = ("Valores por boleto + IVA, liquidados cada semana seg&uacute;n el panel. La comisi&oacute;n de PayPhone la cobra PayPhone.<br>"
+        "Modelo A: toda la venta en l&iacute;nea del evento por la plataforma; tarifa fija por 12 meses; la plataforma es de Creative Web y se entrega en licencia de uso.<br>"
+        "<b>Modelo B, licencia sin comisi&oacute;n:</b> $4.000 + IVA el primer a&ntilde;o (60/40) con validaci&oacute;n de todos los eventos; desde el segundo a&ntilde;o $1.800 + IVA.<br>"
+        "No incluye: tel&eacute;fonos de los porteros, internet en el lugar, impresi&oacute;n de boletos ni permiso de boletaje municipal. Venta abierta 3 semanas despu&eacute;s de aprobada.")
 
 DOCS = {
  "proforma-1-2-1340": documento(PROFORMA, ITEMS,
-    totales([("Subtotal:", "$ 1,800.00", ""), ("IVA 15%:", "", ""), ("TOTAL:", "$ 1,800.00", "total")]),
+    totales([("Inicial:", "$ 0.00", ""), ("IVA 15%:", "", ""), ("TOTAL INICIAL:", "$ 0.00", "total")]),
     NOTA),
 }
 

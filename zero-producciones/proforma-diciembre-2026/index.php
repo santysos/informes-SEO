@@ -71,7 +71,7 @@ input[type=range]{accent-color:#d946ef;width:100%}
     <img src="/informes/assets/creativeweb-blanco.png" alt="Creative Web" class="h-8 w-auto mb-8 md:hidden">
     <p class="eyebrow text-marca-400 mb-5">Propuesta para Zero Producciones &middot; Fabián Maldonado</p>
     <h1 class="text-[40px] md:text-7xl font-bold text-white leading-[1.03] tracking-tight max-w-4xl">Cero filas eternas.<br><span class="text-marca-400">Cero boletos falsos.</span></h1>
-    <p class="text-lg md:text-xl text-slate-400 mt-6 max-w-2xl">Tu propia plataforma para vender en línea y validar en la puerta, lista para el concierto del 13 de febrero en Peguche y para todos los eventos que vengan.</p>
+    <p class="text-lg md:text-xl text-slate-400 mt-6 max-w-2xl">Tu propia plataforma para vender en línea y validar en la puerta, lista para el concierto del 13 de febrero en Peguche y para todos los eventos que vengan. Sin pagar nada para empezar.</p>
     <a href="#reto" class="inline-flex items-center gap-2 mt-10 px-7 py-4 rounded-2xl bg-gradient-to-r from-marca-700 to-marca-500 text-white font-semibold hover:brightness-110 transition">Empezar el recorrido <span aria-hidden="true">↓</span></a>
   </div>
 </header>
@@ -273,18 +273,22 @@ input[type=range]{accent-color:#d946ef;width:100%}
   <section id="plan" class="pt-24 md:pt-32">
     <div class="reveal max-w-3xl mb-10">
       <p class="eyebrow text-marca-400 mb-3">Arma tu plan</p>
-      <h2 class="text-3xl md:text-5xl font-bold text-white leading-tight">Dos formas de tenerla</h2>
-      <p class="text-lg text-slate-400 mt-5">Elige el modelo y mueve los valores para ver cuánto cuesta con tus propios números.</p>
+      <h2 class="text-3xl md:text-5xl font-bold text-white leading-tight">Nosotros ganamos cuando tú vendes</h2>
+      <p class="text-lg text-slate-400 mt-5">Sin costo de desarrollo y sin mensualidad. Mueve los valores para verlo con tus números.</p>
     </div>
 
-    <div class="reveal grid sm:grid-cols-2 gap-3 mb-8">
-      <div class="rounded-2xl border border-marca-500/30 bg-marca-500/5 px-5 py-4 flex items-baseline gap-3">
-        <p class="text-3xl font-bold text-white">$15</p>
-        <p class="text-marca-300 font-semibold">por portero, en un evento con 20</p>
-      </div>
-      <div class="rounded-2xl border border-slate-700/60 glass px-5 py-4 flex items-baseline gap-3">
+    <div class="reveal grid sm:grid-cols-3 gap-3 mb-8">
+      <div class="rounded-2xl border border-marca-500/30 bg-marca-500/5 px-5 py-4">
         <p class="text-3xl font-bold text-white">$0</p>
-        <p class="text-marca-300 font-semibold">de comisión en cortesías y boletos físicos</p>
+        <p class="text-marca-300 font-semibold text-sm mt-1">para empezar: desarrollo e infraestructura van por nuestra cuenta</p>
+      </div>
+      <div class="rounded-2xl border border-slate-700/60 glass px-5 py-4">
+        <p class="text-3xl font-bold text-white">$0</p>
+        <p class="text-marca-300 font-semibold text-sm mt-1">por cortesías y por facturar con Quipuy</p>
+      </div>
+      <div class="rounded-2xl border border-slate-700/60 glass px-5 py-4">
+        <p class="text-3xl font-bold text-white">$0</p>
+        <p class="text-marca-300 font-semibold text-sm mt-1">por boletos físicos que no se usan</p>
       </div>
     </div>
 
@@ -296,13 +300,12 @@ input[type=range]{accent-color:#d946ef;width:100%}
             <div class="flex-1">
               <div class="flex justify-between gap-4 flex-wrap">
                 <p class="text-white font-semibold text-lg">A · Por comisión <span class="text-xs font-normal text-marca-300 ml-1">recomendado</span></p>
-                <p class="text-white font-bold">$1.500 <span class="text-sm font-normal text-slate-400">+ IVA</span></p>
+                <p class="text-white font-bold">$0 <span class="text-sm font-normal text-slate-400">para empezar</span></p>
               </div>
               <ul class="text-sm text-slate-400 mt-2 space-y-1">
-                <li>· Desarrollo completo a precio reducido</li>
-                <li>· <b class="text-slate-200">$0,75 + IVA por boleto vendido en línea</b>, que puedes cobrarle al comprador como cargo por servicio</li>
-                <li>· Validación: <b class="text-slate-200">$300 + IVA por evento</b></li>
-                <li>· <b class="text-slate-200">Quipuy incluido sin costo</b> para facturar cada venta</li>
+                <li>· <b class="text-slate-200">$1,50 + IVA por boleto vendido en línea</b>, que paga el comprador como cargo por servicio</li>
+                <li>· <b class="text-slate-200">$0,25 + IVA por boleto físico que entra</b>, validado en la puerta</li>
+                <li>· Plataforma, servidores, Quipuy, simulacro y acompañamiento incluidos</li>
               </ul>
             </div>
           </div>
@@ -312,12 +315,12 @@ input[type=range]{accent-color:#d946ef;width:100%}
             <input type="radio" name="modelo" value="b" class="mt-1.5 accent-fuchsia-500">
             <div class="flex-1">
               <div class="flex justify-between gap-4 flex-wrap">
-                <p class="text-white font-semibold text-lg">B · Sin comisión</p>
-                <p class="text-white font-bold">$5.500 <span class="text-sm font-normal text-slate-400">+ IVA</span></p>
+                <p class="text-white font-semibold text-lg">B · Licencia anual, sin comisión</p>
+                <p class="text-white font-bold">$4.000 <span class="text-sm font-normal text-slate-400">+ IVA</span></p>
               </div>
               <ul class="text-sm text-slate-400 mt-2 space-y-1">
-                <li>· Desarrollo completo, sin cobro por boleto</li>
-                <li>· Validación incluida en todos los eventos de los primeros 12 meses</li>
+                <li>· Primer año: puesta en marcha, uso, validación de todos los eventos y capacitación</li>
+                <li>· Sin cargo por boleto, ni en línea ni físico</li>
                 <li>· Desde el segundo año: $1.800 + IVA al año</li>
                 <li>· Quipuy con el plan que corresponda al volumen de facturas</li>
               </ul>
@@ -331,26 +334,26 @@ input[type=range]{accent-color:#d946ef;width:100%}
             <input id="bol" type="range" min="500" max="15000" step="500" value="5000">
           </div>
           <div>
+            <div class="flex justify-between text-sm"><span class="text-slate-300">Boletos físicos que entran por evento</span><span id="vFis" class="text-white font-semibold">5.000</span></div>
+            <input id="fis" type="range" min="0" max="15000" step="500" value="5000">
+          </div>
+          <div>
             <div class="flex justify-between text-sm"><span class="text-slate-300">Eventos en el año</span><span id="vEv" class="text-white font-semibold">1</span></div>
             <input id="ev" type="range" min="1" max="8" step="1" value="1">
           </div>
-          <label class="flex gap-4 items-center cursor-pointer">
-            <input id="cargo" type="checkbox" class="sr-only" checked><span class="tog"></span>
-            <span class="text-sm text-slate-300">El cargo por servicio lo paga el comprador</span>
-          </label>
         </div>
       </div>
 
       <div class="lg:col-span-5 lg:sticky lg:top-20">
         <div class="rounded-3xl border border-marca-500/40 bg-gradient-to-b from-marca-500/15 to-transparent p-7">
           <p class="text-sm text-slate-400">Para empezar</p>
-          <p class="text-5xl font-bold text-white mt-2"><span id="ini">$1.500</span><span class="text-base font-normal text-slate-400"> + IVA</span></p>
-          <p class="text-sm text-slate-400 mt-2">60 % al empezar (<span id="p60" class="text-slate-200">$900</span>) y 40 % a la entrega (<span id="p40" class="text-slate-200">$600</span>).</p>
+          <p class="text-5xl font-bold text-white mt-2"><span id="ini">$0</span><span id="iniIva" class="text-base font-normal text-slate-400"></span></p>
+          <p id="iniDet" class="text-sm text-slate-400 mt-2"></p>
           <div class="border-t border-slate-700/60 my-6"></div>
-          <p class="text-sm text-slate-400">Lo que paga Zero Producciones en el primer año</p>
-          <p class="text-3xl font-bold text-white mt-1"><span id="anio">$1.800</span><span class="text-base font-normal text-slate-400"> + IVA</span></p>
+          <p class="text-sm text-slate-400">Lo que paga Zero Producciones en el año</p>
+          <p class="text-3xl font-bold text-white mt-1"><span id="anio">$0</span><span class="text-base font-normal text-slate-400"> + IVA</span></p>
           <p id="det" class="text-sm text-slate-400 mt-1"></p>
-          <p class="text-xs text-slate-500 mt-3">Aparte: servidores, $40 + IVA por cada mes con un evento en venta. La comisión de PayPhone la cobra PayPhone.</p>
+          <p class="text-xs text-slate-500 mt-3">La comisión de PayPhone por cada pago la cobra PayPhone.</p>
           <a href="https://wa.me/593999174980?text=Hola%20Santiago%2C%20vi%20la%20propuesta%20de%20boletos%20para%20Zero%20Producciones%20y%20quiero%20conversar" class="block text-center mt-6 px-6 py-4 rounded-2xl bg-gradient-to-r from-marca-700 to-marca-500 text-white font-semibold hover:brightness-110 transition">Quiero empezar</a>
         </div>
       </div>
@@ -366,7 +369,7 @@ input[type=range]{accent-color:#d946ef;width:100%}
           <li><span class="text-marca-400">2 semanas antes</span> · Simulacro con los porteros</li>
           <li><span class="text-marca-400">13 de febrero</span> · Te acompañamos en la puerta</li>
         </ol>
-        <p class="text-slate-500 mt-3">Semanas contadas desde el anticipo.</p>
+        <p class="text-slate-500 mt-3">Semanas contadas desde la aprobación.</p>
       </div>
       <div class="rounded-2xl border border-slate-700/60 p-6">
         <p class="text-white font-semibold mb-3">Para empezar necesitamos</p>
@@ -381,7 +384,8 @@ input[type=range]{accent-color:#d946ef;width:100%}
       <div class="rounded-2xl border border-slate-700/60 p-6">
         <p class="text-white font-semibold mb-3">Para que no haya sorpresas</p>
         <ul class="space-y-1.5 text-slate-400">
-          <li>· El dinero de las entradas va a tu cuenta de PayPhone; los cargos por servicio te los facturamos al cierre de cada evento</li>
+          <li>· El dinero de las entradas va a tu cuenta de PayPhone; las comisiones se liquidan cada semana según el panel</li>
+          <li>· En el modelo A, toda la venta en línea del evento se hace por la plataforma; la tarifa por boleto queda fija por 12 meses</li>
           <li>· PayPhone aprueba una cuenta nueva en algunos días: conviene pedirla ya</li>
           <li>· El permiso de boletaje del Municipio de Otavalo lo tramita la productora; te damos los reportes y listados que pida</li>
           <li>· Los teléfonos de los porteros y el internet en el lugar los pone la productora</li>
@@ -433,31 +437,25 @@ document.getElementById('ant').onclick=()=>ir(cur-1);
 
 // arma tu plan
 const fmt=n=>'$'+Math.round(n).toLocaleString('en-US').replace(/,/g,'.');
+const num=n=>n.toLocaleString('en-US').replace(/,/g,'.');
 const $=id=>document.getElementById(id);
 function calc(){
   const m=document.querySelector('input[name=modelo]:checked').value;
-  const bol=+$('bol').value, ev=+$('ev').value, cargo=$('cargo').checked;
-  $('vBol').textContent=bol.toLocaleString('en-US').replace(/,/g,'.');
-  $('vEv').textContent=ev;
-  let ini, anio, det;
+  const bol=+$('bol').value, fis=+$('fis').value, ev=+$('ev').value;
+  $('vBol').textContent=num(bol); $('vFis').textContent=num(fis); $('vEv').textContent=ev;
   if(m==='a'){
-    ini=1500;
-    const com=cargo?0:0.75*bol*ev;
-    anio=ini+300*ev+com;
-    det='Desarrollo $1.500 + validación $300 × '+ev+(ev>1?' eventos':' evento')+
-        (cargo?'. La comisión ('+fmt(0.75*bol*ev)+') la pagan los compradores como cargo por servicio.':' + comisión '+fmt(com)+'.');
+    $('ini').textContent='$0'; $('iniIva').textContent='';
+    $('iniDet').textContent='Sin desarrollo, sin servidores y sin mensualidad.';
+    $('anio').textContent=fmt(0.25*fis*ev);
+    $('det').textContent='Solo los boletos físicos que entran: '+num(fis*ev)+' × $0,25. Los compradores en línea pagan el cargo por servicio de $1,50 ('+fmt(1.5*bol*ev)+' en total).';
   }else{
-    ini=5500; anio=5500;
-    det='Validación de todos los eventos del primer año incluida. Desde el segundo año, $1.800 + IVA.';
+    $('ini').textContent='$4.000'; $('iniIva').textContent=' + IVA';
+    $('iniDet').textContent='60 % al empezar ($2.400) y 40 % a la entrega ($1.600).';
+    $('anio').textContent='$4.000';
+    $('det').textContent='Sin cargo por boleto. Desde el segundo año, $1.800 + IVA.';
   }
-  $('ini').textContent=fmt(ini);
-  $('p60').textContent=fmt(ini*.6);
-  $('p40').textContent=fmt(ini-ini*.6);
-  $('anio').textContent=fmt(anio);
-  $('det').textContent=det;
 }
-document.querySelectorAll('input[name=modelo],#bol,#ev,#cargo').forEach(c=>c.addEventListener('input',calc));
-document.querySelectorAll('input[name=modelo],#cargo').forEach(c=>c.addEventListener('change',calc));
+document.querySelectorAll('input[name=modelo],#bol,#fis,#ev').forEach(c=>{c.addEventListener('input',calc);c.addEventListener('change',calc)});
 calc();
 
 // menú activo
