@@ -650,3 +650,11 @@ deployment:
     - /bin/cp -f pauta-meta/estrategia-noviembre-2026/index.php $BASEPATH/pauta-meta/estrategia-noviembre-2026/
     - /bin/cp -f pauta-meta/estrategia-noviembre-2026/logout.php $BASEPATH/pauta-meta/estrategia-noviembre-2026/
     - chmod 644 $BASEPATH/pauta-meta/estrategia-noviembre-2026/*.php $BASEPATH/pauta-meta/estrategia-noviembre-2026/.htaccess
+    - /bin/mkdir -p $BASEPATH/zero-producciones/proforma-diciembre-2026/pdf
+    - chmod 755 $BASEPATH/zero-producciones $BASEPATH/zero-producciones/proforma-diciembre-2026 $BASEPATH/zero-producciones/proforma-diciembre-2026/pdf
+    - /bin/cp -f zero-producciones/proforma-diciembre-2026/.htaccess $BASEPATH/zero-producciones/proforma-diciembre-2026/
+    - /bin/cp -f zero-producciones/proforma-diciembre-2026/login.php $BASEPATH/zero-producciones/proforma-diciembre-2026/
+    - /bin/cp -f zero-producciones/proforma-diciembre-2026/index.php $BASEPATH/zero-producciones/proforma-diciembre-2026/
+    - /bin/cp -f zero-producciones/proforma-diciembre-2026/logout.php $BASEPATH/zero-producciones/proforma-diciembre-2026/
+    - /bin/cp -f zero-producciones/proforma-diciembre-2026/pdf/proforma-1-2-1340.pdf $BASEPATH/zero-producciones/proforma-diciembre-2026/pdf/
+    - chmod 644 $BASEPATH/zero-producciones/proforma-diciembre-2026/*.php $BASEPATH/zero-producciones/proforma-diciembre-2026/.htaccess $BASEPATH/zero-producciones/proforma-diciembre-2026/pdf/*.pdf
