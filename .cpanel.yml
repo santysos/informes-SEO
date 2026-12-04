@@ -658,3 +658,11 @@ deployment:
     - /bin/cp -f zero-producciones/proforma-diciembre-2026/logout.php $BASEPATH/zero-producciones/proforma-diciembre-2026/
     - /bin/cp -f zero-producciones/proforma-diciembre-2026/pdf/proforma-1-2-1340.pdf $BASEPATH/zero-producciones/proforma-diciembre-2026/pdf/
     - chmod 644 $BASEPATH/zero-producciones/proforma-diciembre-2026/*.php $BASEPATH/zero-producciones/proforma-diciembre-2026/.htaccess $BASEPATH/zero-producciones/proforma-diciembre-2026/pdf/*.pdf
+    - /bin/mkdir -p $BASEPATH/katherine-paredes/proforma-diciembre-2026/pdf
+    - chmod 755 $BASEPATH/katherine-paredes/proforma-diciembre-2026 $BASEPATH/katherine-paredes/proforma-diciembre-2026/pdf
+    - /bin/cp -f katherine-paredes/proforma-diciembre-2026/.htaccess $BASEPATH/katherine-paredes/proforma-diciembre-2026/
+    - /bin/cp -f katherine-paredes/proforma-diciembre-2026/login.php $BASEPATH/katherine-paredes/proforma-diciembre-2026/
+    - /bin/cp -f katherine-paredes/proforma-diciembre-2026/index.php $BASEPATH/katherine-paredes/proforma-diciembre-2026/
+    - /bin/cp -f katherine-paredes/proforma-diciembre-2026/logout.php $BASEPATH/katherine-paredes/proforma-diciembre-2026/
+    - /bin/cp -f katherine-paredes/proforma-diciembre-2026/pdf/proforma-1-2-1341.pdf $BASEPATH/katherine-paredes/proforma-diciembre-2026/pdf/
+    - chmod 644 $BASEPATH/katherine-paredes/proforma-diciembre-2026/*.php $BASEPATH/katherine-paredes/proforma-diciembre-2026/.htaccess $BASEPATH/katherine-paredes/proforma-diciembre-2026/pdf/*.pdf
