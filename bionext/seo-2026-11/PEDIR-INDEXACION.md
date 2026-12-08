@@ -38,3 +38,17 @@ https://www.bionext.com.ec/categoria-producto/quelatos-correctores/
 https://www.bionext.com.ec/tecnica-agricola/quelatos-vs-sulfatos-absorcion/
 https://www.bionext.com.ec/tecnica-agricola/interpretar-analisis-foliar/
 https://www.bionext.com.ec/tecnica-agricola/enmiendas-suelos-acidos-sierra-ecuador/
+
+## Día 4 — 2026-12-08 (hecho a mano por Santi)
+Estado 8-dic: 73 de 93 indexables dentro (`indexacion-2026-12-08.json`). Se pidieron las fichas que
+siguen fuera y que más clics perdieron: Citozyme, Bionexteem, Silicio, Amino 80, Power, /tienda/,
+Setting, Boro, Calcio Azufre, categoría Bioestimulantes y Calcio Magnesio (11).
+
+## Día 5 — pendiente (no alcanzó el cupo del 8-dic)
+https://www.bionext.com.ec/producto/bionext-zinc-10/
+https://www.bionext.com.ec/producto/bionext-fulvic-wp/
+https://www.bionext.com.ec/producto/bionext-k45/
+https://www.bionext.com.ec/categoria-producto/enmiendas-suelo/
+https://www.bionext.com.ec/blog/
+https://www.bionext.com.ec/quienes-somos/
+https://www.bionext.com.ec/bioestimulantes/bionext-silicio-paredes-celulares/
