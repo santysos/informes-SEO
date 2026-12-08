@@ -616,3 +616,29 @@ body:has(.cookies:not([hidden])) .nudge{display:none}
 .article .faq{margin-top:10px}
 @media (max-width:900px){.post-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.post-grid,.post-grid.two{grid-template-columns:1fr}.article table{display:block;overflow-x:auto}}
+
+/* Botón flotante: elegir WhatsApp por sede */
+.wa-box{position:fixed;right:24px;bottom:24px;z-index:95;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.wa-box .wa{position:static;border:0;cursor:pointer;font:inherit;color:inherit}
+.wa-menu{width:270px;background:var(--paper);border-radius:22px;padding:16px;box-shadow:0 24px 50px -20px rgba(37,56,78,.5);display:flex;flex-direction:column;gap:8px}
+.wa-menu[hidden]{display:none}
+.wa-menu-t{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);padding:2px 6px 6px}
+.wa-menu a{display:flex;align-items:center;gap:12px;padding:10px;border-radius:14px;transition:background .3s}
+.wa-menu a:hover{background:var(--cream)}
+.wa-menu a i{width:38px;height:38px;border-radius:50%;background:#25D366;display:grid;place-items:center;flex:0 0 38px}
+.wa-menu a i svg{width:19px;height:19px;fill:#fff}
+.wa-menu b{display:block;font-weight:450}
+.wa-menu small{font-size:.8rem;color:var(--ink-2)}
+.wa-menu .wa-menu-help{font-size:.82rem;color:var(--ink-2);text-decoration:underline;text-underline-offset:3px;padding:8px 10px 2px}
+.menu-open .wa-box{display:none}
+@media (max-width:620px){.wa-box{right:16px;bottom:16px}body:has(.cookies:not([hidden])) .wa-box{display:none}}
+
+/* Recomendador: tarjetas con resumen, perfil y agendar */
+.wz-pros{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.wz-pro{align-items:flex-start}
+.wz-pro-tx{display:flex;flex-direction:column;gap:4px;min-width:0}
+.wz-pro-short{font-size:.86rem;line-height:1.45;color:var(--ink);margin-top:4px}
+.wz-pro-act{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:8px;font-size:.85rem}
+.wz-pro-act a{text-decoration:underline;text-underline-offset:3px;color:var(--ink-2)}
+.wz-pro-act .wz-pro-wa{color:var(--ink);font-weight:450;display:inline-flex;align-items:center;gap:6px}
+.wz-sends{display:flex;flex-wrap:wrap;gap:12px}

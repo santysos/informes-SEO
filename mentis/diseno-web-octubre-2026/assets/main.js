@@ -146,28 +146,46 @@
     const valid = () => cur === 0 ? val('quien').length : cur === 1 ? val('motivo').length : cur === 2 ? val('sede').length : true;
     // Recomienda a todos los profesionales que atienden a ese público, según su ficha.
     // Los que coinciden con el motivo van primero. La sede filtra solo si está cargada en la ficha.
-    const PUBLICO = { yo: ['Adultos', 'Adultos mayores', 'Jóvenes adultos', 'Jóvenes'], hijo: ['Niños'], pareja: ['Parejas'], familia: ['Familias', 'Familias y docentes'] };
-    const MOTIVO_SVC = { 'Relación de pareja': 'terapia-de-pareja', 'Conducta o emociones de un niño': 'psicologia-infantil', 'Aprendizaje o colegio': 'psicopedagogia', 'Orientación vocacional': 'evaluacion-y-orientacion-vocacional' };
+    // "Para mí" incluye adolescentes (así lo dice la opción).
+    // Si alguien atiende el motivo elegido, se muestran solo esas personas, las que cubren más motivos primero.
+    const PUBLICO = { yo: ['Adolescentes', 'Adultos', 'Adultos mayores', 'Jóvenes adultos', 'Jóvenes'], hijo: ['Niños', 'Adolescentes'], pareja: ['Parejas'], familia: ['Familias', 'Familias y docentes'] };
+    const MOTIVO_SVC = {
+      'Ansiedad o estrés': ['terapia-individual'], 'Tristeza o desánimo': ['terapia-individual'], 'Duelo o pérdida': ['terapia-individual'], 'Autoestima': ['terapia-individual'],
+      'Relación de pareja': ['terapia-de-pareja'], 'Conducta o emociones de un niño': ['psicologia-infantil'],
+      'Aprendizaje o colegio': ['psicopedagogia'], 'Orientación vocacional': ['evaluacion-y-orientacion-vocacional']
+    };
     const recommend = () => {
       const q = val('quien')[0], m = val('motivo'), sede = val('sede')[0];
       const lista = Array.isArray(PROS) ? PROS : [];
       let r = lista.filter(p => p.who.some(w => PUBLICO[q].includes(w)));
       const enSede = r.filter(p => sede === 'En línea' || !p.sede || p.sede.includes(sede));
       if (enSede.length) r = enSede;
-      const score = p => m.reduce((s, x) => s + (MOTIVO_SVC[x] && p.svc.includes(MOTIVO_SVC[x]) ? 1 : 0), 0);
-      return r.map((p, i) => [p, score(p), i]).sort((a, b) => b[1] - a[1] || a[2] - b[2]).map(x => x[0]);
+      // Para un hijo o hija, los motivos emocionales también los atiende psicología infantil
+      const svcDe = x => (MOTIVO_SVC[x] || []).concat(q === 'hijo' && (MOTIVO_SVC[x] || []).includes('terapia-individual') ? ['psicologia-infantil'] : []);
+      const score = p => m.reduce((s, x) => s + (svcDe(x).some(v => p.svc.includes(v)) ? 1 : 0), 0);
+      let ranked = r.map((p, i) => [p, score(p), i]).sort((a, b) => b[1] - a[1] || a[2] - b[2]);
+      if (ranked.some(x => x[1] > 0)) ranked = ranked.filter(x => x[1] > 0);
+      return ranked.slice(0, 6).map(x => x[0]);
     };
+    const NUM = { Quito: '593961351744', Ibarra: '593996808999' };
     const LBL = { yo: 'para mí', hijo: 'para mi hijo o hija', pareja: 'para mi pareja y yo', familia: 'para mi familia' };
     const finish = () => {
       const recs = recommend();
-      wz.querySelector('.wz-pros').innerHTML = recs.map(p => { return `<div class="wz-pro"><span class="av">${p.photo ? `<img src="img/${p.photo}.webp" alt="">` : p.ini}</span><span><b>${p.name}</b><small>${p.role}</small></span></div>`; }).join('');
       const nombre = wz.querySelector('[name="nombre"]').value.trim();
       const sede = val('sede')[0], motivos = val('motivo').join(', ').toLowerCase();
+      const base = `Hola, Mentis${nombre ? `, soy ${nombre}` : ''}. Me gustaría agendar una primera cita ${LBL[val('quien')[0]]} (${sede}). Motivo: ${motivos}.`;
+      const link = (num, txt) => `https://wa.me/${num}?text=` + encodeURIComponent(txt);
+      const ARR = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+      // Cada tarjeta: resumen, enlace al perfil y botón para agendar con esa persona en el WhatsApp de su sede
+      wz.querySelector('.wz-pros').innerHTML = recs.map(p => {
+        const ps = sede === 'En línea' ? (p.sede || ['Quito'])[0] : (p.sede && p.sede.includes(sede) ? sede : (p.sede || ['Quito'])[0]);
+        return `<div class="wz-pro"><span class="av">${p.photo ? `<img src="img/${p.photo}.webp" alt="">` : p.ini}</span><span class="wz-pro-tx"><b>${p.name}</b><small>${p.role} · ${(p.sede || []).join(', ')}${p.sede ? ' y en línea' : ''}</small><span class="wz-pro-short">${p.short || ''}</span><span class="wz-pro-act"><a href="equipo-${p.slug}.html" target="_blank" rel="noopener">Ver perfil</a><a href="${link(NUM[ps], `${base} Quisiera agendar con ${p.name}.`)}" target="_blank" rel="noopener" class="wz-pro-wa">Agendar con ${p.name.split(' ')[0]} ${ARR}</a></span></span></div>`;
+      }).join('');
       wz.querySelector('.wz-sum').textContent = `Terapia ${LBL[val('quien')[0]]} · ${val('motivo').join(', ')} · ${sede}`;
-      const msg = `Hola, Mentis${nombre ? `, soy ${nombre}` : ''}. Me gustaría agendar una primera cita ${LBL[val('quien')[0]]} (${sede}). Motivo: ${motivos}. Me recomendaron conversar con ${recs.length > 3 ? 'alguien de su equipo' : recs.map(p => p.name).join(' o ')}.`;
-      // Ibarra escribe a su sede; Quito y en línea, a Quito
-      const num = sede === 'Ibarra' ? '593996808999' : '593961351744';
-      wz.querySelector('.wz-send').href = `https://wa.me/${num}?text=` + encodeURIComponent(msg);
+      const msg = `${base} Me recomendaron agendar con ${recs.length > 3 ? 'alguien de su equipo' : recs.map(p => p.name).join(' o ')}.`;
+      // Quito o Ibarra: su WhatsApp. En línea: la persona elige a qué sede escribir.
+      const sedes = sede === 'En línea' ? ['Quito', 'Ibarra'] : [sede];
+      wz.querySelector('.wz-sends').innerHTML = sedes.map((x, i) => `<a class="btn${i ? ' btn-line' : ''}" href="${link(NUM[x], msg)}" target="_blank" rel="noopener">Enviar a WhatsApp ${x} ${ARR}</a>`).join('');
     };
     const go = i => {
       steps[cur].classList.remove('on'); cur = i; steps[cur].classList.add('on');
@@ -186,6 +204,15 @@
     next.addEventListener('click', () => valid() && go(cur + 1));
     back.addEventListener('click', () => cur > 0 && go(cur - 1));
     back.disabled = true; next.disabled = true;
+  }
+
+  // Botón flotante "¿Hablamos?": elegir WhatsApp de Quito o de Ibarra
+  const waBtn = document.querySelector('.wa-box .wa'), waMenu = document.getElementById('wa-menu');
+  if (waBtn && waMenu) {
+    const setOpen = o => { waMenu.hidden = !o; waBtn.setAttribute('aria-expanded', o); };
+    waBtn.addEventListener('click', e => { e.stopPropagation(); setOpen(waMenu.hidden); });
+    document.addEventListener('click', e => { if (!waMenu.hidden && !waMenu.contains(e.target)) setOpen(false); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') setOpen(false); });
   }
 
   // Año del pie
