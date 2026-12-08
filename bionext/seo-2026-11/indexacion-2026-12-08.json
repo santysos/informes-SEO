@@ -1,0 +1,770 @@
+[
+ {
+  "tipo": "page",
+  "url": "https://www.bionext.com.ec/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 4125,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-07T00:50:51Z"
+ },
+ {
+  "tipo": "page",
+  "url": "https://www.bionext.com.ec/finalizar-compra/",
+  "estado": "Excluded by ‘noindex’ tag",
+  "impr_hist": 0,
+  "ahora": "Excluded by ‘noindex’ tag",
+  "last_crawl": "2026-11-16T04:20:21Z"
+ },
+ {
+  "tipo": "page",
+  "url": "https://www.bionext.com.ec/mi-cuenta/",
+  "estado": "Excluded by ‘noindex’ tag",
+  "impr_hist": 0,
+  "ahora": "Excluded by ‘noindex’ tag",
+  "last_crawl": "2022-11-29T21:17:28Z"
+ },
+ {
+  "tipo": "page",
+  "url": "https://www.bionext.com.ec/carrito/",
+  "estado": "Excluded by ‘noindex’ tag",
+  "impr_hist": 0,
+  "ahora": "Excluded by ‘noindex’ tag",
+  "last_crawl": "2026-11-16T04:20:21Z"
+ },
+ {
+  "tipo": "page",
+  "url": "https://www.bionext.com.ec/tienda/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 2316,
+  "ahora": "Crawled - currently not indexed",
+  "last_crawl": "2026-11-27T14:29:03Z"
+ },
+ {
+  "tipo": "page",
+  "url": "https://www.bionext.com.ec/quienes-somos/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 388,
+  "ahora": "Crawled - currently not indexed",
+  "last_crawl": "2026-05-28T01:58:38Z"
+ },
+ {
+  "tipo": "page",
+  "url": "https://www.bionext.com.ec/asesoria-tecnica/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-06T19:39:55Z"
+ },
+ {
+  "tipo": "page",
+  "url": "https://www.bionext.com.ec/distribuidores/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-05T08:06:11Z"
+ },
+ {
+  "tipo": "page",
+  "url": "https://www.bionext.com.ec/contacto/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 779,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-16T06:50:56Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/tienda/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 2316,
+  "ahora": "Crawled - currently not indexed",
+  "last_crawl": "2026-11-27T14:29:03Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-k45/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Crawled - currently not indexed",
+  "last_crawl": "2026-11-16T03:26:07Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-triptofano-100/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 2,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-16T12:48:44Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-metionina-100/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 17,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-29T01:02:34Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-glutamic-100/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 4,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-16T04:26:25Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-folcisteina-100/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-06T04:28:59Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-prolina-100/",
+  "estado": "URL is unknown to Google",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-07T13:17:03Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-folic-11/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-05T18:14:42Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-carbox/",
+  "estado": "URL is unknown to Google",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-05T02:58:32Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-calcio-boro/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 7,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-01T13:32:29Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-calcio-plus/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-05T12:29:27Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-cobre-8/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-07T03:30:20Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-fe-mg-zn/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-07T01:29:49Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-boro-molibdeno/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-05T20:43:32Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-defender/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-05T07:51:16Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/inmunor-plus/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-03T04:59:10Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bioprotector-violeta/",
+  "estado": "URL is unknown to Google",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-05T11:02:48Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-amino-sl/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 8,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-16T08:31:06Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/adherentnext/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 1,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-16T12:53:15Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/quital-sal/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 5698,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-27T14:48:21Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-fulvic-wp/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 567,
+  "ahora": "Crawled - currently not indexed",
+  "last_crawl": "2026-06-15T20:06:20Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-humic/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 997,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-16T07:33:00Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-humic-wp/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 614,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-22T01:44:29Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-fulvic/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 1022,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-16T08:59:06Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-zinc-10/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 880,
+  "ahora": "Crawled - currently not indexed",
+  "last_crawl": "2026-11-16T03:24:07Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-magnesio-7/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 305,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-27T15:19:09Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-manganeso-12/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 557,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-05T02:48:56Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-hierro-9/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 561,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-27T20:54:33Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-ca-b-zn/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 4678,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-27T14:40:28Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-calcio-21/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 2365,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-04T22:43:32Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/super-dkp/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 1547,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-15T00:28:41Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/inmunor/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 2271,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-05T23:13:13Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-silicio/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 2399,
+  "ahora": "Discovered - currently not indexed",
+  "last_crawl": null
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-calcio-azufre/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 3479,
+  "ahora": "Crawled - currently not indexed",
+  "last_crawl": "2026-06-06T04:09:53Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-boro/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 905,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-27T16:05:18Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-fe-mn-zn/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 1968,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-27T01:34:10Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-calcio-magnesio/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 984,
+  "ahora": "Crawled - currently not indexed",
+  "last_crawl": "2026-11-27T14:29:20Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-kelp/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 1943,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-19T23:49:49Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-kelp-wp/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 2480,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-06T05:06:10Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-setting/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 5729,
+  "ahora": "URL is unknown to Google",
+  "last_crawl": null
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bioprotector/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 2332,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-06T02:49:30Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-raiz/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 1818,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-16T06:28:52Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-power/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 3073,
+  "ahora": "Crawled - currently not indexed",
+  "last_crawl": "2026-05-26T09:23:18Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/citozyme/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 2645,
+  "ahora": "Crawled - currently not indexed",
+  "last_crawl": "2026-05-25T16:33:26Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionext-amino-80/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 2308,
+  "ahora": "Crawled - currently not indexed",
+  "last_crawl": "2026-11-27T14:29:33Z"
+ },
+ {
+  "tipo": "product",
+  "url": "https://www.bionext.com.ec/producto/bionexteem/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 2550,
+  "ahora": "Crawled - currently not indexed",
+  "last_crawl": "2026-06-06T17:01:22Z"
+ },
+ {
+  "tipo": "product_cat",
+  "url": "https://www.bionext.com.ec/categoria-producto/bioestimulantes/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 828,
+  "ahora": "Discovered - currently not indexed",
+  "last_crawl": null
+ },
+ {
+  "tipo": "product_cat",
+  "url": "https://www.bionext.com.ec/categoria-producto/coadyuvantes/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-05T11:28:49Z"
+ },
+ {
+  "tipo": "product_cat",
+  "url": "https://www.bionext.com.ec/categoria-producto/elicitores-autodefensas/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-07T07:04:20Z"
+ },
+ {
+  "tipo": "product_cat",
+  "url": "https://www.bionext.com.ec/categoria-producto/enmiendas-suelo/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Crawled - currently not indexed",
+  "last_crawl": "2026-11-27T14:29:20Z"
+ },
+ {
+  "tipo": "product_cat",
+  "url": "https://www.bionext.com.ec/categoria-producto/quelatos-correctores/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 1642,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-13T19:31:29Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/blog/",
+  "estado": "Crawled - currently not indexed",
+  "impr_hist": 26,
+  "ahora": "Crawled - currently not indexed",
+  "last_crawl": "2026-11-16T03:20:25Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/asesoria-capacitacion/plan-nutricion-personalizado-por-cultivo/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-06T19:30:26Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/tecnica-agricola/combinar-productos-bionext-mezcla-tanque/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 8,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-16T08:50:46Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/cultivos-ecuatorianos/calendario-aplicaciones-rosas-cayambe/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 5,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-04T22:48:21Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/tecnica-agricola/aplicacion-foliar-vs-drench/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-06T08:02:53Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/tecnica-agricola/interpretar-analisis-foliar/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-05T10:55:07Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/tecnica-agricola/nutricion-foliar-vs-edafica/",
+  "estado": "URL is unknown to Google",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-06T04:33:50Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/cultivos-ecuatorianos/pudricion-apical-tomate-calcio/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-05T11:00:05Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/cultivos-ecuatorianos/caida-prematura-fruta-mandarina-naranja/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-06T15:13:27Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/cultivos-ecuatorianos/botrytis-oidio-rosas-nutricion-preventiva/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-07T06:39:24Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/cultivos-ecuatorianos/deficiencia-calcio-rosas-sintomas/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-05T12:57:16Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/cultivos-ecuatorianos/nutricion-aguacate-hass-imbabura/",
+  "estado": "URL is unknown to Google",
+  "impr_hist": 0,
+  "ahora": "Discovered - currently not indexed",
+  "last_crawl": null
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/cultivos-ecuatorianos/nutricion-foliar-hortalizas/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "URL is unknown to Google",
+  "last_crawl": null
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/cultivos-ecuatorianos/bioestimulantes-banano-costa-ecuador/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-06T23:00:12Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/cultivos-ecuatorianos/bioestimulantes-rosas-cayambe/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 16,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-27T05:50:04Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/bioestimulantes/que-producto-bionext-usar-segun-necesidad/",
+  "estado": "URL is unknown to Google",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-08T04:00:38Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/bioestimulantes/bioestimulante-vs-hormona-vegetal/",
+  "estado": "URL is unknown to Google",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-06T16:46:16Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/bioestimulantes/que-es-un-bioestimulante/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-05T18:11:39Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/bioestimulantes/bionext-silicio-paredes-celulares/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "URL is unknown to Google",
+  "last_crawl": null
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/bioestimulantes/bionext-power-sequia-estres/",
+  "estado": "URL is unknown to Google",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-05T14:33:31Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/tecnica-agricola/bionext-calcio-21-cuando-aplicar/",
+  "estado": "URL is unknown to Google",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-05T12:16:05Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/asesoria-capacitacion/productos-formulados-ecuador-rinden-mas/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-08T17:34:42Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/cultivos-ecuatorianos/errores-fertilizar-costa-ecuador/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-05T10:58:01Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/tecnica-agricola/calendario-agricola-ecuador-bioestimulantes/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 149,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-16T12:45:24Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/asesoria-capacitacion/asesoria-tecnica-agricola-imbabura/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-05T10:56:02Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/tecnica-agricola/deficiencia-hierro-cultivos-correccion/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 4,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-16T11:41:09Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/cultivos-ecuatorianos/fertilizacion-foliar-cacao-ecuador/",
+  "estado": "URL is unknown to Google",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-05T22:59:06Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/tecnica-agricola/enmiendas-suelos-acidos-sierra-ecuador/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 2,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-16T09:18:44Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/bioestimulantes/elicitores-defensas-naturales-cultivo/",
+  "estado": "URL is unknown to Google",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-05T14:01:43Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/tecnica-agricola/quelatos-vs-sulfatos-absorcion/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 12,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-07T07:20:31Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/bioestimulantes/bioestimulantes-papa-sierra-ecuador/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 5,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-16T21:24:02Z"
+ },
+ {
+  "tipo": "post",
+  "url": "https://www.bionext.com.ec/cultivos-ecuatorianos/fertilizante-banano-ecuador/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-05T19:15:49Z"
+ },
+ {
+  "tipo": "category",
+  "url": "https://www.bionext.com.ec/category/asesoria-capacitacion/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-16T21:23:37Z"
+ },
+ {
+  "tipo": "category",
+  "url": "https://www.bionext.com.ec/category/bioestimulantes/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 4,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-03T13:47:41Z"
+ },
+ {
+  "tipo": "category",
+  "url": "https://www.bionext.com.ec/category/cultivos-ecuatorianos/",
+  "estado": "Discovered - currently not indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-12-07T00:02:03Z"
+ },
+ {
+  "tipo": "category",
+  "url": "https://www.bionext.com.ec/category/tecnica-agricola/",
+  "estado": "Submitted and indexed",
+  "impr_hist": 0,
+  "ahora": "Submitted and indexed",
+  "last_crawl": "2026-11-16T09:47:16Z"
+ }
+]
