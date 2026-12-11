@@ -1,0 +1,101 @@
+{
+  "n": 14,
+  "slug": "camara-ptz-como-elegir-zoom",
+  "title": "Cámara PTZ: cuándo conviene una y cómo elegir el zoom",
+  "focus_kw": "cámara PTZ",
+  "meta_desc": "Cuándo una cámara PTZ se justifica, cómo calcular el zoom que necesitas para identificar a cierta distancia y qué energía PoE pide. Con modelos Tiandy.",
+  "excerpt": "Guía de cámaras PTZ: en qué proyectos se justifican, el cálculo del ángulo que necesitas para identificar a 50 o 100 metros, la energía PoE y los modelos Tiandy.",
+  "category": "Redes y seguridad",
+  "tags": [
+    "cámara PTZ",
+    "zoom óptico",
+    "Tiandy",
+    "PoE",
+    "videovigilancia"
+  ],
+  "featured": {
+    "pexels_query": "ptz security camera on pole",
+    "alt": "Cámara PTZ de seguridad montada en lo alto de un poste"
+  },
+  "inline_image": {
+    "pexels_query": "security monitoring control room screens",
+    "alt": "Operador frente a pantallas de un centro de monitoreo",
+    "after_section": 2
+  },
+  "intro_html": "<p>La PTZ es la cámara que todos quieren en la cotización y pocos saben aprovechar. Gira, sube y acerca con zoom óptico, pero solo mira hacia un lado a la vez. Si nadie la opera ni tiene rondas programadas, graba el cielo mientras pasa algo abajo.</p><p>Esta guía de <strong>cámara PTZ</strong> es para el instalador que tiene que justificar una: en qué proyectos se paga sola, cómo calcular el zoom con números y qué pide de energía. Los ejemplos son modelos Tiandy que tenemos en Quito.</p>",
+  "sections": [
+    {
+      "h2": "La respuesta corta: PTZ cuando hay área grande y alguien mirando",
+      "html": "<p>Una PTZ se justifica en parqueaderos grandes, patios de maniobra, conjuntos habitacionales con guardianía y centros de monitoreo, donde un operador sigue lo que pasa y acerca la imagen. También sirve con rondas automáticas por puntos predefinidos, aunque con huecos entre punto y punto.</p><p>La regla práctica: la PTZ <strong>complementa</strong> a las cámaras fijas, no las reemplaza. Las fijas graban todo el tiempo cada zona; la PTZ acerca cuando hace falta.</p>"
+    },
+    {
+      "h2": "Los modelos PTZ de Tiandy en stock",
+      "html": "<p>La <a href=\"https://multitecnologiavyv.com/producto/camara-ip-ptz-2-mp-25x-ir-150m-tc-h324s-tiandy/\">TC-H324S</a> es la PTZ de referencia: 2 MP a 30 cuadros por segundo, zoom óptico de 25X, infrarrojo de hasta 150 m, microSD de hasta 512 GB, detección de hasta 32 rostros en la escena y clasificación de personas y vehículos. Opera de -30 °C a 65 °C, es IP66 y se alimenta con 12 V o PoE IEEE 802.3at.</p><p>Para proyectos más grandes está la <a href=\"https://multitecnologiavyv.com/producto/camara-ip-ptz-panoramica-6mp-25x-polar-day-sd-tc-h366v-tiandy/\">TC-H366V panorámica</a>: combina una vista panorámica de 3840 × 1568 con una PTZ de 4 MP y zoom de 25X, y se alimenta con PoE IEEE 802.3bt. La panorámica graba el área completa mientras la PTZ acerca, así que cubre el hueco que deja una PTZ sola.</p>"
+    },
+    {
+      "h2": "Cómo calcular el zoom: el ángulo que necesitas",
+      "html": "<p>La norma IEC 62676-4 pide 250 píxeles por metro para identificar a una persona y 125 para reconocerla. Con 1.920 píxeles horizontales, la escena puede medir 7,7 m de ancho para identificar y 15,4 m para reconocer. De ahí sale el ángulo horizontal que la cámara tiene que cerrar a cada distancia:</p><table><thead><tr><th>Distancia al objetivo</th><th>Ángulo para identificar (2 MP)</th><th>Ángulo para reconocer (2 MP)</th></tr></thead><tbody><tr><td>20 m</td><td>21,7°</td><td>42,0°</td></tr><tr><td>50 m</td><td>8,8°</td><td>17,5°</td></tr><tr><td>100 m</td><td>4,4°</td><td>8,8°</td></tr><tr><td>150 m</td><td>2,9°</td><td>5,9°</td></tr></tbody></table><p>Compara esa columna con el ángulo horizontal en tele que trae la ficha de la PTZ. Si el ángulo mínimo de la cámara es mayor que el de la tabla, a esa distancia no vas a identificar. El alcance del infrarrojo es otro dato: 150 m de IR no significan identificar a 150 m.</p><p>Un ejemplo: el guardia de un conjunto en Cumbayá necesita identificar a quien llega al portón, a 100 m de la cámara. Según la tabla, la PTZ de 2 MP tiene que cerrar su ángulo a unos 4,4°. Si solo necesita reconocer a los residentes, basta con 8,8°. Ese dato, y no el número de aumentos, es el que defines antes de elegir el modelo.</p>"
+    },
+    {
+      "h2": "Energía y montaje: lo que se olvida en la cotización",
+      "html": "<p>Una PTZ consume mucho más que una cámara fija, por los motores y el infrarrojo. La TC-H324S pide PoE 802.3at (PoE+), así que el puerto del switch tiene que entregar esa potencia; un puerto 802.3af de una cámara fija no alcanza. La panorámica pide 802.3bt, que pocos switches tienen: revisa la ficha del switch antes de cotizar o usa la fuente de 12 V cuando la ficha lo permita.</p><p>Los detalles del cálculo de potencia están en <a href=\"https://multitecnologiavyv.com/redes-y-seguridad/switch-poe-camaras-ip/\">switch PoE para cámaras IP</a>. En montaje, usa poste o brazo firme: con el zoom al máximo, cualquier vibración del viento en una loma de Quito o en la costa de Manta se ve como imagen temblando.</p>"
+    },
+    {
+      "h2": "Cómo dejar una PTZ funcionando bien",
+      "html": "<ol><li><strong>Define los puntos predefinidos</strong> (presets) con el cliente: portón, caja, rampa, zona de carga.</li><li><strong>Programa una ronda</strong> con tiempos de permanencia razonables en cada punto.</li><li><strong>Activa la clasificación de personas y vehículos</strong> para que las alertas no salten por árboles o sombras.</li><li><strong>Configura la posición de reposo</strong>: a dónde vuelve la cámara cuando el operador la suelta.</li><li><strong>Pon la microSD</strong> como respaldo del NVR.</li><li><strong>Capacita al operador</strong> en el joystick o en la app; sin eso, la PTZ queda quieta en un punto.</li></ol><p>Para el resto de cámaras del proyecto, revisa las <a href=\"https://multitecnologiavyv.com/categoria-producto/vigilancia-y-seguridad/div-camaras-ip/\">cámaras IP Tiandy</a> en la tienda.</p>"
+    },
+    {
+      "h2": "Zoom óptico contra zoom digital",
+      "html": "<p>El número que importa en una PTZ es el zoom <strong>óptico</strong>: el lente se mueve y la cámara capta más detalle del objeto lejano con todos sus píxeles. El zoom digital solo amplía la imagen ya captada; los píxeles se ven más grandes, pero no aparece información nueva.</p><p>Cuando compares fichas, separa los dos valores. La TC-H324S indica 25X ópticos; ese es el dato que usas en el cálculo de la tabla. Un zoom digital alto sirve para mirar en vivo, no para identificar a alguien en una grabación.</p>"
+    },
+    {
+      "h2": "Dónde ubicarla: altura y punto ciego",
+      "html": "<p>Mientras más alto va la PTZ, más lejos ve y más difícil es dañarla. Pero toda PTZ montada en altura tiene una zona justo debajo que ve mal o en ángulo muy cerrado.</p><ul><li><strong>Cubre la base con una cámara fija</strong>, para que nadie se acerque al poste sin quedar grabado.</li><li><strong>Evita árboles y letreros</strong> en la línea de visión de los puntos predefinidos: con el zoom al máximo, una rama tapa toda la imagen.</li><li><strong>Piensa en la lluvia:</strong> en la Costa y en el Oriente, ubícala donde el agua no se acumule sobre el domo.</li><li><strong>Deja acceso para mantenimiento</strong>: limpiar el domo cada cierto tiempo mantiene la imagen nocturna.</li></ul>"
+    },
+    {
+      "h2": "Cuándo NO te conviene una cámara PTZ",
+      "html": "<ul><li><strong>Nadie la va a operar</strong> y el cliente necesita grabar todo el tiempo cada zona: usa varias fijas.</li><li><strong>El área es pequeña</strong>, como un local o una oficina: una fija de lente amplio ve todo sin moverse.</li><li><strong>El punto a vigilar está fijo y lejos:</strong> una varifocal motorizada lo resuelve con menos energía.</li><li><strong>La red no tiene PoE+</strong> ni hay forma de llevar 12 V al poste.</li></ul>"
+    }
+  ],
+  "products": [
+    9492,
+    9494,
+    9500,
+    7976,
+    12822
+  ],
+  "cta_mid": {
+    "title": "¿Te pidieron una PTZ?",
+    "text": "Dinos la distancia y lo que hay que ver, y te ayudamos a comprobar si la PTZ alcanza.",
+    "wa_text": "Hola, vengo del artículo de cámara PTZ y quiero ayuda para elegir el zoom"
+  },
+  "cta_end": {
+    "title": "Cámaras PTZ Tiandy en stock",
+    "text": "Crea tu cuenta comercial y ve precios de distribuidor en PTZ, NVR y switches PoE.",
+    "wa_text": "Hola, vengo del artículo de cámara PTZ, ¿me ayudan con una cotización?"
+  },
+  "faq": [
+    {
+      "q": "¿Qué significa PTZ?",
+      "a": "Pan, tilt y zoom: la cámara gira en horizontal, sube y baja, y acerca la imagen con zoom óptico. Se controla desde el NVR, la app o un joystick."
+    },
+    {
+      "q": "¿Qué zoom necesito en una cámara PTZ?",
+      "a": "Depende de la distancia y del detalle. Calcula el ángulo que necesitas con la regla de píxeles por metro y compáralo con el ángulo en tele de la ficha."
+    },
+    {
+      "q": "¿Una PTZ se puede alimentar por PoE?",
+      "a": "Sí, si el switch entrega la potencia que pide. La TC-H324S pide PoE 802.3at, más que una cámara fija, y también acepta 12 V."
+    },
+    {
+      "q": "¿La PTZ graba todo lo que pasa?",
+      "a": "Graba lo que tiene en el encuadre en cada momento. Por eso conviene combinarla con cámaras fijas o con un modelo panorámico."
+    }
+  ],
+  "fuentes": [
+    "https://multitecnologiavyv.com/producto/camara-ip-ptz-2-mp-25x-ir-150m-tc-h324s-tiandy/",
+    "https://multitecnologiavyv.com/producto/camara-ip-ptz-panoramica-6mp-25x-polar-day-sd-tc-h366v-tiandy/",
+    "https://whitepapers.axis.com/en/pixel-density-based-on-iec-62676-4-2014",
+    "https://www.tiandyecuador.com/productostiandy"
+  ]
+}

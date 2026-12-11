@@ -1,0 +1,103 @@
+{
+  "n": 7,
+  "slug": "cable-hdmi-displayport-vga-cual-usar",
+  "title": "Cable HDMI, DisplayPort o VGA: cuál usar según tu monitor",
+  "focus_kw": "cable HDMI DisplayPort VGA",
+  "meta_desc": "Mira los puertos del monitor y de la PC, y elige: HDMI para casi todo, DisplayPort para alta frecuencia y VGA para equipos antiguos, con su adaptador.",
+  "excerpt": "Qué cable usar entre HDMI, DisplayPort y VGA según los puertos del monitor y de la PC, qué adaptador pedir cuando no coinciden y qué no hace cada uno.",
+  "category": "Guías para técnicos",
+  "tags": [
+    "cable HDMI",
+    "cable DisplayPort",
+    "cable VGA",
+    "convertidores de señal",
+    "monitores"
+  ],
+  "featured": {
+    "file": "img/cable-hdmi-displayport-vga-deltatech.webp",
+    "alt": "Cables de video Deltatech en su empaque, colgados en el exhibidor de una tienda"
+  },
+  "inline_image": {
+    "pexels_query": "computer monitor back ports cables",
+    "alt": "Parte posterior de un monitor con sus puertos de video",
+    "after_section": 2
+  },
+  "intro_html": "<p>Llega un cliente a una tienda de Ibarra con un monitor nuevo y una PC de oficina de hace unos años. Quiere «el cable para conectarlos». La pregunta correcta no es qué cable es mejor, sino qué puertos tienen los dos equipos. Ahí está la respuesta.</p><p>En esta guía te explicamos qué hace cada interfaz, cómo elegir el <strong>cable HDMI, DisplayPort o VGA</strong> según el monitor y qué adaptador pedir cuando los puertos no coinciden.</p>",
+  "sections": [
+    {
+      "h2": "La respuesta corta: manda el puerto que tienen los dos equipos",
+      "html": "<p><strong>Usa el mejor puerto que tengan en común la PC y el monitor: DisplayPort o HDMI si ambos lo tienen, y VGA solo cuando uno de los dos no ofrece otra salida.</strong> HDMI y DisplayPort son señales digitales y llevan audio; VGA es analógica y solo lleva imagen.</p><table><thead><tr><th>Interfaz</th><th>Tipo de señal</th><th>Audio</th><th>Dónde la encuentras</th></tr></thead><tbody><tr><td>HDMI</td><td>Digital</td><td>Sí</td><td>Monitores, televisores, proyectores, laptops, grabadores de cámaras</td></tr><tr><td>DisplayPort</td><td>Digital</td><td>Sí, multicanal</td><td>Tarjetas de video, monitores de alta frecuencia, PC de escritorio corporativas</td></tr><tr><td>VGA</td><td>Analógica</td><td>No</td><td>Proyectores y monitores antiguos, PC de oficina de generaciones pasadas</td></tr></tbody></table>"
+    },
+    {
+      "h2": "HDMI: el que sirve en la mayoría de instalaciones",
+      "html": "<p>HDMI está en casi todo lo que se vende: monitores, televisores, proyectores y la salida de los grabadores de cámaras. Lo que define si un cable HDMI da 4K a 60 Hz es su ancho de banda, no la versión impresa en la caja. La organización HDMI clasifica los cables en categorías: High Speed hasta 10,2 Gbps y Premium High Speed hasta 18 Gbps, que es lo que pide el 4K a 60 Hz.</p><p>Para un monitor Full HD de oficina, un <a href=\"https://multitecnologiavyv.com/producto/cable-hdmi-v1-4-delta/\">cable HDMI 1.4 Deltatech</a> del largo correcto cumple. Para pantallas 4K, el <a href=\"https://multitecnologiavyv.com/producto/cable-hdmi-v2-0-4k-delta/\">HDMI 2.0 4K</a> declara 4K a 30 Hz en su ficha; si te piden 60 Hz o más, pasa al <a href=\"https://multitecnologiavyv.com/producto/cable-hdmi-v2-1-8k-delta/\">HDMI 2.1 8K</a>.</p>"
+    },
+    {
+      "h2": "DisplayPort: cuando el monitor es de alta frecuencia o hay varias pantallas",
+      "html": "<p>DisplayPort aparece en tarjetas de video y en muchas PC de escritorio de empresa. Según VESA, la organización que lo desarrolla, transporta audio multicanal y su versión 1.4a llega a 8K a 60 Hz usando compresión. Además permite conectar varios monitores a una sola salida mediante su función de transmisión múltiple (MST), si la tarjeta y los monitores la soportan.</p><ul><li><strong>Monitores gamer o de diseño</strong> con frecuencias altas: si el monitor trae DisplayPort, úsalo. Suele ser el puerto pensado para su frecuencia máxima.</li><li><strong>Estaciones de trabajo con dos pantallas:</strong> revisa si la tarjeta tiene dos salidas DisplayPort antes de comprar adaptadores.</li></ul><p>El <a href=\"https://multitecnologiavyv.com/producto/cable-display-port-macho-macho/\">cable DisplayPort macho a macho de 1,8 m</a> está en la categoría <a href=\"https://multitecnologiavyv.com/categoria-producto/cables/cable-display-port/\">cable DisplayPort</a>.</p>"
+    },
+    {
+      "h2": "VGA: para proyectores y PC que siguen trabajando",
+      "html": "<p>En aulas de universidades de Cuenca o salas de colegios fiscales todavía hay proyectores que solo tienen entrada VGA, y en oficinas públicas siguen funcionando PC de escritorio con esa única salida. Para esos casos, un <a href=\"https://multitecnologiavyv.com/producto/cable-vga-delta/\">cable VGA Delta</a> resuelve sin complicaciones.</p><p>Dos cosas que debes avisar al cliente: VGA no lleva audio, así que el sonido sale por los parlantes de la PC o por un cable aparte, y la imagen es analógica, por lo que en tramos largos puede perder nitidez. Si el proyector está lejos, un <a href=\"https://multitecnologiavyv.com/redes-y-seguridad/adaptador-hdmi-lan-extensor-hdmi/\">extensor por cable de red</a> es más estable que un cable larguísimo.</p>"
+    },
+    {
+      "h2": "Cuando los puertos no coinciden: qué adaptador pedir",
+      "html": "<ol><li><strong>Mira la salida de la PC</strong> y anota qué puertos tiene: HDMI, DisplayPort, VGA o DVI.</li><li><strong>Mira la entrada del monitor o proyector</strong> y haz lo mismo.</li><li><strong>Si hay uno en común</strong>, usa el cable directo. Siempre es más confiable que un adaptador.</li><li><strong>Si la PC tiene DisplayPort y el monitor solo VGA</strong>, pide un <a href=\"https://multitecnologiavyv.com/producto/cable-convertidor-display-port-a-vga-delta/\">convertidor DisplayPort a VGA</a>.</li><li><strong>Si la PC tiene HDMI y el proyector solo VGA</strong>, el <a href=\"https://multitecnologiavyv.com/producto/cable-convertidor-hdmi-a-vga-video-y-audio-l20cm-delta/\">convertidor HDMI a VGA con audio</a> saca el sonido por un conector aparte.</li><li><strong>Si la PC antigua solo tiene VGA y la pantalla nueva solo HDMI</strong>, necesitas un <a href=\"https://multitecnologiavyv.com/producto/cable-convertidor-vga-a-hdmi-delta/\">convertidor VGA a HDMI</a>, porque hay que pasar de señal analógica a digital.</li></ol><p>Los adaptadores tienen dirección: un convertidor de DisplayPort a VGA va de la salida DisplayPort de la PC a la entrada VGA del monitor, no al revés. Tienes todos en <a href=\"https://multitecnologiavyv.com/categoria-producto/accesorios-computadoras/convertidores-de-senal/\">convertidores de señal</a>.</p>"
+    },
+    {
+      "h2": "Grabadores de cámaras y monitores de vigilancia: el caso que más llega al taller",
+      "html": "<p>Los instaladores de cámaras conocen bien este punto. Los NVR Tiandy del catálogo, como el <a href=\"https://multitecnologiavyv.com/producto/nvr-ak-4-canales-ip-poe-vga-hdmi-rj45-2xusb-onvif-rtsp-r3104-tiandy/\">NVR AK de 4 canales R3104</a>, traen salida VGA y HDMI. El monitor de una tienda en Guayaquil o de una bodega en Machala, en cambio, puede ser cualquiera: uno nuevo con HDMI o uno reciclado de la oficina con VGA.</p><ul><li><strong>Si el monitor tiene HDMI,</strong> úsalo. La imagen digital se ve más nítida en las cuadrículas de varias cámaras, donde cada recuadro es pequeño.</li><li><strong>Si el monitor solo tiene VGA,</strong> conecta directo por VGA. No hace falta convertidor, porque el grabador ya tiene esa salida.</li><li><strong>Si el grabador está en el rack y el monitor en otra oficina,</strong> no uses un cable larguísimo: un extensor por cable de red llega más lejos y con menos fallas.</li></ul><p>Un monitor como el <a href=\"https://multitecnologiavyv.com/producto/monitor-19-5-tn-hdmivga-75hz-1600x900-pix/\">de 19,5 pulgadas con HDMI y VGA</a> tiene las dos entradas, así que sirve con cualquier grabador. Para quien arma kits de vigilancia, es una forma de no quedarse sin puerto el día de la instalación.</p><p>Para tramos largos con pantallas 4K, el <a href=\"https://multitecnologiavyv.com/producto/cable-hdmi-de-fibra-optica/\">HDMI de fibra óptica Deltatech</a> declara 4K a 60 Hz en largos de 50 a 100 m. Es de una sola dirección: el extremo marcado SOURCE va al equipo que envía la señal.</p>"
+    },
+    {
+      "h2": "Cuándo NO te conviene cambiar de cable",
+      "html": "<ul><li><strong>Si la PC y el monitor ya funcionan por HDMI a la resolución correcta</strong>, pasar a DisplayPort no mejora nada en una hoja de cálculo.</li><li><strong>Si el problema es la resolución,</strong> revisa primero la configuración de pantalla y el controlador de video. Cambiar el cable no corrige un ajuste mal hecho.</li><li><strong>Si vas a sumar dos adaptadores en cadena</strong> para llegar a un puerto, busca otro camino. Cada unión es un punto de falla.</li></ul>"
+    }
+  ],
+  "products": [
+    9837,
+    10457,
+    9929,
+    6759,
+    6761,
+    6775
+  ],
+  "cta_mid": {
+    "title": "¿No sabes qué cable o adaptador pedir?",
+    "text": "Mándanos una foto de los puertos de la PC y del monitor y te decimos qué necesitas.",
+    "wa_text": "Hola, vengo del artículo de cable HDMI, DisplayPort o VGA y quiero saber qué cable necesito"
+  },
+  "cta_end": {
+    "title": "Cables y convertidores por mayor",
+    "text": "Crea tu cuenta comercial y mira precios de distribuidor en cables HDMI, DisplayPort, VGA y convertidores.",
+    "wa_text": "Hola, vengo del artículo de cable HDMI, DisplayPort o VGA y quiero cotizar al por mayor"
+  },
+  "faq": [
+    {
+      "q": "¿Qué es mejor, HDMI o DisplayPort?",
+      "a": "Para un monitor de oficina dan el mismo resultado. DisplayPort tiene ventaja en monitores de alta frecuencia y cuando quieres varias pantallas desde una salida."
+    },
+    {
+      "q": "¿El cable VGA lleva sonido?",
+      "a": "No. VGA solo transmite imagen. El audio tiene que salir por los parlantes de la PC o por un cable aparte."
+    },
+    {
+      "q": "¿DisplayPort lleva audio?",
+      "a": "Sí. Según VESA, DisplayPort transporta audio multicanal, igual que HDMI. El monitor necesita parlantes o una salida de audio para aprovecharlo."
+    },
+    {
+      "q": "¿Puedo conectar una PC con VGA a un televisor HDMI?",
+      "a": "Sí, con un convertidor VGA a HDMI. Un cable simple no sirve, porque hay que pasar la señal analógica a digital."
+    }
+  ],
+  "fuentes": [
+    "https://www.displayport.org/faq/",
+    "https://www.hdmi.org/resource/cables",
+    "https://multitecnologiavyv.com/wp-content/uploads/2026/05/Ficha-tecnica-HDMI-V2.0-2.pdf",
+    "https://multitecnologiavyv.com/wp-content/uploads/2026/05/Ficha-Tecnica-Cable-HDMI-Fibra-Optica.pdf",
+    "https://multitecnologiavyv.com/producto/nvr-ak-4-canales-ip-poe-vga-hdmi-rj45-2xusb-onvif-rtsp-r3104-tiandy/",
+    "https://multitecnologiavyv.com/producto/monitor-19-5-tn-hdmivga-75hz-1600x900-pix/",
+    "https://multitecnologiavyv.com/producto/cable-display-port-macho-macho/",
+    "https://multitecnologiavyv.com/producto/cable-vga-delta/",
+    "https://multitecnologiavyv.com/producto/cable-convertidor-hdmi-a-vga-video-y-audio-l20cm-delta/"
+  ]
+}

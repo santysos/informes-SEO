@@ -1,0 +1,100 @@
+{
+  "n": 9,
+  "slug": "tiandy-ecuador-marca-videovigilancia",
+  "title": "Tiandy Ecuador: quién es la marca y por qué elegirla",
+  "focus_kw": "Tiandy Ecuador",
+  "meta_desc": "Fabricante desde 1994, gamas AK, SK y LK, cámaras WiFi y NVR con analítica: qué ofrece Tiandy, dónde comprarla en Ecuador y cuándo te conviene otra marca.",
+  "excerpt": "Quién es Tiandy, cómo se organizan sus gamas de cámaras y grabadores, qué dice la ficha de cada modelo y cuándo elegirla para un proyecto en Ecuador.",
+  "category": "Redes y seguridad",
+  "tags": [
+    "Tiandy",
+    "videovigilancia",
+    "cámaras IP",
+    "NVR",
+    "instaladores de cámaras"
+  ],
+  "featured": {
+    "file": "img/tiandy-ecuador-camaras-nvr.webp",
+    "alt": "Cámaras IP Tiandy tipo bala y domo junto a un NVR y un monitor con imagen en vivo"
+  },
+  "inline_image": {
+    "file": "img/tiandy-ecuador-camara-bala.webp",
+    "alt": "Mano sosteniendo una cámara bala Tiandy durante una demostración en Quito",
+    "after_section": 2
+  },
+  "intro_html": "<p>Si instalas cámaras, ya te habrán preguntado por Tiandy: «¿es buena?», «¿tiene repuesto aquí?», «¿quién la respalda?». Es una marca que en Ecuador se conoce menos que otras de videovigilancia, y por eso el cliente duda antes de firmar.</p><p>Aquí tienes lo que puedes verificar: quién es el fabricante, cómo ordena sus gamas, qué dicen las fichas de los modelos que hay en stock en Quito y en qué casos te conviene otra opción.</p>",
+  "sections": [
+    {
+      "h2": "Quién es Tiandy: un fabricante de videovigilancia fundado en 1994",
+      "html": "<p><strong>Tiandy Technologies es un fabricante chino de cámaras, grabadores y software de seguridad fundado en 1994, con sede en Tianjin.</strong> En su sitio oficial dice atender clientes en más de 80 países y regiones y se presenta como la séptima empresa de seguridad más grande del mundo; ese ranking es de la propia marca.</p><p>Entre los proyectos que menciona están los Juegos Olímpicos, el aeropuerto de Heathrow en Londres y la estación de ferrocarril de El Cairo. Fabrica y vende con su propio nombre cámaras, grabadores, domos PTZ, software de gestión y control de acceso.</p>"
+    },
+    {
+      "h2": "Tiandy en Ecuador: dónde comprar y quién responde",
+      "html": "<p>En la sección de partners del sitio de Tiandy para Sudamérica, Multitecnología figura en Ecuador, con la dirección José de Armero y El Oro, en Quito, y el mismo WhatsApp de ventas. No es el único partner del país que aparece en esa lista, así que pregunta siempre a tu proveedor si es uno de ellos.</p><p>Multitecnología VYV sumó la línea en 2026. Para el instalador eso significa comprar cámaras, grabador y accesorios a un importador con bodega en Quito, y tramitar la garantía sin enviar nada al exterior. Todo el stock está en <a href=\"https://multitecnologiavyv.com/marca/tiandy/\">la página de la marca Tiandy</a>.</p>"
+    },
+    {
+      "h2": "Las gamas de Tiandy: AK, SK, LK y Tian",
+      "html": "<p>Tiandy ordena sus cámaras y grabadores por nivel. Así lo describe su catálogo:</p><table><thead><tr><th>Gama</th><th>Cómo la define Tiandy</th><th>Ejemplo en stock</th><th>Dónde encaja</th></tr></thead><tbody><tr><td>AK</td><td>Cámara y NVR de nivel básico</td><td>Bala Color Maker 4 MP TC-C341N</td><td>Locales y casas</td></tr><tr><td>SK</td><td>Para pymes</td><td>Bala SK IA 4 MP TC-C34QN y NVR SK de 5 canales</td><td>Negocios que quieren alertas</td></tr><tr><td>LK</td><td>Profesional</td><td>Consulta disponibilidad</td><td>Proyectos grandes</td></tr><tr><td>Tian</td><td>Cámara inalámbrica</td><td>WiFi PT 4 MP con audio en dos vías</td><td>Interiores sin cableado</td></tr></tbody></table><p>La gama Starlight, como la domo antivandálica TC-C32KS con protección IK08, cubre entradas y pasillos donde la cámara está al alcance de la mano.</p><h3>Cámaras WiFi Tiandy: para el cliente que no quiere cables</h3><p>No todos los clientes aceptan pasar cable UTP por la casa o el local. Para ellos está la línea inalámbrica. La cámara WiFi PT de interior, de 4 MP y lente de 4 mm, gira por control remoto, tiene infrarrojo de 15 m, audio en dos vías y ranura para tarjeta de hasta 256 GB. Para exteriores, la bala WiFi de 2 MP trae IP67, lente de 2,8 mm e iluminación Color Maker con infrarrojo.</p><p>Un local pequeño en Ibarra o un departamento en Quito queda cubierto con dos o tres de estas cámaras y el celular del dueño. Según Multitecnología VYV, si están en la misma red también se pueden centralizar en un NVR Tiandy.</p>"
+    },
+    {
+      "h2": "Lo que dicen las fichas: imagen nocturna, consumo e IA",
+      "html": "<ul><li><strong>Imagen de noche:</strong> la bala AK TC-C341N combina dos LED infrarrojos de hasta 30 m con dos LED de luz blanca de hasta 15 m, y la ficha declara 0,02 lux en color.</li><li><strong>Consumo bajo:</strong> esa misma cámara consume como máximo 2,5 W por PoE 802.3af, y la SK TC-C34QN, 3 W. Con eso calculas el switch, como explicamos en <a href=\"https://multitecnologiavyv.com/redes-y-seguridad/switch-poe-camaras-ip/\">switch PoE para cámaras IP</a>.</li><li><strong>Analítica:</strong> la SK detecta personas y vehículos, y el NVR SK R3105 suma cruce de línea, perímetro y objetos abandonados por cámara.</li><li><strong>Intemperie:</strong> las balas traen IP67 y trabajan de -30 °C a 60 °C, útil tanto en el páramo como en la humedad de Guayaquil o Santo Domingo.</li><li><strong>Compatibilidad:</strong> ONVIF perfil S y T, y gestión con la app EasyLive Plus.</li></ul>"
+    },
+    {
+      "h2": "Por qué elegir Tiandy para un proyecto en Ecuador",
+      "html": "<p>La razón de fondo es el sistema completo: cámara, grabador y app de una misma marca, con la analítica funcionando de punta a punta. Si mezclas marcas, la imagen llega, pero las alertas de cruce de línea o de personas suelen quedarse en el camino.</p><p>La segunda razón es el costo de operación. Una cámara de 2,5 W permite usar un switch PoE más pequeño, y la compresión S+265 reduce el espacio en disco. Si todavía dudas entre tecnologías, revisa <a href=\"https://multitecnologiavyv.com/redes-y-seguridad/camaras-ip-vs-analogas/\">cámaras IP vs analógicas</a> y la guía de <a href=\"https://multitecnologiavyv.com/marcas-y-comparativas/mejores-camaras-de-seguridad-ecuador/\">cámaras de seguridad en Ecuador</a>.</p>"
+    },
+    {
+      "h2": "Cómo armar tu primer sistema Tiandy",
+      "html": "<ol><li><strong>Cuenta los puntos</strong> y deja uno libre en el grabador para la cámara que el cliente pedirá después.</li><li><strong>Elige la gama:</strong> AK si solo quiere ver y grabar; SK si quiere alertas.</li><li><strong>Elige el NVR</strong> de 5, 10 o 20 canales según los puntos.</li><li><strong>Suma el switch PoE y el cable UTP</strong> según distancias.</li><li><strong>Configura la app EasyLive Plus</strong> en el celular del cliente antes de irte.</li></ol><p>Deja anotados el usuario, la contraseña y la capacidad del disco. Cuando el cliente llame en seis meses porque no encuentra una grabación, sabrás en un minuto cuántos días guarda su equipo.</p><h3>Grabadores Tiandy: de 5 a 20 canales</h3><p>El NVR SK R3105 es el de entrada: 5 canales, cámaras de hasta 8 MP, salida HDMI en 4K y VGA, un disco SATA de hasta 8 TB y analítica por cámara. Para negocios con más puntos hay modelos de 10 canales, como el TC-R3110, y de 20 canales, como el R3120.</p><p>Elegir el grabador por la cantidad de cámaras de hoy es un error común. Si el cliente tiene cuatro puntos y un patio sin cubrir, el de 5 canales ya queda justo; el de 10 le da espacio para crecer sin cambiar de equipo.</p>"
+    },
+    {
+      "h2": "Cuándo NO te conviene Tiandy",
+      "html": "<ul><li><strong>Si el cliente ya tiene un sistema completo de otra marca</strong> y solo quiere una cámara más: compra la misma marca que ya tiene.</li><li><strong>Si la licitación pide una marca específica:</strong> no hay margen para sustituir.</li><li><strong>Si el proyecto necesita la gama LK profesional con entrega inmediata:</strong> confirma stock antes de cotizar.</li></ul>"
+    }
+  ],
+  "products": [
+    12850,
+    12826,
+    12815,
+    13920,
+    12803,
+    12817
+  ],
+  "cta_mid": {
+    "title": "¿Tienes un proyecto de cámaras?",
+    "text": "Mándanos los puntos y las distancias y te armamos el sistema Tiandy completo.",
+    "wa_text": "Hola, vengo del artículo de Tiandy Ecuador y quiero cotizar un sistema de cámaras"
+  },
+  "cta_end": {
+    "title": "Tiandy con precio de distribuidor",
+    "text": "Crea tu cuenta comercial y mira los precios de cámaras, grabadores y accesorios.",
+    "wa_text": "Hola, vengo del artículo de Tiandy Ecuador y quiero abrir una cuenta comercial"
+  },
+  "faq": [
+    {
+      "q": "¿Tiandy es una marca china?",
+      "a": "Sí. Tiandy Technologies se fundó en 1994 y tiene su sede en Tianjin, China, según su sitio oficial."
+    },
+    {
+      "q": "¿Dónde compro Tiandy en Ecuador?",
+      "a": "Multitecnología VYV, en Quito, figura entre los partners de Tiandy en Ecuador en el sitio de la marca y despacha a todo el país."
+    },
+    {
+      "q": "¿Qué diferencia hay entre Tiandy AK y SK?",
+      "a": "Tiandy define la gama AK como básica y la SK como pensada para pymes. En la práctica, la SK suma analítica como la detección de personas y vehículos."
+    },
+    {
+      "q": "¿Las cámaras Tiandy funcionan con grabadores de otra marca?",
+      "a": "Las fichas declaran compatibilidad ONVIF perfil S y T, así que la imagen suele llegar. Las funciones de analítica pueden perderse al mezclar marcas."
+    }
+  ],
+  "fuentes": [
+    "https://es.tiandy.com/aboutus.html",
+    "https://es.tiandy.com/projects/south-america/",
+    "https://es.tiandy.com/projects/multitecnolog%C3%8Da/5375.html",
+    "https://multitecnologiavyv.com/producto/camara-ip-ak-color-maker-tipo-bala-4mp-2-8mm-ir-30m-fhd-mic-poe-ip67-tc-c341n-1ana-tiandy/",
+    "https://multitecnologiavyv.com/producto/camara-ip-sk-color-maker-tipo-bala-4mp-2-8mm-ir-30m-mic-poe-tc-c34qn-2gna-tiandy/",
+    "https://multitecnologiavyv.com/producto/nvr-sk-5-canales-ip-vga-hdmi-rj45-2xusb-onvif-r3105-tiandy/"
+  ]
+}

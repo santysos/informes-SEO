@@ -1,0 +1,106 @@
+{
+  "n": 18,
+  "slug": "como-elegir-nvr-canales-disco-duro",
+  "title": "Cómo elegir NVR: cuántos canales y cuánto disco duro",
+  "focus_kw": "cómo elegir NVR",
+  "meta_desc": "Cómo elegir NVR: canales, ancho de banda de entrada y el cálculo del disco duro según bitrate y días de grabación, con tabla de supuestos y modelos Tiandy.",
+  "excerpt": "Cómo elegir un NVR por canales y ancho de banda, y cómo calcular el disco duro con la fórmula bitrate por horas, con una tabla de días de grabación.",
+  "category": "Redes y seguridad",
+  "tags": [
+    "NVR",
+    "disco duro",
+    "Tiandy",
+    "grabación",
+    "cámaras IP"
+  ],
+  "featured": {
+    "pexels_query": "network video recorder security system",
+    "alt": "Grabador de video en red conectado a un sistema de cámaras"
+  },
+  "inline_image": {
+    "pexels_query": "hard disk drive close up",
+    "alt": "Disco duro abierto visto de cerca",
+    "after_section": 3
+  },
+  "intro_html": "<p>El cliente pregunta cuántos días guarda el grabador y la respuesta honesta es «depende». Depende de cuántas cámaras, de su resolución, de la compresión y de si graban todo el día o solo con movimiento. Con esos datos, la cuenta se hace en un minuto.</p><p>Esta guía explica <strong>cómo elegir NVR</strong> por canales y ancho de banda, y cómo calcular el disco duro con una fórmula que puedes repetir en cada cotización. Los supuestos van declarados: los números finales dependen de la configuración real de las cámaras.</p>",
+  "sections": [
+    {
+      "h2": "La respuesta corta: canales con margen, ancho de banda y disco",
+      "html": "<p>Elige el NVR con al menos un 25 % más de canales que las cámaras de hoy, porque el cliente casi siempre amplía. Después revisa que el ancho de banda de entrada supere la suma de los bitrates de todas las cámaras. Por último, calcula el disco según los días que el cliente quiere guardar.</p><p>El error más común es mirar solo los canales. Un NVR de 20 canales con 100 Mbps de entrada no recibe 20 cámaras que envían 8 Mbps cada una.</p>"
+    },
+    {
+      "h2": "Los NVR Tiandy por canales, entrada y disco",
+      "html": "<table><thead><tr><th>Modelo</th><th>Canales</th><th>Entrada</th><th>Discos</th></tr></thead><tbody><tr><td><a href=\"https://multitecnologiavyv.com/producto/nvr-ak-4-canales-ip-poe-vga-hdmi-rj45-2xusb-onvif-rtsp-r3104-tiandy/\">R3104 AK</a></td><td>4 (4 PoE)</td><td>60 Mbps</td><td>1, hasta 8 TB</td></tr><tr><td><a href=\"https://multitecnologiavyv.com/producto/nvr-sk-5-canales-ip-vga-hdmi-rj45-2xusb-onvif-r3105-tiandy/\">R3105 SK IA</a></td><td>5</td><td>60 Mbps</td><td>1, hasta 8 TB</td></tr><tr><td><a href=\"https://multitecnologiavyv.com/producto/nvr-tc-r3110-10-canales-8-poe-vga-hdmi-2usb-alarma/\">R3110 IA</a></td><td>10</td><td>60 Mbps</td><td>1, hasta 10 TB</td></tr><tr><td><a href=\"https://multitecnologiavyv.com/producto/nvr-ia-ip-20ch-vga-hdmi-usb-rj45-r3120-2mc-tiandy/\">R3120-2MC IA</a></td><td>20</td><td>100 Mbps</td><td>1, hasta 10 TB</td></tr><tr><td><a href=\"https://multitecnologiavyv.com/producto/nvr-sk-ip-2hdd-10tb-20-ch-r3220-4ha-tiandy/\">R3220-4HA</a></td><td>20</td><td>160 Mbps</td><td>2, hasta 10 TB cada uno</td></tr><tr><td><a href=\"https://multitecnologiavyv.com/producto/nvr-ia-2hdd-40-ch-r3240-4hb-tiandy/\">R3240-4HB IA</a></td><td>40</td><td>400 Mbps (200 con IA activa)</td><td>2</td></tr></tbody></table><p>Datos tomados de la ficha de cada producto. Fíjate en el R3240: con las funciones de inteligencia artificial encendidas, su entrada baja a la mitad.</p>"
+    },
+    {
+      "h2": "La fórmula del disco: bitrate por horas",
+      "html": "<p>Un megabit por segundo durante un día ocupa 1 × 86.400 segundos ÷ 8 = 10.800 megabytes, unos <strong>10,8 GB por día</strong>. Entonces:</p><ul><li><strong>GB por día</strong> = número de cámaras × bitrate en Mbps × 10,8.</li><li><strong>Días de grabación</strong> = capacidad del disco en GB ÷ GB por día.</li><li><strong>Disco necesario</strong> = GB por día × días que pide el cliente.</li></ul><p>El bitrate sale de la configuración de cada cámara, no de un catálogo. Como referencia, la ficha de la cámara WiFi Tiandy TC-C32QN indica de 32 kbps a 4 Mbps. Después de instalar, revisa en el NVR el bitrate real que llega de cada cámara y rehace la cuenta.</p>"
+    },
+    {
+      "h2": "Tabla de días de grabación con supuestos declarados",
+      "html": "<p>Supuestos: grabación continua las 24 horas, bitrate constante, 1 TB = 1.000 GB y sin descontar el espacio que se pierde al formatear. 2 Mbps es un valor de trabajo para 2 MP en H.265 y 4 Mbps para 4 MP; no son cifras del fabricante.</p><table><thead><tr><th>Cámaras</th><th>Bitrate por cámara</th><th>GB por día</th><th>Disco</th><th>Días aprox.</th></tr></thead><tbody><tr><td>4</td><td>2 Mbps</td><td>86,4 GB</td><td>8 TB</td><td>92 días</td></tr><tr><td>8</td><td>2 Mbps</td><td>172,8 GB</td><td>8 TB</td><td>46 días</td></tr><tr><td>8</td><td>4 Mbps</td><td>345,6 GB</td><td>8 TB</td><td>23 días</td></tr><tr><td>10</td><td>4 Mbps</td><td>432,0 GB</td><td>10 TB</td><td>23 días</td></tr><tr><td>20</td><td>4 Mbps</td><td>864,0 GB</td><td>10 TB</td><td>11 días</td></tr><tr><td>20</td><td>4 Mbps</td><td>864,0 GB</td><td>20 TB</td><td>23 días</td></tr></tbody></table><p>Si las cámaras graban solo con movimiento, los días suben, pero no se puede saber cuánto sin medir: una bodega de noche casi no graba y una caja de supermercado graba todo el día.</p>"
+    },
+    {
+      "h2": "Cómo elegir el NVR paso a paso",
+      "html": "<ol><li><strong>Cuenta las cámaras</strong> de hoy y las que el cliente piensa sumar.</li><li><strong>Define resolución y compresión</strong> de cada una; usa H.265 o S+265 en el flujo principal.</li><li><strong>Suma los bitrates</strong> y compáralos con la entrada del NVR, dejando margen.</li><li><strong>Pregunta cuántos días</strong> quiere guardar el cliente y calcula el disco con la fórmula.</li><li><strong>Revisa el máximo por bahía</strong> del NVR: si el disco calculado no cabe, sube a un modelo de dos bahías.</li><li><strong>Verifica la decodificación</strong> si el cliente quiere ver muchas cámaras a la vez en un monitor.</li></ol><p>Si el NVR no trae PoE, suma un switch; el cálculo está en <a href=\"https://multitecnologiavyv.com/redes-y-seguridad/switch-poe-camaras-ip/\">switch PoE para cámaras IP</a>. Enviamos los NVR desde Quito a Cuenca, Loja, Guayaquil y el resto del país, como contamos en <a href=\"https://multitecnologiavyv.com/compras-al-por-mayor/tecnologia-por-mayor-envios-ecuador/\">envíos de tecnología por mayor</a>.</p>"
+    },
+    {
+      "h2": "Decodificación: cuántas cámaras ves a la vez",
+      "html": "<p>Grabar y mostrar son trabajos distintos. Un NVR puede grabar sus 20 canales y aun así mostrar en el monitor menos cámaras en alta resolución al mismo tiempo. Ese límite se llama capacidad de decodificación y está en la ficha:</p><ul><li><strong>R3104 AK:</strong> 1 canal a 6 MP o 4 canales a 1080p a 30 cuadros por segundo.</li><li><strong>R3120-2MC:</strong> 2 canales a 8 MP o 8 canales a 1080p.</li><li><strong>R3240-4HB:</strong> 4 canales a 16 MP o 32 canales a 1080p.</li></ul><p>Si el cliente es un conjunto en Quito con un guardia mirando el monitor todo el día, este dato pesa tanto como los canales. Para una casa que revisa desde el celular, pesa menos: la app usa el flujo secundario, más liviano.</p>"
+    },
+    {
+      "h2": "Qué disco poner en el NVR",
+      "html": "<p>El NVR escribe sin parar las 24 horas, así que necesita un disco hecho para ese trabajo: los fabricantes de discos tienen líneas específicas para videovigilancia. Un disco de computadora de escritorio no está pensado para escritura continua.</p><ul><li><strong>Respeta el máximo por bahía</strong> que indica la ficha: 8 TB en el R3104 y el R3105, 10 TB en el R3110, el R3120-2MC y el R3220.</li><li><strong>Formatea el disco desde el NVR</strong> antes de empezar a grabar.</li><li><strong>Activa la sobrescritura</strong> para que, al llenarse, borre lo más antiguo y siga grabando.</li><li><strong>Revisa el estado del disco</strong> en cada visita de mantenimiento; un disco dañado deja al cliente sin grabación sin que nadie lo note.</li></ul>"
+    },
+    {
+      "h2": "Cuándo NO te conviene el NVR más grande",
+      "html": "<ul><li><strong>El cliente tiene cuatro cámaras y no piensa crecer:</strong> un NVR de 20 canales es gasto sin uso.</li><li><strong>Necesitas más días, no más canales:</strong> busca un modelo con dos bahías en lugar de más canales.</li><li><strong>Las cámaras están en sitios separados:</strong> a veces conviene un NVR pequeño por sede en lugar de uno central.</li><li><strong>No vas a usar la analítica:</strong> los modelos con IA cuestan más y, en algunos, la IA reduce la entrada.</li></ul>"
+    }
+  ],
+  "products": [
+    9510,
+    12803,
+    12817,
+    12822,
+    9509,
+    9512
+  ],
+  "cta_mid": {
+    "title": "¿Calculando el disco de un proyecto?",
+    "text": "Mándanos cuántas cámaras, resolución y días, y te ayudamos a elegir el NVR Tiandy.",
+    "wa_text": "Hola, vengo del artículo de cómo elegir NVR y quiero ayuda con el cálculo"
+  },
+  "cta_end": {
+    "title": "NVR Tiandy de 4 a 40 canales",
+    "text": "Crea tu cuenta comercial y ve precios de distribuidor en grabadores Tiandy.",
+    "wa_text": "Hola, vengo del artículo de cómo elegir NVR, ¿me ayudan con una cotización?"
+  },
+  "faq": [
+    {
+      "q": "¿Cuántos días graba un disco de 8 TB?",
+      "a": "Depende del bitrate. Con cuatro cámaras a 2 Mbps en grabación continua, unos 92 días; con ocho cámaras a 4 Mbps, unos 23 días."
+    },
+    {
+      "q": "¿Qué es el ancho de banda de entrada de un NVR?",
+      "a": "Es el máximo de video que el grabador puede recibir de todas las cámaras juntas. La suma de los bitrates tiene que quedar por debajo de esa cifra."
+    },
+    {
+      "q": "¿Cuántos canales necesito?",
+      "a": "Uno por cámara, más un margen para ampliar. Las cámaras de doble lente o panorámicas pueden ocupar más de un canal."
+    },
+    {
+      "q": "¿Grabar por movimiento ahorra disco?",
+      "a": "Sí, porque solo graba cuando pasa algo. Cuánto ahorra depende del sitio, así que conviene medirlo después de una semana de uso."
+    }
+  ],
+  "fuentes": [
+    "https://multitecnologiavyv.com/producto/nvr-ak-4-canales-ip-poe-vga-hdmi-rj45-2xusb-onvif-rtsp-r3104-tiandy/",
+    "https://multitecnologiavyv.com/producto/nvr-sk-5-canales-ip-vga-hdmi-rj45-2xusb-onvif-r3105-tiandy/",
+    "https://multitecnologiavyv.com/producto/nvr-tc-r3110-10-canales-8-poe-vga-hdmi-2usb-alarma/",
+    "https://multitecnologiavyv.com/producto/nvr-ia-ip-20ch-vga-hdmi-usb-rj45-r3120-2mc-tiandy/",
+    "https://multitecnologiavyv.com/producto/nvr-sk-ip-2hdd-10tb-20-ch-r3220-4ha-tiandy/",
+    "https://multitecnologiavyv.com/producto/nvr-ia-2hdd-40-ch-r3240-4hb-tiandy/",
+    "https://multitecnologiavyv.com/producto/camara-wifi-tipo-tubo-2mp-2/",
+    "https://en.tiandy.com/ak-nvr/63693200.html"
+  ]
+}

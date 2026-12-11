@@ -1,0 +1,98 @@
+{
+  "n": 6,
+  "slug": "camara-varifocal-vs-lente-fijo",
+  "title": "Cámara varifocal: cuándo usarla en lugar de un lente fijo",
+  "focus_kw": "cámara varifocal",
+  "meta_desc": "Cuándo una cámara varifocal motorizada rinde más que un lente fijo de 2,8 mm: distancia, detalle por metro y los tres modelos Tiandy con lente motorizado.",
+  "excerpt": "Qué resuelve una cámara varifocal, cómo calcular el detalle que necesitas a cierta distancia y cuándo un lente fijo alcanza. Con los modelos motorizados Tiandy.",
+  "category": "Redes y seguridad",
+  "tags": [
+    "cámara varifocal",
+    "lente motorizado",
+    "Tiandy",
+    "cámaras IP",
+    "DORI"
+  ],
+  "featured": {
+    "pexels_query": "bullet security camera parking lot",
+    "alt": "Cámara de seguridad tipo bala vigilando un parqueadero"
+  },
+  "inline_image": {
+    "pexels_query": "security camera lens close up",
+    "alt": "Primer plano del lente de una cámara de seguridad",
+    "after_section": 2
+  },
+  "intro_html": "<p>La queja más común después de entregar un sistema no es que la cámara no grabe. Es que grabó al ladrón y no se le ve la cara. Casi siempre el problema es la lente: una de 2,8 mm abarca mucho ángulo, pero a 15 metros una persona ocupa muy pocos píxeles.</p><p>La <strong>cámara varifocal</strong> resuelve eso: cambias la distancia focal y cierras el encuadre sobre la zona que importa. Aquí explicamos cuándo vale la pena, cómo calcularlo con números y qué modelos Tiandy con lente motorizado tenemos en stock en Quito.</p>",
+  "sections": [
+    {
+      "h2": "La respuesta corta: varifocal cuando lo importante está lejos",
+      "html": "<p>Si lo que necesitas ver está a menos de 6 u 8 metros, como la puerta de un local o una caja, una lente fija de 2,8 o 4 mm alcanza. Si está más lejos, como el portón de una bodega, la entrada de un parqueadero o el fondo de un patio, la varifocal te deja acercar el encuadre sin perder resolución, porque el acercamiento es óptico.</p><p>Las varifocales Tiandy que vendemos son <strong>motorizadas</strong>: el zoom y el enfoque se ajustan desde el NVR o el navegador, sin subir a la escalera con un destornillador. Eso ahorra una visita cuando el cliente pide cambiar el encuadre.</p>"
+    },
+    {
+      "h2": "El cálculo que decide: píxeles por metro",
+      "html": "<p>La norma IEC 62676-4 define cuánto detalle hace falta según el objetivo, medido en píxeles por metro del ancho de la escena: 25 para detectar, unos 63 para observar, 125 para reconocer a alguien conocido y 250 para identificar a un desconocido.</p><p>La cuenta es simple: divide los píxeles horizontales de la cámara entre los píxeles por metro que necesitas. Una cámara de 2 MP (1.920 píxeles de ancho) identifica en una escena de hasta 7,7 m de ancho. Con lente de 2,8 mm, la escena mide eso a pocos metros de la cámara; más lejos, se abre y el detalle cae.</p><table><thead><tr><th>Resolución horizontal</th><th>Ancho máximo para identificar (250 px/m)</th><th>Ancho máximo para reconocer (125 px/m)</th></tr></thead><tbody><tr><td>1.920 px (2 MP)</td><td>7,7 m</td><td>15,4 m</td></tr><tr><td>2.560 px (4 MP)</td><td>10,2 m</td><td>20,5 m</td></tr><tr><td>2.880 px (5 MP, 2880 × 1620)</td><td>11,5 m</td><td>23 m</td></tr></tbody></table><p>La varifocal sirve para llevar el ancho de la escena a esa medida en el punto donde va a pasar la persona.</p>"
+    },
+    {
+      "h2": "Los modelos Tiandy con lente motorizado en stock",
+      "html": "<p>Tenemos tres varifocales motorizadas Tiandy en stock. Estos son sus datos según la ficha de cada producto:</p><ul><li><a href=\"https://multitecnologiavyv.com/producto/camara-ip-sk-tipo-bala-motorizada-2-mp-2-8-12mm-ir-80m-mic-poe-tc-c32un-tiandy/\">TC-C32UN</a>: bala de 2 MP, lente motorizado de 2,8 a 12 mm, infrarrojo de 80 m, micrófono, microSD de hasta 512 GB, IP67 y consumo máximo de 7 W.</li><li><a href=\"https://multitecnologiavyv.com/producto/camara-ipc-smd-tipo-bala-5mp-motorizada-2-7-13-5mm-ir-80m-mic-poe-ip67-tc-c35us-tiandy/\">TC-C35US</a>: bala de 5 MP con carcasa metálica, lente motorizado de 2,7 a 13,5 mm, infrarrojo de 80 m, clasificación de personas y vehículos, IP67 y operación de -40 °C a 65 °C.</li><li><a href=\"https://multitecnologiavyv.com/producto/camara-ipc-turbo-tipo-tubo-motorizada-5mp-2-7-13-5-mm-ir-80m-mic-poe-ip67-tc-c35ts-tiandy/\">TC-C35TS</a>: 5 MP (2880 × 1620), lente de 2,7 a 13,5 mm, infrarrojo de 80 m, captura de rostros, IP67 y carcasa de metal.</li></ul><p>Hay un cuarto modelo con lente de 2,8 a 12 mm, la <a href=\"https://multitecnologiavyv.com/producto/camara-ip-lpr-4mp-tipo-bala-motorizada-2-8-12-mm-tc-c34lq-2-8-tiandy/\">TC-C34LQ de lectura de placas</a>, pensada para la entrada vehicular y no para vigilancia general.</p>"
+    },
+    {
+      "h2": "Dónde rinde una varifocal y dónde sobra",
+      "html": "<p>Funciona en sitios donde la distancia de la cámara al punto de paso es larga y fija: el portón de una bodega en el sur de Quito, el acceso de una hacienda en Cayambe, la rampa de un parqueadero en Guayaquil. En todos esos casos el lente fijo graba un plano general donde nadie es reconocible.</p><p>Sobra en un local de 5 metros de fondo o en una oficina: ahí cualquier lente cerrado deja puntos ciegos a los costados. Para esos casos van los domos de lente fijo que comparamos en <a href=\"https://multitecnologiavyv.com/marcas-y-comparativas/mejores-camaras-de-seguridad-ecuador/\">mejores cámaras de seguridad en Ecuador</a>.</p>"
+    },
+    {
+      "h2": "Cómo ajustar una varifocal en obra",
+      "html": "<ol><li><strong>Mide la distancia</strong> de la cámara al punto donde la persona o el vehículo va a pasar.</li><li><strong>Calcula el ancho de escena</strong> que necesitas con la tabla de arriba.</li><li><strong>Instala y conecta</strong> con PoE; el lente motorizado se mueve con la cámara ya alimentada.</li><li><strong>Ajusta el zoom desde el NVR o el navegador</strong> hasta que el ancho del encuadre en ese punto coincida con tu cálculo.</li><li><strong>Usa el enfoque automático</strong> y revisa la imagen de noche, con el infrarrojo encendido: a veces el foco cambia.</li><li><strong>Graba una prueba</strong> con alguien caminando por el punto y revisa el video, no la vista en vivo.</li></ol><p>Si vas a alimentar varias desde un switch, revisa el cálculo de potencia en <a href=\"https://multitecnologiavyv.com/redes-y-seguridad/switch-poe-camaras-ip/\">switch PoE para cámaras IP</a>.</p>"
+    },
+    {
+      "h2": "Lo que cambia al cerrar el zoom: luz, foco e infrarrojo",
+      "html": "<p>Cerrar el zoom tiene un costo que conviene conocer antes de prometer resultados. En las lentes varifocales, la apertura se cierra a medida que aumenta la distancia focal: entra menos luz y, de noche, la imagen se oscurece o sube el ruido. Por eso las tres varifocales Tiandy traen infrarrojo de 80 m, más del doble de los 30 m de una cámara fija de entrada.</p><p>También cambia la profundidad de campo. Con la lente cerrada, solo un tramo de la escena queda nítido; lo que está mucho más cerca o más lejos sale desenfocado. Enfoca en el punto exacto por donde pasa la persona, no en el fondo.</p><ul><li><strong>Bodega con alumbrado:</strong> la imagen nocturna se mantiene en color o con poco ruido.</li><li><strong>Campo abierto sin luz,</strong> como un cerramiento en Machachi: depende del infrarrojo; prueba la imagen a la distancia real antes de entregar.</li><li><strong>Cámara contra la luz</strong> de un portón abierto: revisa el ajuste de contraluz desde la interfaz.</li></ul>"
+    },
+    {
+      "h2": "Cuándo NO te conviene una cámara varifocal",
+      "html": "<ul><li><strong>Necesitas ver todo el ambiente</strong> y no un punto: al cerrar el zoom pierdes los costados.</li><li><strong>El punto de interés cambia</strong> durante el día: ahí entra una PTZ con operador.</li><li><strong>La escena está a menos de 6 metros:</strong> una lente fija de 4 mm hace el trabajo.</li><li><strong>El cliente quiere leer placas:</strong> usa la cámara LPR, que está pensada para eso.</li></ul>"
+    }
+  ],
+  "products": [
+    9500,
+    9506,
+    9507,
+    10389,
+    9510
+  ],
+  "cta_mid": {
+    "title": "¿No sabes qué lente poner?",
+    "text": "Mándanos la distancia y lo que necesitas ver, y te decimos si va fija o varifocal.",
+    "wa_text": "Hola, vengo del artículo de cámara varifocal y quiero ayuda para elegir el lente"
+  },
+  "cta_end": {
+    "title": "Varifocales Tiandy en stock en Quito",
+    "text": "Crea tu cuenta comercial y ve precios de distribuidor en cámaras motorizadas de 2 y 5 MP.",
+    "wa_text": "Hola, vengo del artículo de cámara varifocal, ¿me cotizan los modelos motorizados?"
+  },
+  "faq": [
+    {
+      "q": "¿Qué es una cámara varifocal?",
+      "a": "Es una cámara con lente de distancia focal ajustable, por ejemplo de 2,8 a 12 mm. Permite abrir o cerrar el encuadre con zoom óptico, sin perder resolución."
+    },
+    {
+      "q": "¿Qué diferencia hay entre varifocal y motorizada?",
+      "a": "En la varifocal manual ajustas zoom y foco a mano en la cámara. En la motorizada lo haces desde el NVR o el navegador, con enfoque automático."
+    },
+    {
+      "q": "¿Una varifocal reemplaza a una PTZ?",
+      "a": "No. La varifocal se ajusta una vez y queda fija en ese encuadre. La PTZ gira y cambia de zona en cualquier momento."
+    },
+    {
+      "q": "¿Cuántos megapíxeles necesito para identificar rostros a distancia?",
+      "a": "Depende del ancho de la escena: para identificar se piden 250 píxeles por metro. Una cámara de 2 MP identifica en una escena de hasta 7,7 m de ancho."
+    }
+  ],
+  "fuentes": [
+    "https://multitecnologiavyv.com/producto/camara-ip-sk-tipo-bala-motorizada-2-mp-2-8-12mm-ir-80m-mic-poe-tc-c32un-tiandy/",
+    "https://multitecnologiavyv.com/producto/camara-ipc-smd-tipo-bala-5mp-motorizada-2-7-13-5mm-ir-80m-mic-poe-ip67-tc-c35us-tiandy/",
+    "https://multitecnologiavyv.com/producto/camara-ipc-turbo-tipo-tubo-motorizada-5mp-2-7-13-5-mm-ir-80m-mic-poe-ip67-tc-c35ts-tiandy/",
+    "https://multitecnologiavyv.com/producto/camara-ip-lpr-4mp-tipo-bala-motorizada-2-8-12-mm-tc-c34lq-2-8-tiandy/",
+    "https://whitepapers.axis.com/en/pixel-density-based-on-iec-62676-4-2014"
+  ]
+}

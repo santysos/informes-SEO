@@ -1,0 +1,97 @@
+{
+  "n": 20,
+  "slug": "router-wifi-6-para-negocio",
+  "title": "Router WiFi 6 para negocio: cuándo vale la pena cambiar",
+  "focus_kw": "router WiFi 6",
+  "meta_desc": "Muchos celulares, pagos con datáfono y cámaras WiFi: cuándo un router WiFi 6 mejora la red de tu local y cuándo el problema está en otro lado.",
+  "excerpt": "Qué cambia un router WiFi 6 en un local con muchos dispositivos, qué significa AX1800, qué equipos necesitan adaptador y cuándo no vale la pena cambiar.",
+  "category": "Redes y seguridad",
+  "tags": [
+    "router WiFi 6",
+    "LB-Link",
+    "redes",
+    "wifi para negocios",
+    "802.11ax"
+  ],
+  "featured": {
+    "pexels_query": "wifi router on desk cafe",
+    "alt": "Router inalámbrico con antenas sobre un escritorio"
+  },
+  "inline_image": {
+    "pexels_query": "restaurant customers using phones",
+    "alt": "Clientes de un restaurante usando sus celulares en las mesas",
+    "after_section": 2
+  },
+  "intro_html": "<p>A las 13h00 el restaurante está lleno: 40 celulares de clientes, el datáfono, la tablet de pedidos y dos cámaras WiFi. El plan de internet es bueno, pero el pago con tarjeta tarda y alguien reclama que el WiFi «no carga». Cuando el local está vacío, todo vuela.</p><p>Ese patrón, rápido con pocos y lento con muchos, es el caso típico en el que un <strong>router WiFi 6</strong> hace diferencia. En esta guía te explicamos qué cambia, qué significa la cifra de 1800 Mbps y cuándo cambiar de router no resuelve el problema.</p>",
+  "sections": [
+    {
+      "h2": "La respuesta corta: cambia cuando el problema son muchos dispositivos a la vez",
+      "html": "<p>WiFi 6 no hace más rápido tu plan de internet. Lo que mejora es cómo el router reparte la conexión entre muchos equipos al mismo tiempo. Según la Wi-Fi Alliance, la organización que certifica el estándar, WiFi 6 ofrece mayor capacidad y mejor rendimiento en ambientes con muchos dispositivos.</p><p>Si tu red se pone lenta en hora pico y anda bien el resto del día, vale la pena cambiar. Si es lenta siempre, revisa primero el plan y la cobertura.</p><p>Es un cambio típico en cafeterías y restaurantes de Quito y Cuenca que ofrecen WiFi a sus clientes, en hostales de Baños con huéspedes que conectan dos o tres equipos cada uno, y en oficinas de Guayaquil que sumaron cámaras WiFi y celulares a una red pensada para cuatro computadoras.</p><p>Si instalas redes, el catálogo de la marca está en <a href=\"https://multitecnologiavyv.com/marca/lb-link/\">LB-Link</a> y el resto en <a href=\"https://multitecnologiavyv.com/categoria-producto/networking-redes/\">networking y redes</a>.</p>"
+    },
+    {
+      "h2": "Qué trae WiFi 6 que un router viejo no tiene",
+      "html": "<p>La Wi-Fi Alliance resume las mejoras en cuatro tecnologías:</p><ul><li><strong>OFDMA:</strong> divide cada canal para atender varios equipos en el mismo turno, en lugar de uno por uno.</li><li><strong>MU-MIMO multiusuario:</strong> permite transferir más datos a la vez a distintos dispositivos.</li><li><strong>Target Wake Time:</strong> organiza cuándo «despierta» cada equipo, lo que ahorra batería en celulares y sensores.</li><li><strong>1024-QAM:</strong> mete más datos en la misma señal cuando el equipo está cerca del router.</li></ul><p>En un local con muchos celulares, OFDMA es la que más se nota: el datáfono ya no espera a que termine el video que alguien mira en la mesa del fondo.</p>"
+    },
+    {
+      "h2": "Qué significa 1800 Mbps en la caja",
+      "html": "<p>El <a href=\"https://multitecnologiavyv.com/producto/router-lb-link-wifi6-1800-mbps/\">router LB-Link WiFi 6 de 1800 Mbps</a> pertenece a la clase AX1800. Esa cifra es la suma de las velocidades máximas teóricas de sus bandas, no lo que vas a medir en un celular. Un solo equipo recibe una fracción de eso, y nunca más de lo que entrega tu plan de internet.</p><table><thead><tr><th>Situación del local</th><th>Router que encaja</th><th>Por qué</th></tr></thead><tbody><tr><td>Oficina de 3 a 5 personas, pocos equipos</td><td><a href=\"https://multitecnologiavyv.com/producto/router-lb-link-wr450h-300mbps-wifi-4x/\">LB-Link WR450H 300 Mbps</a></td><td>WiFi 4 alcanza para navegación y correo</td></tr><tr><td>Restaurante, tienda o consultorio con WiFi para clientes</td><td>LB-Link WiFi 6 1800 Mbps</td><td>Reparte mejor la conexión entre muchos celulares</td></tr><tr><td>Oficina con PCs de escritorio cerca del router</td><td>WiFi 6 + cable a las PCs fijas</td><td>El cable libera el WiFi para los portátiles</td></tr><tr><td>Local grande o de dos pisos</td><td>WiFi 6 + puntos adicionales cableados</td><td>Un solo router no cubre todo</td></tr></tbody></table>"
+    },
+    {
+      "h2": "Los equipos también tienen que ser WiFi 6",
+      "html": "<p>Un router WiFi 6 sigue atendiendo a los equipos viejos, pero estos se conectan con su estándar anterior y no aprovechan las mejoras. Los celulares de gama media recientes ya traen WiFi 6; muchas PCs de escritorio y laptops antiguas no.</p><p>Para esas máquinas hay dos salidas: el <a href=\"https://multitecnologiavyv.com/producto/adaptador-wdn1800-ax1800-mbps-wifi6-usb3-0/\">adaptador USB WDN1800 AX1800 WiFi 6</a>, que se conecta en un puerto USB 3.0, o la <a href=\"https://multitecnologiavyv.com/producto/tarjeta-pci-exp-ax210-wifi6-bt5-2-5400mbps-tres-bandas-802-11-ac-ax/\">tarjeta PCI Express AX210</a> para PCs de escritorio, que suma Bluetooth 5.2. Y para las PCs fijas, un <a href=\"https://multitecnologiavyv.com/producto/switch-rj45-8-puertos-10-100-1000-1gbps/\">switch LB-Link de 8 puertos gigabit</a> con cable sigue siendo lo más estable.</p>"
+    },
+    {
+      "h2": "Cómo hacer el cambio sin dejar al local sin internet",
+      "html": "<ol><li><strong>Mide antes.</strong> Haz una prueba de velocidad en hora pico y en hora tranquila, cerca y lejos del router.</li><li><strong>Anota la configuración actual:</strong> nombre de la red, clave y cualquier IP fija de impresoras o cámaras.</li><li><strong>Instala fuera de horario</strong>, con el mismo nombre de red y clave, para que los equipos se reconecten solos.</li><li><strong>Separa la red de clientes</strong> de la red de caja, datáfono y cámaras, si el router lo permite.</li><li><strong>Ubica el router en alto y al centro</strong>, lejos del microondas y de paredes gruesas.</li><li><strong>Mide otra vez en hora pico</strong> y compara con la primera medición.</li></ol><h3>La seguridad del WiFi del local</h3><p>Un router nuevo es una buena ocasión para ordenar la seguridad. Cambia la clave de administración que viene de fábrica, usa el cifrado más alto que ofrezca el equipo y no compartas con los clientes la misma red donde están la caja y las cámaras. Si el router tiene red de invitados, actívala para el público.</p><p>Cambia la clave de la red de clientes cada cierto tiempo y anótala en un lugar que solo vea el personal. Y actualiza el firmware cuando el fabricante publique una versión nueva.</p>"
+    },
+    {
+      "h2": "2,4 GHz o 5 GHz: qué banda para cada equipo",
+      "html": "<p>En los routers de doble banda, cada banda tiene su papel. La de 2,4 GHz llega más lejos y atraviesa mejor las paredes, pero se satura más rápido porque la usan casi todos los equipos del vecindario. La de 5 GHz es más rápida y menos congestionada, con menor alcance.</p><ul><li><strong>Celulares y laptops cerca del router:</strong> 5 GHz.</li><li><strong>Equipos lejos o detrás de varias paredes:</strong> 2,4 GHz.</li><li><strong>Cámaras WiFi, enchufes inteligentes y equipos sencillos:</strong> muchos trabajan solo en 2,4 GHz; revisa la ficha antes de separar redes.</li></ul><p>Si el router permite redes con nombres distintos por banda, úsalas para ordenar: la de 5 GHz para el personal y la de 2,4 GHz para cámaras y equipos fijos.</p>"
+    },
+    {
+      "h2": "Cuándo NO vale la pena cambiar a un router WiFi 6",
+      "html": "<ul><li><strong>El plan de internet es el límite.</strong> Si contrataste poco ancho de banda, ningún router lo multiplica.</li><li><strong>El problema es la cobertura.</strong> Si la señal no llega al fondo del local, necesitas otro punto de acceso, no un router más rápido.</li><li><strong>Pocos equipos y todos antiguos.</strong> Tres PCs con WiFi 4 no notan el cambio; un cable de red sí.</li></ul>"
+    }
+  ],
+  "products": [
+    11562,
+    11563,
+    7987,
+    7680,
+    7986
+  ],
+  "cta_mid": {
+    "title": "¿Tu red se pone lenta en hora pico?",
+    "text": "Cuéntanos cuántos equipos se conectan y el tamaño del local, y te decimos si te conviene un router WiFi 6.",
+    "wa_text": "Hola, vengo del artículo de router WiFi 6 y quiero saber si me conviene cambiar"
+  },
+  "cta_end": {
+    "title": "Routers y adaptadores LB-Link por mayor",
+    "text": "Crea tu cuenta comercial y ve precios de distribuidor en routers, adaptadores WiFi y switches.",
+    "wa_text": "Hola, vengo del artículo de router WiFi 6 y quiero cotizar al por mayor"
+  },
+  "faq": [
+    {
+      "q": "¿Un router WiFi 6 aumenta la velocidad de mi internet?",
+      "a": "No aumenta el plan que contrataste. Lo que mejora es el reparto de la conexión cuando hay muchos equipos conectados al mismo tiempo."
+    },
+    {
+      "q": "¿Mis equipos viejos funcionan con un router WiFi 6?",
+      "a": "Sí, se conectan con su estándar anterior. Para que una PC aproveche WiFi 6 necesita un adaptador USB o una tarjeta compatible."
+    },
+    {
+      "q": "¿Qué significa AX1800 en un router?",
+      "a": "Es la suma de las velocidades máximas teóricas de las bandas del router, alrededor de 1800 Mbps. Un solo dispositivo recibe bastante menos y nunca más que tu plan."
+    },
+    {
+      "q": "¿Conviene WiFi 6 para cámaras de seguridad WiFi?",
+      "a": "Ayuda a que la red no se sature cuando hay muchas cámaras y celulares juntos. Revisa la banda de cada cámara y, si puedes, ponlas en una red separada de la de clientes."
+    }
+  ],
+  "fuentes": [
+    "https://www.wi-fi.org/discover-wi-fi/wi-fi-certified-6",
+    "https://multitecnologiavyv.com/producto/router-lb-link-wifi6-1800-mbps/",
+    "https://multitecnologiavyv.com/producto/adaptador-wdn1800-ax1800-mbps-wifi6-usb3-0/",
+    "https://multitecnologiavyv.com/producto/tarjeta-pci-exp-ax210-wifi6-bt5-2-5400mbps-tres-bandas-802-11-ac-ax/"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "n": 4,
+  "slug": "reloj-biometrico-control-de-asistencia",
+  "title": "Reloj biométrico para control de asistencia: guía Control iD",
+  "focus_kw": "reloj biométrico control de asistencia",
+  "meta_desc": "Huella o rostro, cuántos empleados, software de nómina y datos biométricos: cómo elegir un reloj biométrico Control iD para registrar la asistencia.",
+  "excerpt": "Qué diferencia hay entre un reloj de asistencia y un control de acceso, cuándo conviene huella o rostro, qué equipos Control iD sirven para marcar y qué dice la ley sobre jornada y datos biométricos.",
+  "category": "Redes y seguridad",
+  "tags": [
+    "reloj biométrico",
+    "control de asistencia",
+    "Control iD",
+    "reconocimiento facial",
+    "nómina"
+  ],
+  "featured": {
+    "file": "img/reloj-biometrico-control-id-asistencia.webp",
+    "alt": "Terminales Control iD de reconocimiento facial y huella en un maletín de demostración"
+  },
+  "inline_image": {
+    "file": "img/control-id-terminal-reconocimiento-facial.webp",
+    "alt": "Reloj biométrico Control iD con reconocimiento facial junto a una laptop de configuración",
+    "after_section": 2
+  },
+  "intro_html": "<p>A fin de mes, la persona de talento humano abre el cuaderno de firmas y empieza la pelea: horas que no cuadran, un «llegué a las 8, pero firmé después» y horas extra que nadie puede probar. En una empresa de 15 personas eso consume un día entero; con 60, no hay forma de hacerlo bien.</p><p>Un <strong>reloj biométrico para control de asistencia</strong> resuelve ese cierre: cada persona marca con su rostro o su huella y el sistema arma el reporte. En esta guía te explicamos en qué se diferencia de un control de acceso, qué equipos Control iD sirven para marcar asistencia, cómo elegir entre huella y rostro, y qué cuidar con los datos biométricos de tu personal en Ecuador.</p>",
+  "sections": [
+    {
+      "h2": "La respuesta corta: rostro si son muchos, huella si son pocos y el lugar es limpio",
+      "html": "<p>Para oficinas y empresas con mucho personal, un terminal de reconocimiento facial como el <a href=\"https://multitecnologiavyv.com/producto/control-de-acceso-idface-3000-faces-rfid-mifare-qr-pin-control-id/\">iDFace de Control iD</a> marca sin contacto y no forma fila en la entrada. Para equipos pequeños, el <a href=\"https://multitecnologiavyv.com/producto/control-de-acceso-idflex-v-2-huella-rfid-mifare-pin-control-id/\">iDFlex V2 con huella, tarjeta y PIN</a> cumple bien y Control iD lo ubica en su línea de control de asistencia.</p><p>Lo que define la compra no es el lector sino el software: el reloj registra la marcación y un programa la convierte en horas trabajadas, atrasos y horas suplementarias. Pregunta eso primero.</p>"
+    },
+    {
+      "h2": "Asistencia y control de acceso: el mismo equipo, dos trabajos distintos",
+      "html": "<p>Un control de acceso decide si la puerta se abre. Un reloj de asistencia registra a qué hora llegó y salió cada persona, para la nómina. Los terminales Control iD hacen las dos cosas, pero la instalación y el uso cambian:</p><ul><li><strong>Solo asistencia:</strong> el equipo va en la pared de ingreso, conectado a la red, sin cerradura. Lo importante son los reportes.</li><li><strong>Solo acceso:</strong> el equipo manda a una cerradura eléctrica y lleva botón de salida, fuente con respaldo y permisos por horario. Lo explicamos en nuestra guía de <a href=\"https://multitecnologiavyv.com/redes-y-seguridad/control-de-acceso-oficinas/\">control de acceso para oficinas</a>.</li><li><strong>Las dos cosas:</strong> la misma marcación abre la puerta y queda en el reporte de asistencia. Es común en bodegas y oficinas con un solo ingreso de personal.</li></ul><p>Si el cliente solo quiere saber quién llegó tarde, no le vendas cerradura ni electroimán: te sale más barato y lo instalas en una mañana.</p>"
+    },
+    {
+      "h2": "Qué equipos Control iD sirven para marcar asistencia",
+      "html": "<table><thead><tr><th>Equipo</th><th>Cómo identifica</th><th>Para qué empresa</th></tr></thead><tbody><tr><td>iDFace</td><td>Rostro, tarjeta MIFARE, QR y PIN; pantalla táctil de 3,5\"</td><td>Oficinas y locales con 20 a 200 personas</td></tr><tr><td>iDFace Max</td><td>Rostro y tarjeta; pantalla de 7\"</td><td>Plantas, colegios y empresas con varios turnos</td></tr><tr><td>iDFlex V2</td><td>Huella, tarjeta MIFARE y PIN</td><td>Oficinas pequeñas, consultorios y talleres</td></tr><tr><td>iDAccess Nano</td><td>Huella, tarjeta de 125 kHz y PIN</td><td>Puertas internas; pensado para acceso</td></tr></tbody></table><p>Según la ficha de Control iD, el iDFace admite más de 200.000 usuarios registrados, tiene grado de protección IP65 y trae dos cámaras Full HD, una de luz visible y otra infrarroja, con detección de rostro vivo. Eso último importa en asistencia: una foto en el celular no sirve para marcar por un compañero. Para el iDFlex, el fabricante declara capacidad para más de 6.000 huellas y más de 200.000 registros.</p><p>El catálogo completo está en <a href=\"https://multitecnologiavyv.com/categoria-producto/vigilancia-y-seguridad/controles-de-acceso/\">controles de acceso</a> y en la página de la marca <a href=\"https://multitecnologiavyv.com/marca/control-id/\">Control iD</a>.</p>"
+    },
+    {
+      "h2": "El software: de la marcación al reporte de nómina",
+      "html": "<p>Los terminales traen un software web integrado para ver registros y reglas desde el navegador. Para el cálculo de asistencia, Control iD ofrece RHiD, una plataforma en la nube que se usa desde el navegador o desde una app, con turnos y horarios configurables. El fabricante aclara que algunas funciones dependen de licencias, así que confírmalas antes de cotizar.</p><p>El Código del Trabajo fija la jornada máxima en ocho horas diarias y cuarenta semanales (art. 47), y pone límite a las horas suplementarias: cuatro en un día y doce en la semana, con recargo del 50 % hasta las 24h00 y del 100 % entre las 24h00 y las 06h00 (art. 55). Con marcaciones confiables, ese cálculo sale del reporte y no de la memoria de nadie.</p>"
+    },
+    {
+      "h2": "Cómo instalar un reloj biométrico sin que falle la primera semana",
+      "html": "<ol><li><strong>Cuenta usuarios y turnos.</strong> Con más de 30 personas entrando a la misma hora, el rostro evita la fila.</li><li><strong>Elige la pared.</strong> A la altura de la cara, sin ventana ni puerta de vidrio detrás: el contraluz complica la lectura.</li><li><strong>Lleva cable de red.</strong> Ethernet es más estable que wifi para descargar marcaciones.</li><li><strong>Protege la energía.</strong> El iDFace usa fuente externa de 12 V 2 A; conéctala a un UPS.</li><li><strong>Enrola con calma.</strong> Registra a cada persona con buena luz y prueba su marcación antes de que se vaya.</li><li><strong>Corre un mes en paralelo.</strong> Compara el reporte con el registro anterior antes de pagar la nómina con él.</li></ol>"
+    },
+    {
+      "h2": "Datos biométricos: lo que exige la ley de protección de datos",
+      "html": "<p>La Ley Orgánica de Protección de Datos Personales define el dato biométrico como el que permite identificar a una persona por sus características físicas, «como imágenes faciales o datos dactiloscópicos», y lo pone entre los datos sensibles (art. 4). Su tratamiento está prohibido salvo excepciones, entre ellas el consentimiento explícito del titular o el cumplimiento de obligaciones del ámbito laboral (art. 26).</p><p>En la práctica: informa por escrito al personal para qué se usa el registro, ofrece tarjeta o PIN a quien no quiera marcar con el rostro y limita quién puede ver la base. Si tienes dudas sobre tu caso, consúltalo con tu asesor legal.</p>"
+    },
+    {
+      "h2": "Cuándo NO te conviene un reloj biométrico",
+      "html": "<ul><li><strong>Equipos de campo.</strong> Si tu gente arranca en la obra o en ruta, un reloj en la oficina de Quito no registra nada; ahí sirve más una marcación desde app.</li><li><strong>Menos de cinco personas con horario flexible.</strong> El costo del equipo pesa más que el problema.</li><li><strong>Talleres con manos sucias o con cortes.</strong> La huella lee mal: elige rostro o tarjeta.</li><li><strong>Sin quién saque los reportes.</strong> Un reloj que nadie revisa es una pared decorada.</li></ul><p>Si eres instalador en Ambato, Riobamba o Guayaquil, despachamos los equipos desde Quito y te ayudamos a escoger el modelo antes de cotizar.</p>"
+    }
+  ],
+  "products": [
+    9467,
+    11914,
+    9468,
+    9465
+  ],
+  "cta_mid": {
+    "title": "¿Huella o rostro para tu empresa?",
+    "text": "Cuéntanos cuántas personas marcan y en cuántos turnos, y te recomendamos el equipo Control iD.",
+    "wa_text": "Hola, vengo del artículo de reloj biométrico para control de asistencia y quiero saber qué equipo me conviene"
+  },
+  "cta_end": {
+    "title": "Equipos Control iD por mayor",
+    "text": "Crea tu cuenta comercial y ve precios de distribuidor en relojes biométricos, lectores y accesorios.",
+    "wa_text": "Hola, vengo del artículo de reloj biométrico para control de asistencia y quiero cotizar equipos Control iD"
+  },
+  "faq": [
+    {
+      "q": "¿Un control de acceso sirve también como reloj de asistencia?",
+      "a": "Sí, los terminales Control iD registran cada marcación y esos datos sirven para la asistencia. La diferencia está en la instalación: para asistencia no hace falta cerradura, y para el cálculo de horas necesitas un software como RHiD."
+    },
+    {
+      "q": "¿Qué es mejor para marcar asistencia, huella o rostro?",
+      "a": "El rostro marca sin contacto y es más rápido cuando entra mucha gente a la vez. La huella funciona bien en grupos pequeños y en oficinas, pero lee peor con manos sucias o con cortes."
+    },
+    {
+      "q": "¿Se puede engañar al reloj facial con una foto?",
+      "a": "El iDFace trae detección de rostro vivo y usa una cámara infrarroja además de la de luz visible. Ese diseño está pensado para rechazar fotos y pantallas."
+    },
+    {
+      "q": "¿Necesito el consentimiento de los empleados para usar biometría?",
+      "a": "La ley ecuatoriana trata los datos biométricos como sensibles y solo permite usarlos en casos puntuales, como el consentimiento explícito o las obligaciones laborales. Informa por escrito al personal y ofrece una alternativa como tarjeta o PIN."
+    }
+  ],
+  "fuentes": [
+    "https://www.controlid.com.br/manual/idface-datasheet-es.pdf",
+    "https://www.controlid.com.br/en/time-attendance/",
+    "https://www.controlid.com.br/en/time-attendance/idflex/",
+    "https://www.controlid.com.br/en/time-attendance/idface-max/",
+    "https://www.controlid.com.br/en/time-attendance/rhid/",
+    "https://www.trabajo.gob.ec/wp-content/uploads/2024/01/CODIGO_DEL_TRABAJO-CT.pdf",
+    "https://consejodecomunicacion.gob.ec/wp-content/uploads/downloads/2021/07/lotaip/Ley%20Org%C3%A1nica%20de%20Protecci%C3%B3n%20de%20Datos%20Personales.pdf",
+    "https://multitecnologiavyv.com/producto/control-de-acceso-idface-3000-faces-rfid-mifare-qr-pin-control-id/"
+  ]
+}

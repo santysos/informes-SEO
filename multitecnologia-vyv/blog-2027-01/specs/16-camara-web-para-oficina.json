@@ -1,0 +1,97 @@
+{
+  "n": 16,
+  "slug": "camara-web-para-oficina",
+  "title": "Cámara web para oficina: 720p o 1080p y qué micrófono",
+  "focus_kw": "cámara web para oficina",
+  "meta_desc": "720p o 1080p, micrófono integrado o audífono, luz y conexión: cómo elegir la cámara web para las reuniones de tu oficina sin comprar de más.",
+  "excerpt": "Cuándo alcanza una cámara 720p y cuándo conviene 1080p, si el micrófono integrado basta o hace falta audífono, y cómo dejar lista la estación para videollamadas.",
+  "category": "Componentes y accesorios",
+  "tags": [
+    "cámara web",
+    "videollamadas",
+    "VT",
+    "Deltatech",
+    "teletrabajo"
+  ],
+  "featured": {
+    "pexels_query": "webcam on monitor video call office",
+    "alt": "Cámara web sobre el monitor de una computadora de oficina"
+  },
+  "inline_image": {
+    "file": "img/audifonos-call-center-vt.webp",
+    "alt": "Exhibición de audífonos VT para call center y un altavoz de conferencia sobre una mesa",
+    "after_section": 3
+  },
+  "intro_html": "<p>La gerente aparece en la reunión con la cara en sombra, el audio suena a lata y alguien pregunta por tercera vez «¿me escuchan?». La laptop tiene cámara, pero está en una base, mirando al techo, y el monitor externo no tiene ninguna. En muchas oficinas el problema de las videollamadas se arregla con una cámara de escritorio y un buen micrófono.</p><p>En esta guía te explicamos cómo elegir la <strong>cámara web para oficina</strong>: cuándo basta 720p, cuándo conviene 1080p, si el micrófono integrado alcanza y qué ajustes valen más que la resolución.</p>",
+  "sections": [
+    {
+      "h2": "La respuesta corta: 1080p para quien da la cara, 720p para el resto",
+      "html": "<p>Para gerencia, ventas y cualquiera que presente a clientes, una cámara <strong>1080p</strong> (1920×1080) da una imagen más nítida y aguanta mejor el recorte cuando la plataforma ajusta el encuadre. Para soporte interno y reuniones de equipo, una <strong>720p</strong> (1280×720) cumple y pesa menos en la conexión.</p><p>En audio, la regla cambia: si la persona habla en un espacio compartido, un audífono con micrófono le gana a cualquier micrófono integrado.</p>"
+    },
+    {
+      "h2": "Qué opciones hay en nuestro catálogo",
+      "html": "<table><thead><tr><th>Modelo</th><th>Resolución</th><th>Audio</th><th>Para quién</th></tr></thead><tbody><tr><td><a href=\"https://multitecnologiavyv.com/producto/web-cam-v100/\">VT V100</a></td><td>1080p (1920×1080)</td><td>Micrófono estéreo integrado</td><td>Gerencia, ventas, salas pequeñas</td></tr><tr><td><a href=\"https://multitecnologiavyv.com/producto/camara-web-1080p-mod-a5/\">Deltatech A5</a></td><td>1080p</td><td>Consulta la ficha</td><td>Estaciones de trabajo</td></tr><tr><td><a href=\"https://multitecnologiavyv.com/producto/camara-web-720p-mod-q2/\">Deltatech Q2</a></td><td>720p</td><td>Consulta la ficha</td><td>Soporte, aulas, reuniones internas</td></tr></tbody></table><p>La VT V100 se conecta por USB 2.0 sin instalar controladores y su ficha indica compatibilidad con Teams, Zoom, Google Meet y Skype. Las tres están en <a href=\"https://multitecnologiavyv.com/categoria-producto/accesorios-computadoras/camara-web/\">cámaras web</a>.</p>"
+    },
+    {
+      "h2": "La luz y la ubicación pesan más que los megapíxeles",
+      "html": "<p>Una 1080p frente a una ventana muestra una silueta. Una 720p con la luz de frente se ve bien. Antes de subir de resolución, revisa esto:</p><ul><li><strong>Luz de frente o de lado</strong>, nunca detrás de la persona.</li><li><strong>Cámara a la altura de los ojos</strong>, sobre el monitor externo y no en la laptop que está a un costado.</li><li><strong>Fondo ordenado</strong>: un archivador desordenado distrae más que una imagen algo menos nítida.</li><li><strong>Tapa de privacidad</strong> para cuando no estás en llamada; hay un <a href=\"https://multitecnologiavyv.com/producto/cubre-lente-para-camara-web-laptop/\">cubre lente para cámara web</a> que se pega en el marco.</li></ul>"
+    },
+    {
+      "h2": "Micrófono integrado o audífono: depende del ruido",
+      "html": "<p>El micrófono de la cámara capta la sala completa: sirve para una persona en una oficina cerrada o para una mesa pequeña con tres personas. En un espacio abierto, capta también al compañero de al lado y al teclado.</p><p>Para quien pasa el día en llamadas, un audífono USB con micrófono de brazo es lo que ordena el audio. Los audífonos VT de nuestro catálogo, como el <a href=\"https://multitecnologiavyv.com/producto/audifono-para-call-center-monoaural-vt1000m-y-cable-usb01-compatible-con-softphone-skype-teams-avaya-cisco-jabber-3cx/\">VT1000M monoaural USB</a>, son compatibles con softphones como Teams y Skype. Tienes más modelos en <a href=\"https://multitecnologiavyv.com/categoria-producto/audifonos-y-parlantes/audifonos-vt/\">audífonos VT</a>.</p><p>Para quien graba clases o capacitaciones, un micrófono USB de pedestal mejora la voz sin ocupar la cabeza.</p>"
+    },
+    {
+      "h2": "Cómo dejar lista una estación de videollamada",
+      "html": "<ol><li><strong>Conecta la cámara a un puerto USB directo</strong> de la PC, no a un hub sin alimentación.</li><li><strong>Elige la cámara y el micrófono</strong> en la configuración de Teams, Zoom o Meet: muchas veces la app sigue usando los de la laptop.</li><li><strong>Haz una llamada de prueba</strong> y mira cómo te ve el otro lado, con la luz real de la oficina.</li><li><strong>Usa cable de red</strong> si la imagen se congela: el wifi saturado afecta más que la resolución.</li><li><strong>Deja una etiqueta</strong> con qué cámara y qué audífono usa cada puesto, para soporte.</li></ol><p>Si la PC está debajo del escritorio, mide la distancia hasta el monitor antes de comprar. Un cable corto obliga a usar una extensión USB, y las extensiones largas sin alimentación son una causa común de imágenes que se cortan o cámaras que desaparecen a mitad de la reunión.</p><h3>Errores frecuentes al comprar cámaras web para la empresa</h3><ul><li><strong>Comprar por megapíxeles.</strong> Una cifra alta en la caja no compensa una mala ubicación ni una ventana detrás de la persona.</li><li><strong>Olvidar el audio.</strong> En una reunión se tolera una imagen regular; un audio malo obliga a repetir todo.</li><li><strong>No probar con la PC del cliente.</strong> Equipos antiguos con puertos USB flojos o compartidos dan cortes que parecen falla de la cámara.</li><li><strong>Dejar la cámara fija en una sola posición.</strong> Si la persona usa la laptop y el monitor, la cámara va donde mira la mayor parte del tiempo: casi siempre el monitor grande.</li><li><strong>No pensar en la privacidad.</strong> Una cámara siempre apuntando a un puesto genera incomodidad; la tapa resuelve el tema por muy poco.</li></ul>"
+    },
+    {
+      "h2": "Cómo equipar oficinas, aulas y consultorios",
+      "html": "<p>Cuando una empresa en Quito equipa a 30 personas, conviene no comprar todo igual: 1080p con micrófono para gerencia y comerciales, 720p para soporte y administración, y audífono para quien atiende llamadas. Las oficinas con sucursales en Cuenca o Loja suelen estandarizar el mismo modelo para que soporte resuelva todo por teléfono.</p><p>Si vendes a empresas, ofrece la cámara junto al audífono y la tapa de privacidad: es la misma compra y el cliente la agradece.</p><p>Fuera de la oficina tradicional, la cámara web tiene otros usos con necesidades distintas. En colegios y universidades que dictan clases híbridas, la cámara apunta al docente y a la pizarra, y lo que más importa es el micrófono: la voz del profesor tiene que llegar clara a quien está en casa.</p><p>En consultorios que atienden por videollamada, la imagen de frente y bien iluminada genera confianza en el paciente, y la tapa de privacidad tranquiliza entre consulta y consulta. En atención al cliente por video, una 720p con audífono rinde más que una 1080p con el micrófono de la sala.</p><p>En todos los casos, prueba la instalación con una llamada real antes de dar el trabajo por terminado.</p>"
+    },
+    {
+      "h2": "Cuándo NO te conviene comprar una cámara web",
+      "html": "<ul><li><strong>Llamadas ocasionales desde la laptop</strong> abierta frente a la persona: la cámara integrada basta.</li><li><strong>Salas de reunión para muchas personas:</strong> una cámara de escritorio no abarca una mesa larga; ahí hace falta un equipo de sala.</li><li><strong>El problema es el internet:</strong> si la imagen se congela con cualquier cámara, cambiarla no arregla nada.</li></ul>"
+    }
+  ],
+  "products": [
+    6974,
+    6732,
+    6733,
+    6734,
+    11554,
+    6882
+  ],
+  "cta_mid": {
+    "title": "¿Equipas una oficina completa?",
+    "text": "Dinos cuántos puestos y qué tipo de reuniones tienen, y te armamos la combinación de cámaras y audífonos.",
+    "wa_text": "Hola, vengo del artículo de cámara web para oficina y quiero saber qué modelo me conviene"
+  },
+  "cta_end": {
+    "title": "Cámaras web y audífonos por mayor",
+    "text": "Crea tu cuenta comercial y ve precios de distribuidor en cámaras web, audífonos VT y accesorios.",
+    "wa_text": "Hola, vengo del artículo de cámara web para oficina y quiero cotizar al por mayor"
+  },
+  "faq": [
+    {
+      "q": "¿Se nota la diferencia entre una cámara 720p y una 1080p?",
+      "a": "Sí, sobre todo en pantalla completa y cuando la plataforma recorta el encuadre. En una ventana pequeña dentro de una reunión grande, la diferencia es menor que la que produce una buena iluminación."
+    },
+    {
+      "q": "¿La cámara web necesita controladores?",
+      "a": "Las cámaras USB de oficina suelen funcionar al conectarlas. La VT V100, por ejemplo, es plug and play por USB 2.0."
+    },
+    {
+      "q": "¿Sirve el micrófono de la cámara web para reuniones?",
+      "a": "Sirve en una oficina cerrada o en una mesa pequeña. En espacios abiertos capta ruido de alrededor, y ahí conviene un audífono con micrófono."
+    },
+    {
+      "q": "¿Por qué Teams no reconoce mi cámara nueva?",
+      "a": "Casi siempre la app sigue seleccionando la cámara de la laptop. Entra en la configuración de dispositivos y elige la cámara USB."
+    }
+  ],
+  "fuentes": [
+    "https://multitecnologiavyv.com/producto/web-cam-v100/",
+    "https://multitecnologiavyv.com/producto/camara-web-1080p-mod-a5/",
+    "https://multitecnologiavyv.com/producto/camara-web-720p-mod-q2/"
+  ]
+}

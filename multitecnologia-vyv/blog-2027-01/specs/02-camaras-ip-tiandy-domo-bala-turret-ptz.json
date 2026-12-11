@@ -1,0 +1,108 @@
+{
+  "n": 2,
+  "slug": "camaras-ip-tiandy-domo-bala-turret-ptz",
+  "title": "Cámaras IP Tiandy: domo, bala, turret o PTZ, cuál usar",
+  "focus_kw": "cámaras IP Tiandy",
+  "meta_desc": "Cómo elegir entre las cámaras IP Tiandy de formato bala, domo, turret y PTZ según el lugar, con modelos reales del portafolio y las gamas AK, SK y LK.",
+  "excerpt": "Guía del portafolio de cámaras IP Tiandy por formato: bala, domo, turret, PTZ y modelos especiales, con el lugar donde rinde cada una y los modelos en stock.",
+  "category": "Redes y seguridad",
+  "tags": [
+    "Tiandy",
+    "cámaras IP",
+    "cámara domo",
+    "cámara bala",
+    "cámara turret"
+  ],
+  "featured": {
+    "file": "img/camaras-ip-tiandy-domo-turret.webp",
+    "alt": "Cámaras IP Tiandy tipo turret y bala sobre una mesa con un NVR, cable de red azul y folletos de la línea AK"
+  },
+  "inline_image": {
+    "pexels_query": "dome security camera ceiling office",
+    "alt": "Cámara de seguridad tipo domo instalada en el techo de una oficina",
+    "after_section": 2
+  },
+  "intro_html": "<p>Cuando un cliente pide «unas cámaras», casi nunca sabe qué formato necesita. Pregunta por precio y por si se ve de noche. La decisión del formato la tomas tú, y de ella dependen la altura de montaje, la protección contra golpes y lo que la cámara alcanza a ver.</p><p>Esta guía ordena el portafolio de <strong>cámaras IP Tiandy</strong> por formato: bala, domo, turret, PTZ y los modelos especiales de doble lente, panorámica y ojo de pez. Usamos los modelos que tenemos en stock en Quito, con los datos de su ficha, para que elijas según el lugar y no según la foto del catálogo.</p>",
+  "sections": [
+    {
+      "h2": "La respuesta corta: el lugar decide el formato",
+      "html": "<p>Bala para fachadas, patios y parqueaderos, donde la cámara se ve y disuade. Domo para techos interiores y lugares al alcance de la mano, porque la cúpula protege contra golpes. Turret para aleros y pasillos, cuando quieres el tamaño de un domo sin la cúpula que refleja el infrarrojo. PTZ cuando una persona va a mover la cámara y acercar la imagen en un área grande.</p><p>Dentro de cada formato, Tiandy separa sus cámaras en gamas: <strong>AK</strong> para entrada, <strong>SK</strong> para pequeña y mediana empresa y <strong>LK</strong> para proyectos profesionales. El formato responde «dónde va»; la gama responde «cuánta analítica y resolución hace falta».</p>"
+    },
+    {
+      "h2": "Bala: la cámara que se ve desde la calle",
+      "html": "<p>La bala es el formato más instalado en exteriores. Su visera protege el lente de la lluvia y su forma alargada deja espacio para infrarrojos de mayor alcance. La <a href=\"https://multitecnologiavyv.com/producto/camara-ip-ak-tipo-bala-2mp-2-8mm-color-ir-30m-fhd-mic-poe-ip67-tc-c321n-1cnb-tiandy/\">TC-C321N de la gama AK</a> trae 2 MP e infrarrojo de 30 m; la <a href=\"https://multitecnologiavyv.com/producto/camara-ip-sk-color-maker-tipo-bala-4mp-2-8mm-ir-50m-mic-poe-tc-c34qn-tiandy/\">TC-C34QN Color Maker de la gama SK</a> sube a 4 MP y 50 m de infrarrojo.</p><p>Úsala en fachadas, parqueaderos y cerramientos. Tiene un punto débil: queda a la vista y al alcance de quien quiera girarla, así que móntala alto y con el cable protegido dentro de la pared o en tubería.</p>"
+    },
+    {
+      "h2": "Domo y turret: parecidos por fuera, distintos de noche",
+      "html": "<p>El <strong>domo</strong> esconde la lente detrás de una cúpula transparente. No se sabe hacia dónde apunta y aguanta golpes: la <a href=\"https://multitecnologiavyv.com/producto/camara-ip-sk-tipo-domo-antibandalica-4mp-2-8mm-ir-30m-mic-poe-tc-c34kn-tiandy/\">TC-C34KN antivandálica de 4 MP</a> trae protección IP66 y es la que va en cajas, recepciones y pasillos de colegios.</p><p>La <strong>turret</strong> tiene la lente en una esfera sobre una base, sin cúpula. Como no hay plástico delante, el infrarrojo no rebota en la cúpula ni se ensucia la imagen nocturna con polvo o telarañas sobre ella. Tiandy clasifica la <a href=\"https://multitecnologiavyv.com/producto/camara-ip-sk-color-maker-tipo-domo-4mp-2-8mm-mic-poe-tc-c34xn-tiandy-2/\">TC-C34XN Color Maker de 4 MP</a> como turret. Es la que conviene bajo aleros, en garajes y en pasillos donde nadie la alcanza con la mano.</p><ul><li><strong>Domo:</strong> al alcance del público, interiores, cuando importa que no se vea la dirección.</li><li><strong>Turret:</strong> fuera del alcance, cuando la imagen nocturna pesa más que la resistencia al golpe.</li></ul>"
+    },
+    {
+      "h2": "Tabla para elegir el formato en obra",
+      "html": "<table><thead><tr><th>Formato</th><th>Dónde rinde</th><th>Qué cuidar</th><th>Modelo Tiandy de referencia</th></tr></thead><tbody><tr><td>Bala</td><td>Fachadas, parqueaderos, patios</td><td>Altura de montaje y cable protegido</td><td>TC-C321N (AK), TC-C34QN (SK)</td></tr><tr><td>Domo</td><td>Cajas, recepciones, aulas</td><td>Reflejo del IR si la cúpula se raya o ensucia</td><td>TC-C34KN, TC-C32KS</td></tr><tr><td>Turret</td><td>Aleros, garajes, pasillos</td><td>Montarla fuera del alcance de la mano</td><td>TC-C34XN Color Maker</td></tr><tr><td>PTZ</td><td>Áreas grandes con operador</td><td>Energía PoE de mayor potencia y soporte firme</td><td>TC-H324S de 25X</td></tr><tr><td>Doble lente</td><td>Entradas con dos direcciones</td><td>Canales del NVR: cuenta como más de una imagen</td><td>TC-C38RN (2 × 4 MP)</td></tr><tr><td>Ojo de pez</td><td>Locales pequeños desde el centro del techo</td><td>Imagen deformada en los bordes</td><td>TC-C35VN de 1,4 mm</td></tr></tbody></table>"
+    },
+    {
+      "h2": "PTZ y modelos especiales: cuándo salir de los tres formatos básicos",
+      "html": "<p>La PTZ gira, sube y acerca la imagen con zoom óptico. La <a href=\"https://multitecnologiavyv.com/producto/camara-ip-ptz-2-mp-25x-ir-150m-tc-h324s-tiandy/\">TC-H324S</a> trae zoom óptico de 25X e infrarrojo de hasta 150 m según su ficha. Le dedicamos una guía completa sobre cuándo conviene y cómo elegir el zoom, porque mal ubicada sale cara y graba poco.</p><p>Los modelos especiales resuelven casos puntuales: la <a href=\"https://multitecnologiavyv.com/producto/camara-doble-ip-sk-2x4mp-ir-50m-2-8mm-tc-c38rn-tiandy/\">cámara doble TC-C38RN</a> trae dos lentes de 4 MP en un mismo cuerpo para cubrir dos direcciones desde un solo punto; la <a href=\"https://multitecnologiavyv.com/producto/camara-ip-ojo-de-pez-5mp-1-4-mm-ir-30m-tc-c35vn-tiandy/\">ojo de pez TC-C35VN</a>, con lente de 1,4 mm, ve un local entero desde el centro del techo. Para ver todo el portafolio, revisa las <a href=\"https://multitecnologiavyv.com/categoria-producto/vigilancia-y-seguridad/div-camaras-ip/\">cámaras IP de la tienda</a> o la página de la <a href=\"https://multitecnologiavyv.com/marca/tiandy/\">marca Tiandy</a>.</p>"
+    },
+    {
+      "h2": "Cómo elegir formato y gama en cinco pasos",
+      "html": "<ol><li><strong>Recorre el sitio con el cliente</strong> y marca cada punto: interior o exterior, altura posible y si queda al alcance del público.</li><li><strong>Define qué necesita ver</strong> en cada punto: presencia de personas, rostros en la puerta o placas en la entrada del parqueadero.</li><li><strong>Elige el formato</strong> con la tabla de arriba.</li><li><strong>Elige la gama:</strong> AK si basta con ver y grabar; SK si el cliente quiere alertas de cruce de línea o perímetro; LK para pliegos corporativos.</li><li><strong>Suma canales y energía</strong> en el NVR y el switch antes de cotizar.</li></ol><p>Si el cliente todavía duda entre IP y análogo, la comparación está en <a href=\"https://multitecnologiavyv.com/redes-y-seguridad/camaras-ip-vs-analogas/\">cámaras IP vs análogas</a>. Despachamos desde Quito y enviamos a Guayaquil, Cuenca, Ambato y el resto del país.</p>"
+    },
+    {
+      "h2": "Color Maker, Starlight y Polar Day: qué dicen los nombres",
+      "html": "<p>Además del formato, en el nombre de cada cámara Tiandy aparece la tecnología de imagen nocturna. Conviene leerla antes de cotizar:</p><ul><li><strong>Color Maker:</strong> modelos que combinan infrarrojo con luz blanca de apoyo para dar imagen a color en la noche, como la <a href=\"https://multitecnologiavyv.com/producto/camara-ip-ak-color-maker-tipo-bala-2mp-2-8mm-ir-30m-fhd-mic-poe-ip67-tc-c321n-1anb-tiandy/\">TC-C321N Color Maker</a> de la gama AK.</li><li><strong>Starlight:</strong> sensores pensados para poca luz, como la <a href=\"https://multitecnologiavyv.com/producto/camara-ip-starlight-tipo-bala-2mp-2-8mm-ir-50m-tc-c324s/\">TC-C324S de 2 MP con IR de 50 m</a>.</li><li><strong>Polar Day:</strong> el nombre que Tiandy usa en modelos para muy baja luz; la ficha de la PTZ panorámica TC-H366V indica 0,0001 lux.</li></ul><p>En un parqueadero de Quito con alumbrado público, Color Maker suele dar color sin encender la luz blanca. En una finca sin luz, el infrarrojo hace el trabajo y la imagen sale en blanco y negro.</p>"
+    },
+    {
+      "h2": "Cuándo NO te conviene cada formato",
+      "html": "<ul><li><strong>Bala en un local con techo bajo:</strong> queda al alcance y cualquiera la gira; ahí va un domo.</li><li><strong>Domo bajo la lluvia sin alero:</strong> las gotas sobre la cúpula arruinan la imagen nocturna; usa bala o turret.</li><li><strong>Turret en una caja de atención al público:</strong> se puede tapar o mover con la mano.</li><li><strong>PTZ sin nadie que la opere</strong> ni rondas programadas: mientras mira a un lado, el otro queda sin grabar.</li><li><strong>Ojo de pez para reconocer rostros</strong> lejos del centro: la deformación de los bordes no da detalle.</li></ul>"
+    }
+  ],
+  "products": [
+    9488,
+    9495,
+    9503,
+    12748,
+    9492,
+    12678
+  ],
+  "cta_mid": {
+    "title": "¿Armando una cotización con varios formatos?",
+    "text": "Cuéntanos el sitio y te sugerimos el formato y la gama Tiandy para cada punto, con stock en Quito.",
+    "wa_text": "Hola, vengo del artículo de cámaras IP Tiandy y quiero ayuda para elegir formatos"
+  },
+  "cta_end": {
+    "title": "Cámaras IP Tiandy con precio de distribuidor",
+    "text": "Crea tu cuenta comercial y ve los precios de bala, domo, turret y PTZ para tus proyectos.",
+    "wa_text": "Hola, vengo del artículo de cámaras IP Tiandy, ¿me ayudan con una cotización?"
+  },
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre una cámara domo y una turret?",
+      "a": "El domo tiene la lente detrás de una cúpula transparente que resiste golpes y oculta la dirección. La turret no tiene cúpula, así que el infrarrojo no rebota y la imagen nocturna sale más limpia."
+    },
+    {
+      "q": "¿Qué cámara Tiandy va mejor en exteriores?",
+      "a": "La bala es la más usada en fachadas y parqueaderos, por su visera y su infrarrojo de mayor alcance. Revisa que la ficha indique IP66 o IP67 para lluvia y polvo."
+    },
+    {
+      "q": "¿Qué significan AK, SK y LK en Tiandy?",
+      "a": "Son las gamas de Tiandy: AK de entrada, SK para pequeña y mediana empresa y LK para proyectos profesionales. Cada gama tiene modelos en varios formatos."
+    },
+    {
+      "q": "¿Puedo mezclar formatos en un mismo NVR?",
+      "a": "Sí. El NVR recibe cámaras IP sin importar su forma; lo que cuenta son los canales, la resolución que decodifica y el ancho de banda de entrada."
+    }
+  ],
+  "fuentes": [
+    "https://multitecnologiavyv.com/producto/camara-ip-ak-tipo-bala-2mp-2-8mm-color-ir-30m-fhd-mic-poe-ip67-tc-c321n-1cnb-tiandy/",
+    "https://multitecnologiavyv.com/producto/camara-ip-sk-color-maker-tipo-bala-4mp-2-8mm-ir-50m-mic-poe-tc-c34qn-tiandy/",
+    "https://multitecnologiavyv.com/producto/camara-ip-sk-tipo-domo-antibandalica-4mp-2-8mm-ir-30m-mic-poe-tc-c34kn-tiandy/",
+    "https://multitecnologiavyv.com/producto/camara-ip-sk-color-maker-tipo-domo-4mp-2-8mm-mic-poe-tc-c34xn-tiandy-2/",
+    "https://multitecnologiavyv.com/producto/camara-ip-ptz-2-mp-25x-ir-150m-tc-h324s-tiandy/",
+    "https://multitecnologiavyv.com/producto/camara-doble-ip-sk-2x4mp-ir-50m-2-8mm-tc-c38rn-tiandy/",
+    "https://multitecnologiavyv.com/producto/camara-ip-ojo-de-pez-5mp-1-4-mm-ir-30m-tc-c35vn-tiandy/",
+    "https://en.tiandy.com/ak-network-camera/",
+    "https://ms.tiandy.com/spark/63692780.html",
+    "https://www.tiandyecuador.com/productostiandy"
+  ]
+}

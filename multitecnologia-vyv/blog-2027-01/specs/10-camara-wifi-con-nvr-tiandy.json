@@ -1,0 +1,104 @@
+{
+  "n": 10,
+  "slug": "camara-wifi-con-nvr-tiandy",
+  "title": "Cámara WiFi con NVR: cómo integrar cámaras Tiandy",
+  "focus_kw": "cámara WiFi con NVR",
+  "meta_desc": "Cómo conectar una cámara WiFi Tiandy a un NVR Tiandy en la misma red: requisitos, señal de 2,4 GHz, ancho de banda, energía y respaldo en microSD.",
+  "excerpt": "Paso a paso para centralizar cámaras WiFi Tiandy en un NVR Tiandy: misma red, cobertura de 2,4 GHz, ancho de banda del grabador y cuándo es mejor tirar cable.",
+  "category": "Redes y seguridad",
+  "tags": [
+    "cámara WiFi",
+    "NVR",
+    "Tiandy",
+    "EasyLive Plus",
+    "videovigilancia"
+  ],
+  "featured": {
+    "pexels_query": "wifi security camera home wall",
+    "alt": "Cámara de seguridad WiFi instalada en la pared de una casa"
+  },
+  "inline_image": {
+    "pexels_query": "network video recorder monitor surveillance",
+    "alt": "Monitor con varias cámaras de vigilancia grabadas por un NVR",
+    "after_section": 2
+  },
+  "intro_html": "<p>El cliente compró dos cámaras WiFi para la casa, después tres para el negocio, y ahora tiene cinco apps, cinco microSD y ninguna grabación ordenada. La pregunta llega por WhatsApp: ¿se pueden juntar todas en un grabador?</p><p>Con Tiandy, sí. Las cámaras WiFi de la marca se agregan a un NVR Tiandy siempre que estén en la misma red. Aquí va cómo integrar una <strong>cámara WiFi con NVR</strong>, qué revisar en la red antes de prometerlo y cuándo es mejor tender cable.</p>",
+  "sections": [
+    {
+      "h2": "La respuesta corta: misma red, un canal por cámara",
+      "html": "<p>La cámara WiFi se conecta al router; el NVR se conecta al mismo router por cable. Desde el NVR buscas la cámara en la red local, la agregas con su usuario y clave, y queda grabando en el disco duro como cualquier cámara IP. Cada cámara WiFi ocupa un canal del NVR, igual que una cableada.</p><p>Lo que cambia es el camino: la imagen viaja por el aire hasta el router y de ahí al grabador. Si la señal WiFi es débil, el NVR graba cortes. Por eso el trabajo real está en la red, no en el grabador.</p>"
+    },
+    {
+      "h2": "Qué cámaras WiFi Tiandy tenemos y qué trae cada una",
+      "html": "<table><thead><tr><th>Modelo</th><th>Uso</th><th>Datos de la ficha</th></tr></thead><tbody><tr><td><a href=\"https://multitecnologiavyv.com/producto/camara-wifi-tipo-tubo-2mp-2/\">TC-C32QN WiFi bala</a></td><td>Exterior</td><td>2 MP, IR 50 m y luz blanca 15 m, IP67, puerto RJ45, ONVIF S/T, 12 V con 7,5 W máximo, microSD 512 GB</td></tr><tr><td><a href=\"https://multitecnologiavyv.com/producto/camara-wifi-color-maker-pt-rj45-3mp-4mm-ir-50m-tc-h333d/\">TC-H333D PT exterior</a></td><td>Exterior con giro</td><td>3 MP (2304 × 1296), IR 30 m, luz blanca 15 m, IP66, WiFi o RJ45, auto-tracking</td></tr><tr><td><a href=\"https://multitecnologiavyv.com/producto/camara-wifi-pt-2mp-color-maker-4mm-2/\">TC-H322N PT interior</a></td><td>Interior</td><td>2 MP, giro de 350° horizontal y 90° vertical, IR 15 m, audio de dos vías</td></tr><tr><td><a href=\"https://multitecnologiavyv.com/producto/camara-wifi-pt-2mp-color-maker-4mm/\">TC-H322A tipo astronauta</a></td><td>Interior</td><td>2 MP, lente de 4 mm, 74°, alimentación 5 V por USB tipo C</td></tr></tbody></table><p>Todas trabajan en la banda de 2,4 GHz (802.11 b/g/n) y se configuran con la app EasyLive Plus. El resto del catálogo está en <a href=\"https://multitecnologiavyv.com/categoria-producto/vigilancia-y-seguridad/camaras-wifi/\">cámaras WiFi</a>.</p>"
+    },
+    {
+      "h2": "Antes de prometer: revisa la señal y el ancho de banda",
+      "html": "<p>La ficha de la TC-C32QN indica una tasa de bits de hasta 4 Mbps. Cinco cámaras así suman 20 Mbps que tienen que pasar por el aire de forma continua, día y noche. La velocidad nominal del router («300 Mbps») no es lo que llega a cada cámara: las paredes, la distancia y los equipos vecinos en 2,4 GHz la reducen.</p><ul><li><strong>Mide la señal</strong> en el punto exacto donde va la cámara, con el celular conectado a la misma red.</li><li><strong>Cuenta las paredes:</strong> en casas de Quito con muros de bloque o ladrillo, dos paredes ya bajan mucho la señal.</li><li><strong>Revisa el NVR:</strong> el ancho de banda de entrada debe superar la suma de todas las cámaras. Un NVR AK recibe hasta 60 Mbps según su ficha.</li></ul>"
+    },
+    {
+      "h2": "Cómo agregar una cámara WiFi Tiandy al NVR",
+      "html": "<ol><li><strong>Configura la cámara en la app EasyLive Plus</strong> y conéctala al WiFi del cliente.</li><li><strong>Reserva su IP en el router</strong> para que no cambie al reiniciarse y el NVR no la pierda.</li><li><strong>Conecta el NVR al mismo router</strong> por cable, en la misma red local.</li><li><strong>Busca dispositivos desde el NVR</strong>, elige la cámara y escribe su usuario y clave.</li><li><strong>Configura la grabación</strong>: continua o por movimiento, y el flujo principal en H.265 para ahorrar disco.</li><li><strong>Deja la microSD puesta</strong> como respaldo: la TC-C32QN lista ANR, que completa en el NVR lo grabado en la tarjeta durante un corte de red.</li></ol><p>Para un sistema de cuatro canales, el <a href=\"https://multitecnologiavyv.com/producto/nvr-ak-4-canales-ip-poe-vga-hdmi-rj45-2xusb-onvif-rtsp-r3104-tiandy/\">NVR AK R3104</a> admite hasta cuatro cámaras IP y discos de hasta 8 TB.</p>"
+    },
+    {
+      "h2": "Energía: inalámbrica no significa sin cable",
+      "html": "<p>La cámara WiFi no necesita cable de datos, pero sí energía. La bala exterior pide 12 V y la astronauta, 5 V por USB tipo C con su adaptador. En un local de Ambato o una casa en Ibarra, eso suele decidir la ubicación más que la señal: la cámara va donde hay un tomacorriente cerca.</p><p>Si de todos modos vas a llevar energía con cable hasta la cámara, evalúa tender UTP: una cámara PoE lleva datos y energía por el mismo cable y no depende del WiFi. La comparación está en <a href=\"https://multitecnologiavyv.com/redes-y-seguridad/camaras-ip-vs-analogas/\">cámaras IP vs análogas</a> y el cálculo de puertos en <a href=\"https://multitecnologiavyv.com/redes-y-seguridad/switch-poe-camaras-ip/\">switch PoE para cámaras IP</a>.</p>"
+    },
+    {
+      "h2": "Una red aparte para las cámaras: cuándo vale la pena",
+      "html": "<p>Si el negocio del cliente usa el mismo router para la caja, las computadoras y el WiFi de los clientes, las cámaras compiten con todo ese tráfico. En una cafetería de Cuenca o un local en el centro de Quito, a la hora pico la imagen se corta justo cuando más gente hay.</p><p>Una solución sencilla es poner un router o punto de acceso dedicado solo a las cámaras y al NVR, como el <a href=\"https://multitecnologiavyv.com/producto/router-lb-link-wr450h-300mbps-wifi-4x/\">router LB-Link WR450H</a>, conectado por cable a la red principal. Así el tráfico de video queda separado y es más fácil revisar fallas.</p><ul><li><strong>Nombre de red propio</strong> para las cámaras, con clave distinta a la de los clientes.</li><li><strong>Router cerca de las cámaras</strong> y NVR por cable a ese router.</li><li><strong>Canal de 2,4 GHz menos ocupado</strong>: revísalo con una app de análisis WiFi en el celular.</li></ul>"
+    },
+    {
+      "h2": "Una sola app para ver todo: el NVR como centro",
+      "html": "<p>La ventaja que más valora el cliente aparece después de la instalación. En lugar de abrir cada cámara por separado en el celular, agrega el NVR a EasyLive Plus y ve todas las cámaras, WiFi y cableadas, desde un solo equipo. Las fichas de los NVR Tiandy indican acceso P2P y compatibilidad con EasyLive Plus.</p><p>La grabación también queda en un solo disco duro, con búsqueda por fecha y hora. Si un día se pierde la microSD de una cámara, el video sigue en el NVR.</p>"
+    },
+    {
+      "h2": "Cuándo NO te conviene una cámara WiFi con NVR",
+      "html": "<ul><li><strong>Bodegas o galpones grandes:</strong> la distancia al router hace que la señal no alcance; tiende cable.</li><li><strong>Más de cuatro o cinco cámaras en el mismo router:</strong> el tráfico continuo satura la red del cliente.</li><li><strong>Sitios donde la grabación tiene que ser continua sin cortes</strong>, como cajas o accesos: ahí va cable.</li><li><strong>Exteriores sin tomacorriente</strong> cerca: si igual hay que tender cable, mejor que sea UTP con PoE.</li></ul>"
+    }
+  ],
+  "products": [
+    12777,
+    12772,
+    12766,
+    12750,
+    9510,
+    11563
+  ],
+  "cta_mid": {
+    "title": "¿Tu cliente tiene cámaras WiFi sueltas?",
+    "text": "Te ayudamos a elegir el NVR Tiandy para centralizarlas y te decimos qué revisar en la red.",
+    "wa_text": "Hola, vengo del artículo de cámara WiFi con NVR y quiero centralizar cámaras Tiandy"
+  },
+  "cta_end": {
+    "title": "Cámaras WiFi y NVR Tiandy en Quito",
+    "text": "Crea tu cuenta comercial y ve precios de distribuidor en cámaras WiFi, NVR y routers.",
+    "wa_text": "Hola, vengo del artículo de cámara WiFi con NVR, ¿me ayudan con una cotización?"
+  },
+  "faq": [
+    {
+      "q": "¿Se puede conectar una cámara WiFi a un NVR?",
+      "a": "Sí, si la cámara y el NVR están en la misma red local. Con Tiandy, las cámaras WiFi de la marca se agregan a un NVR Tiandy como cualquier cámara IP."
+    },
+    {
+      "q": "¿La cámara WiFi ocupa un puerto PoE del NVR?",
+      "a": "No ocupa el puerto, porque llega por la red a través del router. Sí ocupa uno de los canales del grabador."
+    },
+    {
+      "q": "¿Qué pasa si se cae el WiFi?",
+      "a": "El NVR deja de recibir imagen de esa cámara mientras dure el corte. Si la cámara tiene microSD y soporta ANR, guarda ese tramo y lo completa al volver la red."
+    },
+    {
+      "q": "¿Las cámaras WiFi Tiandy funcionan en 5 GHz?",
+      "a": "Las que tenemos en stock indican WiFi de 2,4 GHz en su ficha. Asegúrate de que el router del cliente tenga esa banda activa."
+    }
+  ],
+  "fuentes": [
+    "https://multitecnologiavyv.com/producto/camara-wifi-tipo-tubo-2mp-2/",
+    "https://multitecnologiavyv.com/producto/camara-wifi-color-maker-pt-rj45-3mp-4mm-ir-50m-tc-h333d/",
+    "https://multitecnologiavyv.com/producto/camara-wifi-pt-2mp-color-maker-4mm-2/",
+    "https://multitecnologiavyv.com/producto/camara-wifi-pt-2mp-color-maker-4mm/",
+    "https://multitecnologiavyv.com/producto/nvr-ak-4-canales-ip-poe-vga-hdmi-rj45-2xusb-onvif-rtsp-r3104-tiandy/",
+    "https://www.tiandyecuador.com/productostiandy"
+  ]
+}

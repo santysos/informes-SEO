@@ -1,0 +1,98 @@
+{
+  "n": 8,
+  "slug": "protector-de-voltaje-joules-regulador",
+  "title": "Protector de voltaje: cuántos joules y VA necesitas",
+  "focus_kw": "protector de voltaje joules",
+  "meta_desc": "300 o 900 joules, 1000 o 4000 VA: qué protege un protector de voltaje, cuándo hace falta un regulador y en qué caso necesitas un UPS. Guía con tabla.",
+  "excerpt": "Qué significan los joules de un protector de voltaje, cómo calcular los VA de un regulador y cuándo ninguno de los dos alcanza y hace falta un UPS.",
+  "category": "Componentes y accesorios",
+  "tags": [
+    "protector de voltaje",
+    "regulador de voltaje",
+    "joules",
+    "AVR",
+    "protección de energía"
+  ],
+  "featured": {
+    "pexels_query": "power strip surge protector plugs",
+    "alt": "Regleta con varios enchufes conectados, protegida contra picos de voltaje"
+  },
+  "inline_image": {
+    "pexels_query": "electrical outlet wall plug closeup",
+    "alt": "Enchufe conectado a un tomacorriente de pared",
+    "after_section": 3
+  },
+  "intro_html": "<p>«Deme un protector de 900 joules». Esa frase llega al mostrador de una tienda de computación casi siempre después de un problema: se quemó la fuente de una PC, una refrigeradora quedó muda después de un corte o un router amaneció sin luces. El cliente sabe que necesita protección, pero no sabe si le sirve un protector, un regulador o un UPS.</p><p>En esta guía te explicamos qué significan los <strong>joules de un protector de voltaje</strong>, cómo leer los VA y los vatios de un regulador, y cómo elegir cada equipo según lo que conecta el cliente, con modelos APlus de nuestro catálogo.</p>",
+  "sections": [
+    {
+      "h2": "La respuesta corta: joules para los picos, VA para la carga",
+      "html": "<p>Los <strong>joules</strong> miden cuánta energía de un pico puede absorber el protector antes de que su pieza de protección, el varistor o MOV, se agote. A más joules, más margen: un protector de 900 joules aguanta más que uno de 300 J.</p><p>Los <strong>VA</strong> miden cuánta carga soporta un regulador. Ahí no se trata de picos sino de mantener el voltaje estable cuando baja o sube por un rato. Y si lo que necesitas es que el equipo siga encendido durante un corte, ninguno de los dos sirve: eso es trabajo de un UPS.</p>"
+    },
+    {
+      "h2": "Qué hace un protector de voltaje además de absorber picos",
+      "html": "<p>Los protectores APlus de nuestro catálogo cortan la energía cuando el voltaje sube o baja demasiado y la devuelven después de un retardo. El <a href=\"https://multitecnologiavyv.com/producto/protector-de-voltaje-15a-110v-300-joules-negro/\">PlusGuard 5B-15A de 300 joules</a>, por ejemplo, tiene selector de retardo de 15 segundos, 30 segundos o 3 minutos, control por microprocesador e indicadores LED.</p><p>Ese retardo importa: cuando vuelve la luz después de un corte, la red suele llegar con sobretensiones. Esperar antes de reconectar evita que el equipo reciba ese golpe. El retardo de 3 minutos se usa con equipos de compresor, como refrigeradoras, que necesitan tiempo antes de volver a arrancar.</p><p>El amperaje es el otro dato. A 110 V, un protector de 15 A soporta en teoría unos 1.650 W (110 × 15). Uno de 10 A llega a unos 1.100 W: alcanza para una PC con monitor, no para una cafetera y un microondas juntos.</p>"
+    },
+    {
+      "h2": "300 o 900 joules: cuál pedir según el equipo",
+      "html": "<table><thead><tr><th>Equipo</th><th>Qué hace</th><th>Dato que manda</th><th>Ejemplo en catálogo</th></tr></thead><tbody><tr><td>Protector 15 A 110 V, 300 J</td><td>Corta por alto y bajo voltaje; absorbe picos</td><td>Retardo de 15 s a 3 min</td><td><a href=\"https://multitecnologiavyv.com/producto/protector-de-voltaje-15a-110v-300-joules-negro/\">PlusGuard 5B-15A</a></td></tr><tr><td>Protector 15 A 110 V, 900 J</td><td>Lo mismo, con más margen para picos</td><td>900 joules</td><td><a href=\"https://multitecnologiavyv.com/producto/ap-protector-de-voltaje-15a-110v-900-joules-blanco/\">Protector 900 J blanco</a></td></tr><tr><td>Protector 10 A, 4 tomas, 900 J</td><td>Protege varios equipos de escritorio</td><td>4 tomas</td><td><a href=\"https://multitecnologiavyv.com/producto/ap-protector-de-voltaje-10a-110v-4-tomas-900-joules-blanco/\">Protector 4 tomas</a></td></tr><tr><td>Protector 20 A 220 V, 900 J</td><td>Para equipos que trabajan a 220 V</td><td>Voltaje 220 V</td><td><a href=\"https://multitecnologiavyv.com/producto/protector-de-voltaje-20a-220v-900-joules-blanco/\">Protector 220 V</a></td></tr><tr><td>Regulador 1000 VA / 500 W</td><td>Estabiliza el voltaje en 3 pasos</td><td>VA y vatios</td><td><a href=\"https://multitecnologiavyv.com/producto/ap-regulador-de-voltaje-1000va-500w-8-tomas-2-pto-rj11/\">PlusShield 1</a></td></tr><tr><td>Regulador 4000 VA / 2000 W</td><td>Estabiliza cargas grandes, pantalla LCD</td><td>VA y vatios</td><td><a href=\"https://multitecnologiavyv.com/producto/ap-regulador-de-voltaje-4000va-2000w-8-tomas-5-15r-1-toma-i-635-320-joules/\">PlusShield 9</a></td></tr></tbody></table><p>Regla práctica: 300 joules para un televisor o un router en zona tranquila; 900 joules para la PC de la oficina, el equipo de sonido o cualquier cosa cara que esté en una zona con tormentas o con cortes frecuentes.</p>"
+    },
+    {
+      "h2": "Cómo calcular los VA de un regulador",
+      "html": "<p>Un regulador mantiene el voltaje dentro de un rango cuando la red baja o sube por minutos u horas, algo que el protector no hace: el protector, en ese caso, corta. La serie PlusShield de APlus regula en 3 pasos y tiene demora de reconexión de 2, 10 o 30 segundos.</p><ol><li><strong>Suma los vatios</strong> de lo que vas a conectar. Están en la etiqueta o en la fuente de cada equipo.</li><li><strong>Mira los vatios del regulador</strong> además de los VA. El de 1000 VA entrega 500 W; el de 4000 VA, 2000 W.</li><li><strong>Deja margen.</strong> Que la carga quede bastante por debajo del máximo, para que el equipo no trabaje al límite.</li><li><strong>Cuenta las tomas.</strong> El PlusShield 1 tiene 4 salidas reguladas y 4 extendidas: lo delicado va en las reguladas.</li><li><strong>Revisa la toma de pared.</strong> El regulador de 4000 VA trae además una toma I-635, distinta de la doméstica.</li></ol>"
+    },
+    {
+      "h2": "Dónde se nota más la diferencia",
+      "html": "<p>En las oficinas de Quito el problema típico son los cortes breves y los picos al volver la luz: un protector con retardo resuelve casi todo. En negocios de la Costa, como en Guayaquil o Manta, la temporada de lluvias trae tormentas eléctricas y conviene subir a 900 joules. En zonas rurales o al final de una línea larga, donde el voltaje se queda bajo durante horas, el regulador es el que mantiene trabajando a los equipos.</p><p>En una tienda de computación conviene tener a mano el protector de 15 A para PC y televisor. Los reguladores grandes suelen ir a talleres, consultorios y oficinas con varias estaciones. Tienes todo en <a href=\"https://multitecnologiavyv.com/categoria-producto/componentes-de-pc/proteccion-de-energia/\">protección de energía</a>.</p>"
+    },
+    {
+      "h2": "Qué leer en la etiqueta antes de vender un protector",
+      "html": "<p>Dos protectores pueden verse iguales y servir para cosas distintas. Antes de entregarlo, confirma con el cliente estos datos:</p><ul><li><strong>Voltaje:</strong> 110 V para los tomacorrientes comunes; 220 V solo para equipos que trabajan a ese voltaje. Confundirlos daña el equipo o deja sin protección.</li><li><strong>Amperaje:</strong> 10, 15 o 20 A. Multiplica por el voltaje y compáralo con la suma de lo que se va a conectar.</li><li><strong>Joules:</strong> el margen ante picos. Para equipos caros, 900 J.</li><li><strong>Retardo:</strong> que se pueda elegir, para usar el largo con refrigeradoras.</li><li><strong>Número de tomas:</strong> un protector de una toma con una regleta encima termina sobrecargado.</li></ul><p>Si el cliente vuelve porque el protector «se apaga solo», pregunta qué conectó: muchas veces es una carga mayor a su amperaje o un voltaje que realmente está fuera de rango.</p>"
+    },
+    {
+      "h2": "Cuándo NO te conviene un protector ni un regulador",
+      "html": "<ul><li><strong>Si el equipo no puede apagarse de golpe.</strong> Un servidor, un NVR de cámaras o la caja de un local necesitan batería. Compara modelos en nuestra <a href=\"https://multitecnologiavyv.com/marcas-y-comparativas/comparativa-ups-aplus-forza-cdp-powest/\">comparativa de UPS</a>.</li><li><strong>Para conectar más cosas a una toma.</strong> Una regleta sin protección no reemplaza a un protector, y un protector no reemplaza a una instalación eléctrica en buen estado.</li><li><strong>Si el problema es la tierra.</strong> Sin conexión a tierra, ningún protector disipa bien un pico. Pide a un electricista que la compruebe.</li></ul>"
+    }
+  ],
+  "products": [
+    7635,
+    7634,
+    7633,
+    7644,
+    7645,
+    7655
+  ],
+  "cta_mid": {
+    "title": "¿Protector, regulador o UPS?",
+    "text": "Dinos qué equipos quiere proteger tu cliente y te ayudamos a elegir el modelo APlus.",
+    "wa_text": "Hola, vengo del artículo de protector de voltaje y joules y quiero saber qué equipo me conviene"
+  },
+  "cta_end": {
+    "title": "Protección de energía por mayor",
+    "text": "Crea tu cuenta comercial y ve precios de distribuidor en protectores, reguladores y UPS APlus.",
+    "wa_text": "Hola, vengo del artículo de protector de voltaje y joules y quiero cotizar al por mayor"
+  },
+  "faq": [
+    {
+      "q": "¿Qué significan los joules en un protector de voltaje?",
+      "a": "Indican cuánta energía de un pico puede absorber el protector antes de que su varistor se agote. Más joules significan más margen ante picos fuertes o repetidos."
+    },
+    {
+      "q": "¿Un protector de voltaje sirve para la refrigeradora?",
+      "a": "Sí, si tiene retardo de reconexión largo. Los protectores APlus permiten elegir 3 minutos, que es el tiempo que conviene dar a un compresor antes de que vuelva a arrancar."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre un protector y un regulador de voltaje?",
+      "a": "El protector corta la energía cuando el voltaje se sale de rango y absorbe picos. El regulador corrige el voltaje para que el equipo siga funcionando cuando la red baja o sube."
+    },
+    {
+      "q": "¿El regulador mantiene encendida la PC en un corte de luz?",
+      "a": "No. El regulador no tiene batería, así que en un corte todo se apaga. Para eso necesitas un UPS."
+    }
+  ],
+  "fuentes": [
+    "https://multitecnologiavyv.com/producto/protector-de-voltaje-15a-110v-300-joules-negro/",
+    "https://multitecnologiavyv.com/producto/protector-de-voltaje-20a-220v-900-joules-blanco/",
+    "https://multitecnologiavyv.com/producto/ap-regulador-de-voltaje-1000va-500w-8-tomas-2-pto-rj11/",
+    "https://multitecnologiavyv.com/producto/ap-regulador-de-voltaje-4000va-2000w-8-tomas-5-15r-1-toma-i-635-320-joules/"
+  ]
+}
