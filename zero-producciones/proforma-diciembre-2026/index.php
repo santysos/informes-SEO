@@ -277,7 +277,7 @@ input[type=range]{accent-color:#d946ef;width:100%}
               </div>
               <ul class="text-sm text-slate-400 mt-2 space-y-1">
                 <li>· <b class="text-slate-200">$1 + IVA por boleto vendido en línea</b>, que paga el comprador como cargo por servicio no reembolsable</li>
-                <li>· <b class="text-slate-200">$0,25 + IVA por boleto físico que entra</b>, validado en la puerta</li>
+                <li>· <b class="text-slate-200">$0,25 + IVA por boleto físico que entra</b>, validado en la puerta. Lo puedes sumar al precio del boleto impreso</li>
                 <li>· Plataforma, servidores, simulacro y acompañamiento incluidos</li>
               </ul>
             </div>
@@ -428,7 +428,7 @@ function calc(){
     $('ini').textContent='$0'; $('iniIva').textContent='';
     $('iniDet').textContent='Sin desarrollo, sin servidores y sin mensualidad.';
     $('anio').textContent=fmt(a);
-    $('det').textContent='Solo los boletos físicos que entran: '+num(fis*ev)+' × $0,25.';
+    $('det').textContent='Solo los boletos físicos que entran: '+num(fis*ev)+' × $0,25. Súmalos al precio del boleto impreso y tampoco sale de tu bolsillo.';
     $('cmpCli').textContent='En el modelo A tus compradores en línea pagan el cargo por servicio: '+num(bol*ev)+' × $1 = '+fmt(cargo)+' + IVA. No sale de tu bolsillo.';
   }else{
     $('ini').textContent='$2.800'; $('iniIva').textContent=' + IVA';

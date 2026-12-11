@@ -174,7 +174,7 @@ ITEMS = (
     "Lo paga el comprador como cargo por servicio no reembolsable &middot; sin cargo en cortes&iacute;as",
   ], "1.00 c/u")
   + fila("c", "VALIDACI&Oacute;N DE BOLETO F&Iacute;SICO", [
-    "Solo por cada boleto f&iacute;sico que entra al evento; los que no se usan no pagan",
+    "Solo por cada boleto f&iacute;sico que entra al evento; los que no se usan no pagan; se puede sumar al precio del boleto impreso",
   ], "0.25 c/u")
 )
 
