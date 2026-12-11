@@ -306,10 +306,6 @@ input[type=range]{accent-color:#d946ef;width:100%}
             <input id="bol" type="range" min="500" max="15000" step="500" value="5000">
           </div>
           <div>
-            <div class="flex justify-between text-sm"><span class="text-slate-300">Boletos físicos que entran por evento</span><span id="vFis" class="text-white font-semibold">5.000</span></div>
-            <input id="fis" type="range" min="0" max="15000" step="500" value="5000">
-          </div>
-          <div>
             <div class="flex justify-between text-sm"><span class="text-slate-300">Eventos en el año</span><span id="vEv" class="text-white font-semibold">1</span></div>
             <input id="ev" type="range" min="1" max="8" step="1" value="1">
           </div>
@@ -322,11 +318,11 @@ input[type=range]{accent-color:#d946ef;width:100%}
           <p class="text-5xl font-bold text-white mt-2"><span id="ini">$0</span><span id="iniIva" class="text-base font-normal text-slate-400"></span></p>
           <p id="iniDet" class="text-sm text-slate-400 mt-2"></p>
           <div class="border-t border-slate-700/60 my-6"></div>
-          <p class="text-sm text-slate-400">Lo que paga Zero Producciones en el año</p>
-          <p class="text-3xl font-bold text-white mt-1"><span id="anio">$0</span><span class="text-base font-normal text-slate-400"> + IVA</span></p>
+          <p id="anioLbl" class="text-sm text-slate-400">Lo que paga Zero Producciones</p>
+          <p class="text-3xl font-bold text-white mt-1"><span id="anio">$0</span><span id="anioSuf" class="text-base font-normal text-slate-400"> + IVA</span></p>
           <p id="det" class="text-sm text-slate-400 mt-1"></p>
           <div class="mt-5 rounded-2xl border border-slate-700/60 p-4 text-sm space-y-2">
-            <p class="text-slate-400">Con estos números, en el año:</p>
+            <p class="text-slate-400">Comparación:</p>
             <div class="flex justify-between"><span class="text-slate-300">A · Por comisión</span><span id="cmpA" class="text-white font-semibold"></span></div>
             <div class="flex justify-between"><span class="text-slate-300">B · Sistema propio</span><span id="cmpB" class="text-white font-semibold"></span></div>
             <p id="cmpCli" class="text-xs text-slate-500 pt-1"></p>
@@ -419,26 +415,28 @@ const num=n=>n.toLocaleString('en-US').replace(/,/g,'.');
 const $=id=>document.getElementById(id);
 function calc(){
   const m=document.querySelector('input[name=modelo]:checked').value;
-  const bol=+$('bol').value, fis=+$('fis').value, ev=+$('ev').value;
-  $('vBol').textContent=num(bol); $('vFis').textContent=num(fis); $('vEv').textContent=ev;
-  const a=0.25*fis*ev, cargo=1*bol*ev;
-  $('cmpA').textContent=fmt(a)+' + IVA'; $('cmpB').textContent='$2.800 + IVA';
+  const bol=+$('bol').value, ev=+$('ev').value;
+  $('vBol').textContent=num(bol); $('vEv').textContent=ev;
+  const cargo=1*bol*ev;
+  $('cmpA').textContent='$0,25 + IVA por físico que entra'; $('cmpB').textContent='$2.800 + IVA';
   $('cmpA').classList.toggle('text-marca-300',m==='a'); $('cmpB').classList.toggle('text-marca-300',m==='b');
   if(m==='a'){
     $('ini').textContent='$0'; $('iniIva').textContent='';
     $('iniDet').textContent='Sin desarrollo, sin servidores y sin mensualidad.';
-    $('anio').textContent=fmt(a);
-    $('det').textContent='Solo los boletos físicos que entran: '+num(fis*ev)+' × $0,25. Súmalos al precio del boleto impreso y tampoco sale de tu bolsillo.';
+    $('anioLbl').textContent='Lo que paga Zero Producciones';
+    $('anio').textContent='$0,25'; $('anioSuf').textContent=' + IVA por boleto físico que entra';
+    $('det').textContent='Solo los boletos impresos que se validan en la puerta; los que no se usan no pagan. Lo puedes sumar al precio del boleto impreso.';
     $('cmpCli').textContent='En el modelo A tus compradores en línea pagan el cargo por servicio: '+num(bol*ev)+' × $1 = '+fmt(cargo)+' + IVA. No sale de tu bolsillo.';
   }else{
     $('ini').textContent='$2.800'; $('iniIva').textContent=' + IVA';
     $('iniDet').textContent='60 % al empezar ($1.680) y 40 % a la entrega ($1.120).';
-    $('anio').textContent='$2.800';
+    $('anioLbl').textContent='Lo que paga Zero Producciones el primer año';
+    $('anio').textContent='$2.800'; $('anioSuf').textContent=' + IVA';
     $('det').textContent='Sin cargo por boleto, vendas lo que vendas. Desde el segundo año, $300 + IVA.';
     $('cmpCli').textContent='En el modelo B tus compradores no pagan cargo por servicio: el ahorro para ellos es de '+fmt(cargo)+' + IVA en el año.';
   }
 }
-document.querySelectorAll('input[name=modelo],#bol,#fis,#ev').forEach(c=>{c.addEventListener('input',calc);c.addEventListener('change',calc)});
+document.querySelectorAll('input[name=modelo],#bol,#ev').forEach(c=>{c.addEventListener('input',calc);c.addEventListener('change',calc)});
 calc();
 
 // menú activo
