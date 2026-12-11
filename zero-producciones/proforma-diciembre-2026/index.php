@@ -166,7 +166,7 @@ input[type=range]{accent-color:#d946ef;width:100%}
                 <p class="text-[10px] text-slate-400 text-center mt-2">Tu equipo lo envía desde WhatsApp Web con un clic</p>
               </div>
 
-              <!-- 4 imprenta -->
+              <!-- 3 imprenta -->
               <div class="pantalla p-5 text-sm">
                 <p class="text-xs text-slate-500">Panel · Boletos físicos</p>
                 <p class="font-bold mt-1">Lote para la imprenta</p>
@@ -177,7 +177,7 @@ input[type=range]{accent-color:#d946ef;width:100%}
                 <p class="text-[11px] text-slate-500 text-center mt-2">Códigos al azar, nunca seguidos: no se pueden adivinar</p>
               </div>
 
-              <!-- 5 puerta -->
+              <!-- 4 puerta -->
               <div class="pantalla p-5 text-sm">
                 <p class="text-xs text-slate-500">Puerta 3 · Portero: Andrea</p>
                 <div class="mt-3 rounded-2xl bg-emerald-500 text-white p-4 text-center"><p class="text-3xl">✓</p><p class="font-bold">VÁLIDO · Localidad 2</p></div>
@@ -186,7 +186,7 @@ input[type=range]{accent-color:#d946ef;width:100%}
                 <p class="text-[11px] text-slate-500 text-center mt-3">Funciona en el navegador del celular, sin instalar nada</p>
               </div>
 
-              <!-- 6 panel -->
+              <!-- 5 panel -->
               <div class="pantalla p-5 text-sm">
                 <p class="text-xs text-slate-500">Panel del organizador</p>
                 <div class="grid grid-cols-2 gap-2 mt-3 text-xs">
@@ -242,8 +242,8 @@ input[type=range]{accent-color:#d946ef;width:100%}
           <li>✓ Escáner en el navegador del celular, sin instalar app</li>
           <li>✓ Porteros sin límite, cada uno con su usuario</li>
           <li>✓ Boletos físicos y online en el mismo sistema</li>
-          <li>✓ Un boleto no puede entrar dos veces</li>
-          <li>✓ Respaldo sin internet: cada puerta valida su localidad</li>
+          <li>✓ Con internet, un boleto no puede entrar dos veces, ni por otra puerta</li>
+          <li>✓ Si se cae el internet, cada celular sigue validando y bloquea los repetidos en su puerta; al volver la señal se cruzan todas las puertas</li>
           <li>✓ Capacitación y simulacro con tus porteros</li>
           <li>✓ Acompañamiento en la puerta el día del evento</li>
         </ul>
@@ -347,7 +347,7 @@ input[type=range]{accent-color:#d946ef;width:100%}
           <li><span class="text-marca-400">2 semanas antes</span> · Simulacro con los porteros</li>
           <li><span class="text-marca-400">El día del concierto</span> · Te acompañamos en la puerta</li>
         </ol>
-        <p class="text-slate-500 mt-3">Semanas contadas desde la aprobación.</p>
+        <p class="text-slate-500 mt-3">Semanas contadas desde la aprobación. <b class="text-slate-300">Para tener 5 semanas de preventa, conviene aprobar hasta el 19 de diciembre.</b></p>
       </div>
       <div class="rounded-2xl border border-slate-700/60 p-6">
         <p class="text-white font-semibold mb-3">Para empezar necesitamos</p>
@@ -374,7 +374,7 @@ input[type=range]{accent-color:#d946ef;width:100%}
     <div class="flex flex-wrap items-center justify-between gap-5 mt-12 mb-16 pt-8 border-t border-slate-800/70">
       <div class="flex items-center gap-3">
         <img src="/informes/assets/creativeweb-blanco.png" alt="Creative Web" class="h-6 w-auto opacity-80">
-        <p class="text-xs text-slate-500">Proforma 1-2-1340 &middot; Otavalo, Ecuador &middot; diciembre de 2026 &middot; Valores sin IVA &middot; Válida 10 días</p>
+        <p class="text-xs text-slate-500">Proforma 1-2-1340 &middot; Otavalo, Ecuador &middot; 11 de diciembre de 2026 &middot; Valores sin IVA &middot; Válida 10 días</p>
       </div>
       <a href="pdf/proforma-1-2-1340.pdf" download="Proforma-1-2-1340-Zero-Producciones.pdf" class="px-5 py-3 rounded-xl border border-slate-600 text-slate-200 font-semibold text-sm hover:border-slate-400 hover:text-white transition">&darr;&nbsp; Proforma formal en PDF</a>
     </div>

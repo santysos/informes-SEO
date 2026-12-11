@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 # ─── Datos que se cambian a mano ────────────────────────────────────────────
 PROFORMA  = "1-2-1340"
 CLIENTE    = "Zero Producciones &ndash; Fabi&aacute;n Maldonado"
-FECHA      = "3 de diciembre de 2026"
+FECHA      = "11 de diciembre de 2026"
 VALIDEZ    = "10 d&iacute;as"
 COBERTURA  = "Concierto Peguche febrero 2027"
 TELEFONO   = "099 250 3306"
@@ -167,7 +167,7 @@ ITEMS = (
   fila("a", "PLATAFORMA DE VENTA Y VALIDACI&Oacute;N DE BOLETOS &ndash; MODELO A (POR COMISI&Oacute;N)", [
     "P&aacute;gina de venta propia y dominio .com &middot; localidades con boletos numerados, preventa, c&oacute;digos de descuento y cortes&iacute;as",
     "Pago con PayPhone a la cuenta de la productora, reserva de 15 min &middot; QR &uacute;nico por correo y bot&oacute;n para WhatsApp &middot; base de compradores de la productora",
-    "Validaci&oacute;n en el celular, porteros sin l&iacute;mite, f&iacute;sicos y online en el mismo sistema, respaldo sin internet",
+    "Validaci&oacute;n en el celular, porteros sin l&iacute;mite, f&iacute;sicos y online en el mismo sistema, sigue validando si se cae el internet",
     "Panel en tiempo real &middot; servidores, simulacro y acompa&ntilde;amiento el d&iacute;a del evento &middot; sin costo de desarrollo",
   ], "0.00")
   + fila("b", "CARGO POR BOLETO VENDIDO EN L&Iacute;NEA", [
@@ -181,7 +181,7 @@ ITEMS = (
 NOTA = ("Valores por boleto + IVA, liquidados cada semana seg&uacute;n el panel. La comisi&oacute;n de PayPhone la cobra PayPhone.<br>"
         "Modelo A: toda la venta en l&iacute;nea del evento por la plataforma; tarifa fija por 12 meses; la plataforma es de Creative Web y se entrega en licencia de uso.<br>"
         "<b>Modelo B, sin comisi&oacute;n:</b> sistema propio por $2.800 + IVA (60/40), sin cargo por boleto, validaci&oacute;n de todos los eventos y primer a&ntilde;o de servidores; desde el segundo a&ntilde;o $300 + IVA.<br>"
-        "No incluye: tel&eacute;fonos de los porteros, internet en el lugar, impresi&oacute;n de boletos ni permiso de boletaje municipal. Venta abierta 3 semanas despu&eacute;s de aprobada.")
+        "No incluye: tel&eacute;fonos de los porteros, internet en el lugar, impresi&oacute;n de boletos ni permiso de boletaje municipal. Venta abierta 3 semanas despu&eacute;s de aprobada: para 5 semanas de preventa, aprobar hasta el 19 de diciembre.")
 
 DOCS = {
  "proforma-1-2-1340": documento(PROFORMA, ITEMS,
