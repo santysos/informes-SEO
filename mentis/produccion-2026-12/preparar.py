@@ -26,6 +26,7 @@ def uno(s, a, b, n=1):
     assert s.count(a) == n, (a, s.count(a))
     return s.replace(a, b)
 
+shutil.copy(os.path.join(AQUI, 'medicion.js'), os.path.join(OUT, 'assets', 'medicion.js'))
 urls = []
 for ruta in sorted(glob.glob(OUT + '/*.html')):
     f = os.path.basename(ruta); s = open(ruta, encoding='utf-8').read()
@@ -52,6 +53,7 @@ for ruta in sorted(glob.glob(OUT + '/*.html')):
         s = uno(s, '<textarea></textarea>', '<textarea name="mensaje"></textarea>')
         s = uno(s, '<button class="btn">Enviar ', '<button class="btn">Enviar por WhatsApp ')
         s = uno(s, '</body>', FORM_JS + '</body>')
+    s = uno(s, '</body>', '<script src="assets/medicion.js?v=1" defer></script>\n</body>')
     for malo in ('orrador', 'por confirmar', 'mentispsicologiaecuador.com'):
         assert malo not in s, (f, malo)
     if not en_revision: urls.append(url)
