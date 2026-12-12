@@ -63,8 +63,23 @@ hoy = datetime.date.today().isoformat()
 open(OUT + '/sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     ''.join(f'  <url><loc>{u}</loc><lastmod>{hoy}</lastmod></url>\n' for u in urls) + '</urlset>\n')
 open(OUT + '/robots.txt', 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {DOM}/sitemap.xml\n')
-# El paso a https se activa en cPanel cuando exista el certificado (Dominios -> Forzar HTTPS)
-open(OUT + '/.htaccess', 'w').write('DirectoryIndex index.html\nOptions -Indexes\nAddDefaultCharset UTF-8\nAddType image/webp .webp\n')
+# cPanel no ofrece «Forzar HTTPS» para este dominio: se hace aquí (sin tocar la validación del certificado)
+open(OUT + '/.htaccess', 'w').write("""DirectoryIndex index.html
+Options -Indexes
+AddDefaultCharset UTF-8
+AddType image/webp .webp
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{REQUEST_URI} !^/\\.well-known/
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^ https://www.psicomentis.com%{REQUEST_URI} [R=301,L]
+RewriteCond %{REQUEST_URI} !^/\\.well-known/
+RewriteCond %{HTTP_HOST} ^psicomentis\\.com$ [NC]
+RewriteRule ^ https://www.psicomentis.com%{REQUEST_URI} [R=301,L]
+</IfModule>
+""")
 z = os.path.join(AQUI, 'psicomentis-web.zip')
 if os.path.exists(z): os.remove(z)
 shutil.make_archive(z[:-4], 'zip', OUT)
