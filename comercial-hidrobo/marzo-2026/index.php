@@ -98,6 +98,7 @@ if (!isset($_SESSION['authenticated']) || $_SESSION['authenticated'] !== true) {
             <button onclick="switchTab('avance')" class="tab-btn px-4 py-2 text-sm font-medium rounded-lg border border-amber-500/40 text-amber-400 hover:text-white hover:bg-amber-500/10 transition">📊 Avance Mes 1 (Abr-May)</button>
             <button onclick="switchTab('agosto')" class="tab-btn px-4 py-2 text-sm font-medium rounded-lg border border-emerald-500/40 text-emerald-400 hover:text-white hover:bg-emerald-500/10 transition">📈 Avance Agosto (May-Ago)</button>
             <button onclick="switchTab('noviembre')" class="tab-btn px-4 py-2 text-sm font-medium rounded-lg border border-sky-500/40 text-sky-400 hover:text-white hover:bg-sky-500/10 transition">🛠️ Avance Noviembre (Sep-Nov)</button>
+            <button onclick="switchTab('diciembre')" class="tab-btn px-4 py-2 text-sm font-medium rounded-lg border border-violet-500/40 text-violet-400 hover:text-white hover:bg-violet-500/10 transition">🔗 Avance Diciembre</button>
         </div>
     </div>
 
@@ -1118,6 +1119,7 @@ if (!isset($_SESSION['authenticated']) || $_SESSION['authenticated'] !== true) {
     <?php include __DIR__ . '/avance-mayo.php'; ?>
     <?php include __DIR__ . '/avance-agosto.php'; ?>
     <?php include __DIR__ . '/avance-noviembre.php'; ?>
+    <?php include __DIR__ . '/avance-diciembre.php'; ?>
 
 </main>
 
