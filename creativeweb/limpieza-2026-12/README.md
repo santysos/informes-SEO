@@ -1,6 +1,6 @@
-# Creative Web: limpieza, relacionados y correos corporativos (borrador 2026-12-13)
+# Creative Web: limpieza, relacionados y correos corporativos (publicado 2026-12-13)
 
-**Estado: preparado, sin publicar.** Falta la aprobación del usuario.
+**Estado: publicado el 2026-12-13.** Medir el 11-ene y el 8-feb de 2027.
 
 - `textos.py`: textos nuevos y mapa de enlaces (lo que se edita).
 - `preparar.py`: lee el sitio y arma `cambios.json` con el antes y el después. No escribe en el sitio.

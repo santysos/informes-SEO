@@ -30,7 +30,8 @@ for r in P['redir_nuevas']:
     print('301',r['de'],'->',r['a']);w('/redirection/v1/redirect',{'url':r['de'],'action_data':{'url':r['a']},'action_type':'url','match_type':'url','action_code':301,'group_id':1,'regex':False})
 for r in P['redir_cadenas']:
     print('cadena',r['de'][:60],'->',r['a']);w(f"/redirection/v1/redirect/{r['id']}",{'url':r['de'],'action_data':{'url':r['a']},'action_type':'url','match_type':'url','action_code':301,'group_id':1,'regex':False})
-if HACER:
+if HACER: # la caché sirve la página vieja si no se vacía antes
+    api('POST','/wp-super-cache/v1/cache',{'wp_delete_all_cache':True});time.sleep(5)
     for r in P['redir_nuevas']+P['redir_cadenas']: x=ir(WWW+r['de'] if r['de'].startswith('/') else r['de']);assert x.startswith('301') and x.rstrip('/').endswith(r['a'].rstrip('/')),(r,x)
 for x in P['a_borrador']: print('borrador',x['id'],x['url'],'·',x['motivo']);w(f"/wp/v2/posts/{x['id']}",{'status':'draft'})
 if HACER:
