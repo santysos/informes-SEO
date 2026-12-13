@@ -1,5 +1,5 @@
 # Quipuy: plan de constancia (paso 8), 15-dic-2026 → 2-feb-2027
-PROPUESTO, sin aprobar. Un artículo por semana, martes, con fecha real. Ritmo anterior: tandas (agosto 25, octubre 0, noviembre 4, 10-dic 2).
+Temas APROBADOS por el usuario el 2026-12-13; cada borrador se aprueba antes de salir. Un artículo por semana, martes, con fecha real. Ritmo anterior: tandas (agosto 25, octubre 0, noviembre 4, 10-dic 2).
 Demanda: Bing Ecuador, 25 semanas. Es orden de prioridad, no pronóstico de Google. En Search Console estos temas casi no tienen impresiones: no hay post que los responda.
 
 | Fecha | Tema | Bing | Lleva a | Verificar antes |
@@ -15,4 +15,6 @@ Demanda: Bing Ecuador, 25 semanas. Es orden de prioridad, no pronóstico de Goog
 
 Reglas: una persona aprueba tema y datos; fuente oficial para cada cifra; 2 artículos viejos enlazan al nuevo el mismo día; inspeccionar a la semana.
 Descartados (0 en Bing): anular factura, consumidor final, software para contadores, décimos, utilidades.
-Nota: Nómina existe en el sistema y no tiene página pública en /modulos.
+Borrador 1 (rol de pagos) y página /modulos/nomina: rama `seo/nomina-rol-de-pagos` de Quipuy, sin publicar. Falta precio y visto bueno.
+Nómina: 0 empresas la usan al 13-dic; hacer una prueba completa antes del primer cliente. La pantalla tenía invertidas las fechas del décimo cuarto (correcto: Costa 15-mar, Sierra 15-ago, art. 113 Código del Trabajo); corregido en la rama.
+Enero: SBU $500 (Decreto 538, falta acuerdo ministerial al 13-dic); el valor por defecto en el código es 482. Vigilar el proyecto de ley sobre aportes a los décimos y actualizar el artículo si se aprueba.
