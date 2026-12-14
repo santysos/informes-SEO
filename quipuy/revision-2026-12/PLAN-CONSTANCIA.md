@@ -18,3 +18,5 @@ Descartados (0 en Bing): anular factura, consumidor final, software para contado
 Borrador 1 (rol de pagos) y página /modulos/nomina: rama `seo/nomina-rol-de-pagos` de Quipuy, sin publicar. Falta precio y visto bueno.
 Nómina: 0 empresas la usan al 13-dic; hacer una prueba completa antes del primer cliente. La pantalla tenía invertidas las fechas del décimo cuarto (correcto: Costa 15-mar, Sierra 15-ago, art. 113 Código del Trabajo); corregido en la rama.
 Enero: SBU $500 (Decreto 538, falta acuerdo ministerial al 13-dic); el valor por defecto en el código es 482. Vigilar el proyecto de ley sobre aportes a los décimos y actualizar el artículo si se aprueba.
+
+**2026-12-13:** publicados el artículo de rol de pagos, `/modulos/nomina` y `/modulos/conciliacion-de-tarjetas` (ambos desde $3/mes), con visto bueno del usuario. Siguiente borrador: proforma, martes 22-dic. Al salir el acuerdo ministerial del SBU 2027, actualizar el artículo.

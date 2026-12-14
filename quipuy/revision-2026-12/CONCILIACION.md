@@ -17,5 +17,5 @@ Alcance: solo contenido. El código de la app lo lleva el Claude de Quipuy.
 ## Hecho (13-dic-2026)
 - **Publicado:** corregidos los 3 artículos y la frase de `separar-trabajo-personal-30-clientes`. IndexNow 200.
 - Fuentes leídas en el documento oficial: cheques 20 días / 13 meses y comisión máxima 4,02 % crédito corriente / 2 % débito, sin trasladarla al cliente (JPRM-2025-006-M); renta 2 % (NAC-DGERCGC26-00000009); IVA 30/70 % y 10/20 % contribuyente especial (NAC-DGERCGC20-00000061); RIMPE Emprendedor sin retención con tarjeta (NAC-DGERCGC23-00000026).
-- **Sin publicar:** página `/modulos/conciliacion-de-tarjetas`, rama `seo/modulo-tarjetas` (parte de la rama de Nómina: sale el 15-dic o después). Espera visto bueno.
+- **Publicada** el 13-dic la página `/modulos/conciliacion-de-tarjetas`.
 - Medir 11-ene y 8-feb-2027. Página de conciliación bancaria: en espera del cruce de movimientos y del precio.
