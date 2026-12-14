@@ -29,3 +29,7 @@ Los pilares 9405 (eléctricos) y 9472 (chinos) no se tocan: en medición hasta e
 - 226 artículos con «Le puede interesar» (923 enlaces) y 11 unidos en 9. Quedan 229 artículos.
 - Revisión en vivo de las 240 direcciones: **0 problemas** (un H1, enlaces nuevos presentes, redirecciones directas a una página viva).
 - Respaldo de los 240 artículos en `revision-2026-12/antes/` (solo local, no va al repo). Revertir enlaces: `enlazar.py --revertir`.
+
+## OKCars (14-dic-2026)
+- 5 artículos de traspaso con costos oficiales, WhatsApp en inicio, vehículos, financiamiento y contacto, 115 artículos conectados, tablas reparadas, 5 artículos programados del 16-dic al 13-ene.
+- Detalle y pendientes: `okcars/revision-2026-12/README.md`. **Medir:** 11-ene y 8-feb-2027.

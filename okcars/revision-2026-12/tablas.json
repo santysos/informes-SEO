@@ -1,0 +1,3501 @@
+{
+ "comprar-auto-central-de-riesgos": [
+  [
+   [
+    "Entrada",
+    "Cómo se lee la solicitud",
+    "Probabilidad con historial marcado"
+   ],
+   [
+    [
+     "10 – 20 %",
+     "Riesgo alto para la entidad",
+     "Baja"
+    ],
+    [
+     "30 %",
+     "Riesgo moderado",
+     "Media, según el resto del perfil"
+    ],
+    [
+     "40 – 50 %",
+     "El financiado es menor que el valor del auto",
+     "Alta"
+    ],
+    [
+     "Más del 50 %",
+     "Prácticamente una compra con complemento",
+     "Muy alta"
+    ]
+   ]
+  ]
+ ],
+ "cuanto-tarda-aprobacion-credito-auto": [
+  [
+   [
+    "Quién financia",
+    "Plazo habitual",
+    "Con carpeta incompleta"
+   ],
+   [
+    [
+     "Crédito directo del concesionario",
+     "24 – 72 horas",
+     "3 – 5 días"
+    ],
+    [
+     "Cooperativa",
+     "2 – 5 días",
+     "1 – 2 semanas"
+    ],
+    [
+     "Banco",
+     "3 – 8 días",
+     "2 – 3 semanas"
+    ],
+    [
+     "Banco con garante",
+     "5 – 12 días",
+     "3 semanas o más"
+    ]
+   ]
+  ]
+ ],
+ "credito-directo-auto-usado-ecuador": [
+  [
+   [
+    "",
+    "Crédito bancario",
+    "Crédito directo"
+   ],
+   [
+    [
+     "Quién evalúa",
+     "Un analista según política fija",
+     "El propio concesionario, caso a caso"
+    ],
+    [
+     "Tiempo de respuesta",
+     "3 a 8 días",
+     "24 a 72 horas"
+    ],
+    [
+     "Peso del buró",
+     "Determinante",
+     "Importante pero no único"
+    ],
+    [
+     "Entrada típica",
+     "20 – 30 %",
+     "30 – 50 %"
+    ],
+    [
+     "Plazos",
+     "Hasta 60 meses o más",
+     "Normalmente 12 a 36 meses"
+    ],
+    [
+     "Costo del dinero",
+     "Tasa regulada, más baja",
+     "Suele ser más alto"
+    ]
+   ]
+  ]
+ ],
+ "cuota-mensual-auto-usado-calculo": [
+  [
+   [
+    "Plazo",
+    "Cuota aproximada",
+    "Total pagado en intereses"
+   ],
+   [
+    [
+     "24 meses",
+     "$680",
+     "cerca de $1.900"
+    ],
+    [
+     "36 meses",
+     "$490",
+     "cerca de $2.900"
+    ],
+    [
+     "48 meses",
+     "$395",
+     "cerca de $3.900"
+    ],
+    [
+     "60 meses",
+     "$340",
+     "cerca de $4.900"
+    ]
+   ]
+  ]
+ ],
+ "banco-o-credito-directo-auto-usado": [
+  [
+   [
+    "Criterio",
+    "Banco o cooperativa",
+    "Crédito directo del patio"
+   ],
+   [
+    [
+     "Tasa de interés",
+     "Más baja",
+     "Más alta"
+    ],
+    [
+     "Entrada mínima",
+     "20 – 30 %",
+     "30 – 50 %"
+    ],
+    [
+     "Plazo máximo",
+     "Hasta 60 meses o más",
+     "Normalmente 36 meses"
+    ],
+    [
+     "Tiempo de aprobación",
+     "3 a 8 días",
+     "24 a 72 horas"
+    ],
+    [
+     "Ingreso informal",
+     "Difícil de sustentar",
+     "Se puede sustentar"
+    ],
+    [
+     "Historial con manchas",
+     "Suele frenar la operación",
+     "Se pondera con otros factores"
+    ],
+    [
+     "Papeleo",
+     "Extenso",
+     "Reducido"
+    ]
+   ]
+  ],
+  [
+   [
+    "Plazo",
+    "Diferencia aproximada en intereses"
+   ],
+   [
+    [
+     "12 meses",
+     "$300 – $500"
+    ],
+    [
+     "24 meses",
+     "$700 – $1.100"
+    ],
+    [
+     "36 meses",
+     "$1.200 – $1.800"
+    ],
+    [
+     "48 meses",
+     "$1.800 – $2.600"
+    ]
+   ]
+  ]
+ ],
+ "cambiar-auto-parte-de-pago": [
+  [
+   [
+    "Concepto",
+    "Qué implica"
+   ],
+   [
+    [
+     "Alistamiento",
+     "Mecánica, pulida, detallado, repuestos menores"
+    ],
+    [
+     "Tiempo en patio",
+     "Capital detenido semanas o meses"
+    ],
+    [
+     "Garantía",
+     "Lo que el patio responde ante el siguiente comprador"
+    ],
+    [
+     "Trámites",
+     "Traspasos, transferencias, gestión"
+    ],
+    [
+     "Margen",
+     "La utilidad del negocio"
+    ]
+   ]
+  ],
+  [
+   [
+    "Concepto",
+    "Valor"
+   ],
+   [
+    [
+     "Vehículo que llevas",
+     "$20.500"
+    ],
+    [
+     "Avalúo del tuyo (a favor)",
+     "– $8.000"
+    ],
+    [
+     "Efectivo adicional que aportas",
+     "– $2.000"
+    ],
+    [
+     "Saldo a financiar",
+     "$10.500"
+    ]
+   ]
+  ]
+ ],
+ "cuanto-entrada-auto-usado-ecuador": [
+  [
+   [
+    "Año del vehículo",
+    "Entrada habitual",
+    "Plazo máximo"
+   ],
+   [
+    [
+     "2022 en adelante",
+     "20 % – 25 %",
+     "hasta 60 meses"
+    ],
+    [
+     "2018 – 2021",
+     "25 % – 30 %",
+     "48 a 60 meses"
+    ],
+    [
+     "2014 – 2017",
+     "30 % – 40 %",
+     "36 a 48 meses"
+    ],
+    [
+     "Anterior a 2014",
+     "40 % o más",
+     "24 a 36 meses"
+    ]
+   ]
+  ],
+  [
+   [
+    "Financiado",
+    "Plazo",
+    "Cuota aproximada"
+   ],
+   [
+    [
+     "$16.400",
+     "36 meses",
+     "$540 – $580"
+    ],
+    [
+     "$16.400",
+     "48 meses",
+     "$430 – $470"
+    ],
+    [
+     "$16.400",
+     "60 meses",
+     "$360 – $400"
+    ]
+   ]
+  ]
+ ],
+ "asegurar-auto-usado-antiguo-requisitos": [
+  [
+   [
+    "Antigüedad del vehículo",
+    "Qué esperar"
+   ],
+   [
+    [
+     "Hasta 5 años",
+     "Todo riesgo sin inconvenientes, prima estándar"
+    ],
+    [
+     "6 a 10 años",
+     "Todo riesgo con inspección previa"
+    ],
+    [
+     "11 a 15 años",
+     "Depende de la aseguradora; a veces con recargo o cobertura limitada"
+    ],
+    [
+     "16 a 20 años",
+     "Pocas opciones de todo riesgo; responsabilidad civil sí"
+    ],
+    [
+     "Más de 20 años",
+     "Prácticamente solo responsabilidad civil"
+    ]
+   ]
+  ],
+  [
+   [
+    "Antigüedad al terminar de pagar",
+    "Qué suele pasar"
+   ],
+   [
+    [
+     "Menos de 10 años",
+     "Financiamiento sin restricciones"
+    ],
+    [
+     "10 a 15 años",
+     "Plazos más cortos y entrada mayor"
+    ],
+    [
+     "Más de 15 años",
+     "Muy pocas entidades financian"
+    ]
+   ]
+  ]
+ ],
+ "seguro-auto-viajes-interprovinciales": [
+  [
+   [
+    "Ruta desde Ibarra",
+    "Lo que más importa"
+   ],
+   [
+    [
+     "A Quito por la Panamericana",
+     "Cobertura de choque; hay tráfico pesado y la asistencia responde rápido"
+    ],
+    [
+     "A Tulcán y la frontera",
+     "Cobertura internacional si cruzas; radio de grúa amplio"
+    ],
+    [
+     "A la costa por Calacalí o Santo Domingo",
+     "Frenos, asistencia en montaña y hospedaje si el auto queda inmovilizado"
+    ],
+    [
+     "A Intag o vías secundarias",
+     "Asistencia en zonas rurales y tiempos de respuesta reales"
+    ]
+   ]
+  ]
+ ],
+ "seguro-auto-usado-ecuador-precio": [
+  [
+   [
+    "Valor del vehículo",
+    "Prima anual aproximada",
+    "Al mes"
+   ],
+   [
+    [
+     "$10.000",
+     "$400 – $600",
+     "$33 – $50"
+    ],
+    [
+     "$15.000",
+     "$550 – $800",
+     "$46 – $67"
+    ],
+    [
+     "$20.000",
+     "$700 – $1.000",
+     "$58 – $83"
+    ],
+    [
+     "$30.000",
+     "$1.000 – $1.500",
+     "$83 – $125"
+    ]
+   ]
+  ],
+  [
+   [
+    "",
+    "Póliza A",
+    "Póliza B"
+   ],
+   [
+    [
+     "Prima anual",
+     "$620",
+     "$780"
+    ],
+    [
+     "Deducible mínimo",
+     "$400",
+     "$180"
+    ],
+    [
+     "Costo con un siniestro de $900",
+     "$1.020",
+     "$960"
+    ],
+    [
+     "Costo sin siniestros",
+     "$620",
+     "$780"
+    ]
+   ]
+  ],
+  [
+   [
+    "Rubro",
+    "Aproximado al mes"
+   ],
+   [
+    [
+     "Seguro todo riesgo",
+     "$60 – $85"
+    ],
+    [
+     "Combustible (uso diario)",
+     "$90 – $150"
+    ],
+    [
+     "Mantenimiento prorrateado",
+     "$40 – $60"
+    ],
+    [
+     "Matrícula prorrateada",
+     "$25 – $45"
+    ],
+    [
+     "Total sin contar la cuota",
+     "$215 – $340"
+    ]
+   ]
+  ]
+ ],
+ "seguro-danos-a-terceros-auto": [
+  [
+   [
+    "",
+    "Daños a terceros",
+    "Todo riesgo"
+   ],
+   [
+    [
+     "Daño al vehículo del otro",
+     "Sí",
+     "Sí"
+    ],
+    [
+     "Daño a tu propio vehículo",
+     "No",
+     "Sí"
+    ],
+    [
+     "Robo de tu auto",
+     "No",
+     "Sí"
+    ],
+    [
+     "Lesiones a terceros",
+     "Sí",
+     "Sí"
+    ],
+    [
+     "Eventos naturales",
+     "No",
+     "Sí"
+    ],
+    [
+     "Costo anual referencial",
+     "$120 – $280",
+     "$400 – $1.500"
+    ]
+   ]
+  ],
+  [
+   [
+    "Vale tu auto",
+    "Prima todo riesgo (aprox. anual)",
+    "Qué pierdes si lo roban sin cobertura"
+   ],
+   [
+    [
+     "$6.000",
+     "$300 – $400",
+     "$6.000"
+    ],
+    [
+     "$12.000",
+     "$500 – $650",
+     "$12.000"
+    ],
+    [
+     "$20.000",
+     "$700 – $1.000",
+     "$20.000"
+    ],
+    [
+     "$30.000",
+     "$1.000 – $1.500",
+     "$30.000"
+    ]
+   ]
+  ]
+ ],
+ "comprar-auto-con-prenda-ecuador": [
+  [
+   [
+    "Concepto",
+    "Monto",
+    "A quién se paga"
+   ],
+   [
+    [
+     "Saldo de la deuda",
+     "$5.200",
+     "A la entidad acreedora, directamente"
+    ],
+    [
+     "Diferencia para el vendedor",
+     "$8.800",
+     "Al vendedor, al firmar"
+    ],
+    [
+     "Total",
+     "$14.000",
+     ""
+    ]
+   ]
+  ],
+  [
+   [
+    "Etapa",
+    "Tiempo habitual"
+   ],
+   [
+    [
+     "Emisión del certificado de saldo",
+     "1 a 3 días"
+    ],
+    [
+     "Procesamiento del pago",
+     "1 a 2 días"
+    ],
+    [
+     "Emisión del levantamiento",
+     "3 a 10 días"
+    ],
+    [
+     "Inscripción del levantamiento",
+     "2 a 5 días"
+    ],
+    [
+     "Traspaso de dominio",
+     "3 a 7 días"
+    ]
+   ]
+  ]
+ ],
+ "revision-mecanica-antes-de-comprar-auto": [
+  [
+   [
+    "Kilometraje",
+    "Dónde poner la lupa"
+   ],
+   [
+    [
+     "Menos de 60.000 km",
+     "Historial de choques y mantenimientos; mecánicamente debería estar sano"
+    ],
+    [
+     "60.000 – 120.000 km",
+     "Embrague, amortiguadores, frenos, correa de distribución si aplica"
+    ],
+    [
+     "120.000 – 180.000 km",
+     "Compresión de motor, caja, bombas y sistema de enfriamiento"
+    ],
+    [
+     "Más de 180.000 km",
+     "Todo lo anterior más estado general de estructura y óxido"
+    ]
+   ]
+  ],
+  [
+   [
+    "Hallazgo",
+    "Qué hacer"
+   ],
+   [
+    [
+     "Desgaste normal de frenos o llantas",
+     "Negociar precio, no frenar la compra"
+    ],
+    [
+     "Fuga leve de aceite",
+     "Cotizar la reparación y descontarla"
+    ],
+    [
+     "Amortiguadores vencidos",
+     "Negociar; es un gasto previsible"
+    ],
+    [
+     "Choque estructural reparado",
+     "Retirarse, salvo precio muy por debajo y con conocimiento"
+    ],
+    [
+     "Compresión despareja entre cilindros",
+     "Retirarse; es motor"
+    ],
+    [
+     "Caja automática con golpes",
+     "Retirarse; la reparación es cara"
+    ],
+    [
+     "Numeración de chasis alterada",
+     "Retirarse de inmediato"
+    ]
+   ]
+  ],
+  [
+   [
+    "Problema no detectado",
+    "Costo aproximado de arreglarlo"
+   ],
+   [
+    [
+     "Embrague completo",
+     "$350 – $700"
+    ],
+    [
+     "Amortiguadores (juego)",
+     "$300 – $600"
+    ],
+    [
+     "Caja automática reparada",
+     "$1.200 – $3.000"
+    ],
+    [
+     "Reparación de motor",
+     "$1.500 – $4.000"
+    ]
+   ]
+  ]
+ ],
+ "papeles-antes-de-comprar-auto-usado": [
+  [
+   [
+    "Qué consultar",
+    "Para qué sirve"
+   ],
+   [
+    [
+     "Multas y valores pendientes",
+     "Se transfieren con el vehículo si no se pagan antes"
+    ],
+    [
+     "Gravámenes y prendas",
+     "Confirma que el auto puede cambiar de dueño"
+    ],
+    [
+     "Historial de matriculación",
+     "Muestra si el vehículo cambió de provincia o de dueño con frecuencia"
+    ],
+    [
+     "Estado de la revisión técnica",
+     "Evita heredar un proceso pendiente"
+    ],
+    [
+     "Denuncias de robo",
+     "Verificación básica de procedencia"
+    ]
+   ]
+  ],
+  [
+   [
+    "",
+    "A particular",
+    "En un patio"
+   ],
+   [
+    [
+     "Quién verifica los papeles",
+     "Tú",
+     "El patio antes de recibir el vehículo"
+    ],
+    [
+     "Riesgo de pendientes ocultos",
+     "Tuyo",
+     "Del patio"
+    ],
+    [
+     "Trámite de traspaso",
+     "Lo gestionas tú",
+     "Generalmente incluido"
+    ],
+    [
+     "Respaldo posterior",
+     "Ninguno",
+     "Factura y garantía comercial"
+    ]
+   ]
+  ]
+ ],
+ "traspaso-de-dominio-vehiculo-ecuador": [
+  [
+   [
+    "Rubro",
+    "Valor referencial"
+   ],
+   [
+    [
+     "Contrato de compraventa notariado",
+     "$25 – $60"
+    ],
+    [
+     "Impuesto a la transferencia de dominio",
+     "Según avalúo del vehículo"
+    ],
+    [
+     "Tasas del trámite de matriculación",
+     "$20 – $50"
+    ],
+    [
+     "Especies y emisión de matrícula",
+     "$10 – $30"
+    ]
+   ]
+  ]
+ ],
+ "autos-usados-menos-mantenimiento": [
+  [
+   [
+    "Tipo de vehículo",
+    "Mantenimiento anual",
+    "Qué incluye"
+   ],
+   [
+    [
+     "Sedán compacto, motor simple",
+     "$300 – $500",
+     "2 cambios de aceite, filtros, frenos ocasionales"
+    ],
+    [
+     "SUV mediana a gasolina",
+     "$450 – $750",
+     "Lo anterior más neumáticos más caros"
+    ],
+    [
+     "Camioneta diésel",
+     "$600 – $1.100",
+     "Servicios más caros, pero intervalos más largos"
+    ],
+    [
+     "Vehículo turbo con caja automática",
+     "$700 – $1.300",
+     "Fluidos específicos y servicios especializados"
+    ]
+   ]
+  ]
+ ],
+ "comprar-auto-patio-o-particular": [
+  [
+   [
+    "Concepto",
+    "Patio",
+    "Particular"
+   ],
+   [
+    [
+     "Revisión mecánica previa",
+     "La hace el patio",
+     "No existe"
+    ],
+    [
+     "Alistamiento y reparaciones menores",
+     "Incluido",
+     "A cuenta del comprador"
+    ],
+    [
+     "Verificación documental",
+     "Hecha antes de recibir el auto",
+     "Tarea del comprador"
+    ],
+    [
+     "Garantía comercial",
+     "Sí, según el patio",
+     "Ninguna"
+    ],
+    [
+     "Gestión de traspaso",
+     "Generalmente incluida",
+     "La haces tú"
+    ],
+    [
+     "Opción de financiamiento",
+     "Sí",
+     "Solo si consigues crédito aparte"
+    ],
+    [
+     "Recibir tu auto en parte de pago",
+     "Sí",
+     "Casi nunca"
+    ]
+   ]
+  ],
+  [
+   [
+    "Concepto",
+    "Patio",
+    "Particular"
+   ],
+   [
+    [
+     "Precio",
+     "$13.000",
+     "$11.500"
+    ],
+    [
+     "Peritaje mecánico",
+     "—",
+     "$50"
+    ],
+    [
+     "Alistamiento previsible",
+     "—",
+     "$300 – $800"
+    ],
+    [
+     "Trámite de traspaso",
+     "Incluido",
+     "$120"
+    ],
+    [
+     "Tu tiempo (búsqueda y gestiones)",
+     "—",
+     "1 a 3 semanas"
+    ],
+    [
+     "Riesgo documental",
+     "Del patio",
+     "Tuyo"
+    ],
+    [
+     "Total en dinero",
+     "$13.000",
+     "$11.970 – $12.470"
+    ]
+   ]
+  ]
+ ],
+ "cuanto-se-devalua-un-auto-usado-ecuador": [
+  [
+   [
+    "Antigüedad",
+    "Pérdida acumulada",
+    "Pérdida de ese año"
+   ],
+   [
+    [
+     "Al salir del concesionario",
+     "10 – 15 %",
+     "—"
+    ],
+    [
+     "1 año",
+     "18 – 22 %",
+     "~20 %"
+    ],
+    [
+     "2 años",
+     "28 – 33 %",
+     "~11 %"
+    ],
+    [
+     "3 años",
+     "36 – 42 %",
+     "~9 %"
+    ],
+    [
+     "5 años",
+     "50 – 58 %",
+     "~7 % anual"
+    ],
+    [
+     "8 años",
+     "65 – 72 %",
+     "~4 % anual"
+    ],
+    [
+     "10 años",
+     "72 – 80 %",
+     "~3 % anual"
+    ]
+   ]
+  ],
+  [
+   [
+    "Compras a los",
+    "Pagas aprox.",
+    "Lo vendes 3 años después en",
+    "Pierdes"
+   ],
+   [
+    [
+     "0 años (nuevo)",
+     "$30.000",
+     "$18.500",
+     "$11.500"
+    ],
+    [
+     "3 años",
+     "$18.500",
+     "$13.500",
+     "$5.000"
+    ],
+    [
+     "6 años",
+     "$12.000",
+     "$9.200",
+     "$2.800"
+    ]
+   ]
+  ]
+ ],
+ "kilometraje-auto-usado-cuanto-es-mucho": [
+  [
+   [
+    "Año del vehículo",
+    "Kilometraje esperado",
+    "Se considera bajo",
+    "Se considera alto"
+   ],
+   [
+    [
+     "2 años",
+     "30.000 km",
+     "menos de 20.000",
+     "más de 45.000"
+    ],
+    [
+     "4 años",
+     "60.000 km",
+     "menos de 40.000",
+     "más de 85.000"
+    ],
+    [
+     "6 años",
+     "90.000 km",
+     "menos de 60.000",
+     "más de 125.000"
+    ],
+    [
+     "8 años",
+     "120.000 km",
+     "menos de 80.000",
+     "más de 165.000"
+    ],
+    [
+     "10 años",
+     "150.000 km",
+     "menos de 100.000",
+     "más de 200.000"
+    ]
+   ]
+  ],
+  [
+   [
+    "",
+    "Auto A",
+    "Auto B"
+   ],
+   [
+    [
+     "Año",
+     "2018",
+     "2018"
+    ],
+    [
+     "Kilometraje",
+     "95.000 km",
+     "165.000 km"
+    ],
+    [
+     "Facturas de mantenimiento",
+     "Ninguna",
+     "Todas, cada 5.000 km"
+    ],
+    [
+     "Correa de distribución",
+     "Sin registro de cambio",
+     "Cambiada a los 120.000 km"
+    ],
+    [
+     "Qué se sabe del motor",
+     "Nada",
+     "Todo"
+    ]
+   ]
+  ],
+  [
+   [
+    "Alrededor de",
+    "Qué suele tocar",
+    "Rango de costo"
+   ],
+   [
+    [
+     "60.000 km",
+     "Frenos completos, batería",
+     "$200 – $450"
+    ],
+    [
+     "90.000 km",
+     "Amortiguadores, embrague en manuales",
+     "$500 – $1.200"
+    ],
+    [
+     "120.000 km",
+     "Correa de distribución si aplica, bomba de agua",
+     "$300 – $700"
+    ],
+    [
+     "150.000 km",
+     "Suspensión, mangueras, sensores",
+     "$400 – $900"
+    ]
+   ]
+  ],
+  [
+   [
+    "Kilometraje",
+    "Dónde poner atención"
+   ],
+   [
+    [
+     "Hasta 60.000 km",
+     "Historial de choques; mecánicamente debería estar sano"
+    ],
+    [
+     "60.000 – 100.000 km",
+     "Frenos, amortiguadores, embrague, correa de distribución si aplica"
+    ],
+    [
+     "100.000 – 150.000 km",
+     "Bombas, sistema de enfriamiento, suspensión completa, caja"
+    ],
+    [
+     "Más de 150.000 km",
+     "Compresión de motor, estado de caja, óxido y estructura"
+    ]
+   ]
+  ]
+ ],
+ "byd-tang-electrico-usado-ecuador": [
+  [
+   [
+    "Rubro",
+    "Vehículo a gasolina",
+    "BYD Tang eléctrica"
+   ],
+   [
+    "Cambio de aceite y filtros",
+    "Cada 5.000 – 10.000 km",
+    "No aplica"
+   ],
+   [
+    "Bujías y correa",
+    "Periódico",
+    "No aplica"
+   ],
+   [
+    "Embrague",
+    "Reemplazo eventual",
+    "No aplica"
+   ],
+   [
+    "Frenos",
+    "Desgaste normal",
+    "Duran más por frenado regenerativo"
+   ],
+   [
+    "Llantas y suspensión",
+    "Normal",
+    "Normal, algo más por el peso"
+   ],
+   [
+    "Refrigerante de batería",
+    "No aplica",
+    "Revisión periódica"
+   ]
+  ]
+ ],
+ "subaru-crosstrek-usada-ecuador": [
+  [
+   [
+    "Vehículo",
+    "Año",
+    "Kilómetros",
+    "Precio",
+    "Tracción"
+   ],
+   [
+    "Subaru Crosstrek",
+    "2024",
+    "25.000",
+    "$26.900",
+    "4x4 permanente"
+   ],
+   [
+    "Mazda CX-5 Active",
+    "2023",
+    "46.500",
+    "$31.900",
+    "4x2"
+   ],
+   [
+    "Kia Seltos",
+    "2021",
+    "64.560",
+    "$20.500",
+    "4x2"
+   ],
+   [
+    "Ford Territory",
+    "2022",
+    "67.000",
+    "$20.500",
+    "4x2"
+   ]
+  ]
+ ],
+ "toyota-prius-c-usado-ecuador-kilometraje": [
+  [
+   [
+    "Perfil de uso",
+    "¿Le conviene este Prius?"
+   ],
+   [
+    "Muchos kilómetros urbanos al día",
+    "Sí, es donde más rinde"
+   ],
+   [
+    "Recorrido corto y ocasional",
+    "No compensa; el ahorro no aparece"
+   ],
+   [
+    "Presupuesto justo, sin margen para imprevistos",
+    "No, por el riesgo de batería"
+   ],
+   [
+    "Viajes largos frecuentes en carretera",
+    "Rinde bien, pero la ventaja se achica"
+   ]
+  ]
+ ],
+ "maxus-t60-diesel-usada-ecuador": [
+  [
+   [
+    "",
+    "Maxus T60 Elite",
+    "Changan Hunter"
+   ],
+   [
+    "Año",
+    "2024",
+    "2026"
+   ],
+   [
+    "Kilómetros",
+    "38.500",
+    "4.500"
+   ],
+   [
+    "Motor",
+    "Diésel 2.8",
+    "Diésel 1.9"
+   ],
+   [
+    "Tracción",
+    "4x4",
+    "4x2"
+   ],
+   [
+    "Caja",
+    "Manual",
+    "Manual"
+   ],
+   [
+    "Precio",
+    "$23.000",
+    "$25.900"
+   ]
+  ]
+ ],
+ "chevrolet-captiva-turbo-usada-ecuador": [
+  [
+   [
+    "Vehículo",
+    "Año",
+    "Kilómetros",
+    "Precio",
+    "Caja"
+   ],
+   [
+    "Chevrolet Captiva LTZ Turbo",
+    "2022",
+    "49.725",
+    "$16.000",
+    "Manual"
+   ],
+   [
+    "Hyundai Tucson iX",
+    "2011",
+    "186.604",
+    "$16.500",
+    "Automática"
+   ],
+   [
+    "Kia Seltos",
+    "2021",
+    "64.560",
+    "$20.500",
+    "Automática"
+   ],
+   [
+    "Ford Territory",
+    "2022",
+    "67.000",
+    "$20.500",
+    "Automática"
+   ]
+  ]
+ ],
+ "cambio-de-propietario-vehiculo-ecuador": [
+  [
+   [
+    "Concepto",
+    "Costo referencial",
+    "Quién lo suele pagar"
+   ],
+   [
+    "Compraventa con reconocimiento de firmas (notaría)",
+    "Entre 20 y 40 dólares",
+    "Comprador"
+   ],
+   [
+    "Certificado de gravámenes",
+    "Entre 5 y 10 dólares",
+    "Comprador"
+   ],
+   [
+    "Tasa de traspaso en la ANT",
+    "Entre 30 y 50 dólares",
+    "Comprador"
+   ],
+   [
+    "Certificado de no adeudo (multas)",
+    "Variable",
+    "Vendedor"
+   ],
+   [
+    "Impuestos del año en curso",
+    "Según avalúo",
+    "Vendedor"
+   ],
+   [
+    "Emisión de nueva matrícula",
+    "Variable según cantón",
+    "Comprador"
+   ]
+  ]
+ ],
+ "traspaso-de-moto-ecuador-costo": [
+  [
+   [
+    "Concepto",
+    "Referencia para vehículo",
+    "En moto"
+   ],
+   [
+    "Reconocimiento de firmas",
+    "Entre 20 y 40 dólares",
+    "Similar o algo menor"
+   ],
+   [
+    "Certificado de gravámenes",
+    "Entre 5 y 10 dólares",
+    "Igual"
+   ],
+   [
+    "Tasa de traspaso",
+    "Entre 30 y 50 dólares",
+    "Menor, según avalúo"
+   ],
+   [
+    "Impuestos pendientes",
+    "Según avalúo",
+    "Bastante menores"
+   ]
+  ]
+ ],
+ "traspaso-vehiculo-entre-familiares-herencia": [
+  [
+   [
+    "",
+    "Compraventa",
+    "Donación"
+   ],
+   [
+    "Documento",
+    "Contrato con firmas reconocidas",
+    "Escritura pública"
+   ],
+   [
+    "Costo del instrumento",
+    "Menor",
+    "Mayor"
+   ],
+   [
+    "Trámite en la ANT",
+    "Igual",
+    "Igual"
+   ],
+   [
+    "Uso habitual",
+    "La mayoría de los casos",
+    "Patrimonios grandes o planificación"
+   ]
+  ]
+ ],
+ "consultar-multas-vehiculo-antes-de-comprar": [
+  [
+   [
+    "Qué se consulta",
+    "Dónde",
+    "Con qué dato"
+   ],
+   [
+    "Multas de tránsito",
+    "Agencia Nacional de Tránsito",
+    "Placa o cédula"
+   ],
+   [
+    "Impuestos vehiculares",
+    "Servicio de Rentas Internas",
+    "Placa"
+   ],
+   [
+    "Valores municipales",
+    "Municipio del cantón de matriculación",
+    "Placa"
+   ],
+   [
+    "Prendas y gravámenes",
+    "Certificado de gravámenes",
+    "Placa y datos del titular"
+   ]
+  ]
+ ],
+ "deepal-s05-ecuador-precio": [
+  [
+   [
+    "Vehículo",
+    "Año",
+    "Kilómetros",
+    "Precio",
+    "Propulsión"
+   ],
+   [
+    "BYD Tang",
+    "2024",
+    "63.000",
+    "$45.000",
+    "Eléctrica"
+   ],
+   [
+    "Subaru Crosstrek",
+    "2024",
+    "25.000",
+    "$26.900",
+    "Híbrida, 4x4"
+   ],
+   [
+    "Toyota Prius C",
+    "2018",
+    "256.811",
+    "$13.000",
+    "Híbrida"
+   ]
+  ]
+ ],
+ "chevrolet-sail-usado-por-ano-precios": [
+  [
+   [
+    "Aspecto",
+    "Modelos más antiguos",
+    "Modelos recientes"
+   ],
+   [
+    "Mecánica",
+    "Atmosférica, sencilla",
+    "Misma filosofía"
+   ],
+   [
+    "Equipamiento",
+    "Básico",
+    "Más completo de serie"
+   ],
+   [
+    "Seguridad",
+    "Menos elementos",
+    "Mejor dotación"
+   ],
+   [
+    "Precio de compra",
+    "Notoriamente menor",
+    "Mayor"
+   ],
+   [
+    "Matrícula anual",
+    "Menor, por avalúo",
+    "Mayor"
+   ]
+  ]
+ ],
+ "suv-o-sedan-usado-cual-conviene": [
+  [
+   [
+    "Aspecto",
+    "Sedán",
+    "SUV"
+   ],
+   [
+    "Consumo",
+    "Menor, por peso y aerodinámica",
+    "Mayor"
+   ],
+   [
+    "Llantas",
+    "Más baratas",
+    "Más caras, medidas grandes"
+   ],
+   [
+    "Matrícula",
+    "Menor, cilindrada suele ser menor",
+    "Mayor"
+   ],
+   [
+    "Comportamiento en curva",
+    "Más estable, centro de gravedad bajo",
+    "Más balanceo"
+   ],
+   [
+    "Frenado",
+    "Menor distancia por menor peso",
+    "Mayor"
+   ],
+   [
+    "Precio de compra",
+    "Menor a igualdad de año",
+    "Mayor"
+   ]
+  ]
+ ],
+ "autos-usados-otavalo-donde-comprar": [
+  [
+   [
+    "Vehículo",
+    "Año",
+    "Kilómetros",
+    "Precio"
+   ],
+   [
+    "Renault Koleos",
+    "2012",
+    "276.000",
+    "$8.500"
+   ],
+   [
+    "Chevrolet Captiva LTZ Turbo",
+    "2022",
+    "49.725",
+    "$16.000"
+   ],
+   [
+    "Kia Seltos",
+    "2021",
+    "64.560",
+    "$20.500"
+   ],
+   [
+    "Mazda CX-5 Active",
+    "2023",
+    "46.500",
+    "$31.900"
+   ]
+  ]
+ ],
+ "comprar-seminuevo-desde-cayambe": [
+  [
+   [
+    "",
+    "Quito",
+    "Ibarra"
+   ],
+   [
+    "Distancia",
+    "Alrededor de 1 hora",
+    "Poco más de 1 hora"
+   ],
+   [
+    "Volumen de oferta",
+    "Mucho mayor",
+    "Menor pero manejable"
+   ],
+   [
+    "Tiempo de recorrer patios",
+    "Alto, por tráfico y distancias",
+    "Bajo, todo cerca"
+   ],
+   [
+    "Trato posterior",
+    "Más impersonal",
+    "Más directo"
+   ]
+  ]
+ ],
+ "comprar-auto-usado-fin-de-ano": [
+  [
+   [
+    "",
+    "Diciembre",
+    "Enero"
+   ],
+   [
+    "Oferta disponible",
+    "Mayor",
+    "Menor"
+   ],
+   [
+    "Poder de negociación",
+    "Menor",
+    "Mayor"
+   ],
+   [
+    "Prisa del comprador",
+    "Alta",
+    "Baja"
+   ],
+   [
+    "Promociones de financiamiento",
+    "Más frecuentes",
+    "Menos"
+   ]
+  ]
+ ],
+ "quien-paga-el-traspaso-de-un-carro": [
+  [
+   [
+    "Rubro",
+    "Quién lo paga normalmente",
+    "Costo referencial"
+   ],
+   [
+    "Reconocimiento de firmas en notaría",
+    "Comprador",
+    "Entre 20 y 40 dólares"
+   ],
+   [
+    "Certificado de gravámenes",
+    "Comprador",
+    "Entre 5 y 10 dólares"
+   ],
+   [
+    "Tasa de traspaso en la agencia",
+    "Comprador",
+    "Entre 30 y 50 dólares"
+   ],
+   [
+    "Multas de tránsito pendientes",
+    "Vendedor",
+    "Según cada multa"
+   ],
+   [
+    "Matrícula del año en curso",
+    "Vendedor",
+    "Según el vehículo"
+   ],
+   [
+    "Levantamiento de prenda, si existe",
+    "Vendedor",
+    "Según la entidad"
+   ]
+  ]
+ ],
+ "requisitos-para-vender-un-carro-ecuador": [
+  [
+   [
+    "Documento o requisito",
+    "Para qué sirve",
+    "Dónde se obtiene"
+   ],
+   [
+    "Matrícula vigente",
+    "Prueba que el auto está a su nombre y al día",
+    "Agencia de tránsito"
+   ],
+   [
+    "Cédula del propietario",
+    "Identifica a quien vende",
+    "Su documento"
+   ],
+   [
+    "Certificado de gravámenes",
+    "Demuestra que no hay prenda ni embargo",
+    "Agencia de tránsito, en línea"
+   ],
+   [
+    "Consulta de multas en cero",
+    "El traspaso no avanza con multas",
+    "Portal de la ANT o del cantón"
+   ],
+   [
+    "Matrícula del año pagada",
+    "Evita que el comprador herede la deuda",
+    "Agencia de tránsito"
+   ],
+   [
+    "Revisión técnica aprobada",
+    "En cantones donde aplica",
+    "Centro de revisión"
+   ]
+  ],
+  [
+   [
+    "Aspecto",
+    "Venta a particular",
+    "Parte de pago en un patio"
+   ],
+   [
+    "Precio recibido",
+    "Normalmente más alto",
+    "Algo menor"
+   ],
+   [
+    "Tiempo hasta cerrar",
+    "Semanas o meses",
+    "Un día de valoración"
+   ],
+   [
+    "Riesgo de pago",
+    "Lo asume usted",
+    "Ninguno"
+   ],
+   [
+    "Trámites",
+    "Los coordina usted",
+    "Los coordina el patio"
+   ],
+   [
+    "Visitas de curiosos",
+    "Muchas",
+    "Ninguna"
+   ]
+  ]
+ ],
+ "contrato-compraventa-vehiculo-ecuador": [
+  [
+   [
+    "Cláusula",
+    "Qué debe incluir",
+    "Por qué importa"
+   ],
+   [
+    "Comparecientes",
+    "Nombres, cédulas, estado civil y domicilio",
+    "Si el vendedor es casado, puede requerirse la firma del cónyuge"
+   ],
+   [
+    "Objeto",
+    "Marca, modelo, año, color, placa, número de motor y de chasis",
+    "Es lo que la agencia verifica"
+   ],
+   [
+    "Precio",
+    "Valor en números y en letras",
+    "Evita discusiones posteriores"
+   ],
+   [
+    "Forma de pago",
+    "Transferencia, cheque, cuotas; fechas y montos",
+    "Respaldo si un pago no llega"
+   ],
+   [
+    "Estado del vehículo",
+    "Que se vende en el estado en que se encuentra, revisado por el comprador",
+    "Delimita reclamos posteriores"
+   ],
+   [
+    "Gravámenes y multas",
+    "Declaración del vendedor de que no existen",
+    "Base para reclamar si aparecen"
+   ],
+   [
+    "Gastos de traspaso",
+    "Quién paga cada rubro",
+    "Evita la discusión final"
+   ],
+   [
+    "Plazo del traspaso",
+    "Fecha en que el comprador lo registrará",
+    "Protege al vendedor de multas futuras"
+   ]
+  ]
+ ],
+ "sppat-accidente-de-transito-que-cubre": [
+  [
+   [
+    "Situación",
+    "¿La cubre el SPPAT?",
+    "Qué la cubre"
+   ],
+   [
+    "Atención médica de heridos",
+    "Sí, según sus condiciones",
+    "SPPAT"
+   ],
+   [
+    "Gastos por fallecimiento de una víctima",
+    "Sí, según sus condiciones",
+    "SPPAT"
+   ],
+   [
+    "Arreglo de su propio auto",
+    "No",
+    "Seguro privado todo riesgo"
+   ],
+   [
+    "Daños al auto de otra persona",
+    "No",
+    "Seguro de daños a terceros"
+   ],
+   [
+    "Daños a propiedad (muros, postes)",
+    "No",
+    "Seguro de responsabilidad civil"
+   ],
+   [
+    "Robo del vehículo",
+    "No",
+    "Seguro privado con cobertura de robo"
+   ]
+  ]
+ ],
+ "que-hacer-despues-de-un-choque-ecuador": [
+  [
+   [
+    "Foto",
+    "Para qué sirve"
+   ],
+   [
+    "Plano general con los dos autos",
+    "Muestra la posición final"
+   ],
+   [
+    "Placas de los vehículos involucrados",
+    "Identifica a las partes"
+   ],
+   [
+    "Daños de cada auto, de cerca y de lejos",
+    "Base de la valoración"
+   ],
+   [
+    "Señales de tránsito y semáforos cercanos",
+    "Ayuda a definir responsabilidad"
+   ],
+   [
+    "Marcas de frenado y restos en la vía",
+    "Reconstruye cómo ocurrió"
+   ],
+   [
+    "Documentos del otro conductor",
+    "Evita errores al copiar datos"
+   ]
+  ]
+ ],
+ "deducible-seguro-vehicular-como-funciona": [
+  [
+   [
+    "Costo del arreglo",
+    "10 % del daño",
+    "Usted paga",
+    "Paga la aseguradora"
+   ],
+   [
+    "$600",
+    "$60",
+    "$250",
+    "$350"
+   ],
+   [
+    "$1.800",
+    "$180",
+    "$250",
+    "$1.550"
+   ],
+   [
+    "$4.000",
+    "$400",
+    "$400",
+    "$3.600"
+   ],
+   [
+    "$9.000",
+    "$900",
+    "$900",
+    "$8.100"
+   ]
+  ],
+  [
+   [
+    "Escenario del año",
+    "Póliza A (prima $620, mínimo $400)",
+    "Póliza B (prima $780, mínimo $180)"
+   ],
+   [
+    "Sin siniestros",
+    "$620",
+    "$780"
+   ],
+   [
+    "Un choque de $900",
+    "$1.020",
+    "$960"
+   ],
+   [
+    "Dos choques de $900",
+    "$1.420",
+    "$1.140"
+   ]
+  ]
+ ],
+ "como-pagar-menos-seguro-vehicular": [
+  [
+   [
+    "Valor del vehículo",
+    "Prima anual aproximada",
+    "Al mes"
+   ],
+   [
+    "$10.000",
+    "$400 – $600",
+    "$33 – $50"
+   ],
+   [
+    "$15.000",
+    "$550 – $800",
+    "$46 – $67"
+   ],
+   [
+    "$20.000",
+    "$700 – $1.000",
+    "$58 – $83"
+   ],
+   [
+    "$30.000",
+    "$1.000 – $1.500",
+    "$83 – $125"
+   ]
+  ]
+ ],
+ "seguro-todo-riesgo-que-no-cubre": [
+  [
+   [
+    "Situación",
+    "¿La cubre el seguro?",
+    "Quién responde"
+   ],
+   [
+    "Choque con otro vehículo",
+    "Sí, menos el deducible",
+    "Aseguradora"
+   ],
+   [
+    "Motor fundido por falta de aceite",
+    "No",
+    "El dueño"
+   ],
+   [
+    "Caja automática que falla por desgaste",
+    "No",
+    "Garantía comercial, si aplica"
+   ],
+   [
+    "Inundación del motor al cruzar una vía anegada",
+    "Depende de la póliza",
+    "Revisar exclusiones"
+   ],
+   [
+    "Robo de la radio o de objetos personales",
+    "Muchas veces no",
+    "Revisar cobertura de accesorios"
+   ]
+  ]
+ ],
+ "credito-auto-comerciantes-independientes": [
+  [
+   [
+    "Perfil",
+    "Entrada habitual",
+    "Qué pesa más en la evaluación"
+   ],
+   [
+    "Empleado con rol de pagos",
+    "alrededor del 25 %",
+    "Sueldo y estabilidad laboral"
+   ],
+   [
+    "Comerciante con RUC y movimiento bancario",
+    "35 % – 40 %",
+    "Estados de cuenta y declaraciones"
+   ],
+   [
+    "Independiente sin papeles en orden",
+    "Difícil de aprobar",
+    "Primero hay que formalizar el ingreso"
+   ]
+  ]
+ ],
+ "precancelar-credito-vehicular-conviene": [
+  [
+   [
+    "Momento del abono",
+    "Capital pendiente aproximado",
+    "Intereses que quedan por delante"
+   ],
+   [
+    "Mes 6",
+    "la mayor parte de la deuda",
+    "la mayor parte de los $4.600"
+   ],
+   [
+    "Mes 24 (mitad del plazo)",
+    "algo más de la mitad",
+    "menos de un tercio"
+   ],
+   [
+    "Mes 42",
+    "una fracción pequeña",
+    "muy poco"
+   ]
+  ]
+ ],
+ "como-saber-si-un-auto-fue-chocado": [
+  [
+   [
+    "Señal",
+    "Qué indica",
+    "Gravedad"
+   ],
+   [
+    "Luz desigual entre capó y guardafangos",
+    "Pieza desmontada o reemplazada",
+    "Leve a media"
+   ],
+   [
+    "Tono de pintura distinto entre paneles vecinos",
+    "Repintado parcial",
+    "Leve"
+   ],
+   [
+    "Pintura sobre gomas, bisagras o plásticos",
+    "Repintado sin desmontar",
+    "Media"
+   ],
+   [
+    "Pernos de guardafangos con marcas de llave",
+    "Pieza retirada o cambiada",
+    "Media"
+   ],
+   [
+    "Faros de distinta marca o antigüedad",
+    "Golpe frontal",
+    "Media"
+   ],
+   [
+    "Soldaduras o pliegues en largueros",
+    "Daño estructural",
+    "Grave"
+   ],
+   [
+    "Desgaste de llantas solo en un borde",
+    "Alineación que no corrige: posible chasis torcido",
+    "Grave"
+   ],
+   [
+    "Testigo de airbag encendido o tapizado del tablero reemplazado",
+    "Airbag que se activó",
+    "Grave"
+   ],
+   [
+    "Óxido o humedad en el piso de la cajuela",
+    "Golpe trasero mal sellado",
+    "Media a grave"
+   ]
+  ]
+ ],
+ "prueba-de-manejo-auto-usado-que-observar": [
+  [
+   [
+    "Tramo",
+    "Qué probar",
+    "Qué es mala señal"
+   ],
+   [
+    "Ciudad con semáforos",
+    "Arranques, cambios bajos, frenadas suaves",
+    "Tirones, cambios bruscos, freno que vibra"
+   ],
+   [
+    "Adoquín o calle irregular",
+    "Suspensión y carrocería",
+    "Golpes secos, crujidos, volante que se sacude"
+   ],
+   [
+    "Subida",
+    "Fuerza del motor y caja bajo carga",
+    "El motor se ahoga, la caja patina o sube de revoluciones sin avanzar"
+   ],
+   [
+    "Carretera",
+    "Estabilidad, ruido, dirección",
+    "Tira hacia un lado, zumbido que crece con la velocidad"
+   ],
+   [
+    "Parqueo",
+    "Giro completo de volante en ambos sentidos",
+    "Chasquidos al girar: juntas homocinéticas gastadas"
+   ]
+  ]
+ ],
+ "precio-justo-auto-usado-como-saberlo": [
+  [
+   [
+    "Factor",
+    "Sube el precio",
+    "Baja el precio"
+   ],
+   [
+    "Kilometraje",
+    "Por debajo del promedio para su año",
+    "Muy por encima del promedio"
+   ],
+   [
+    "Mantenimiento",
+    "Historial completo con facturas",
+    "Sin registro alguno"
+   ],
+   [
+    "Dueños",
+    "Uno o dos, identificables",
+    "Muchos, o cadena sin registrar"
+   ],
+   [
+    "Papeles",
+    "Matrícula al día, sin multas ni gravámenes",
+    "Multas, prenda o traspasos pendientes"
+   ],
+   [
+    "Estado",
+    "Sin choques estructurales, llantas en buen estado",
+    "Choques, llantas y batería por cambiar"
+   ],
+   [
+    "Garantía",
+    "Con garantía comercial",
+    "Venta «tal como está»"
+   ]
+  ],
+  [
+   [
+    "Vehículo",
+    "Año",
+    "Kilometraje",
+    "Precio"
+   ],
+   [
+    "Renault Koleos 2.5 CVT",
+    "2012",
+    "276.000 km",
+    "$8.500"
+   ],
+   [
+    "Hyundai Tucson GL",
+    "2007",
+    "281.682 km",
+    "$9.500"
+   ],
+   [
+    "Toyota Prius C Sport",
+    "2018",
+    "256.811 km",
+    "$13.000"
+   ],
+   [
+    "Mazda CX-5 Active",
+    "2023",
+    "46.500 km",
+    "$31.900"
+   ]
+  ]
+ ],
+ "auto-electrico-usado-revisar-bateria": [
+  [
+   [
+    "Factor",
+    "Efecto en la autonomía"
+   ],
+   [
+    "Velocidad alta sostenida",
+    "La reduce de forma notoria"
+   ],
+   [
+    "Subidas largas",
+    "La reducen"
+   ],
+   [
+    "Bajadas",
+    "Recuperan parte por frenado regenerativo"
+   ],
+   [
+    "Aire acondicionado o calefacción",
+    "La reducen un poco"
+   ],
+   [
+    "Batería con menor estado de salud",
+    "La reduce de forma permanente"
+   ]
+  ]
+ ],
+ "primer-mantenimiento-despues-de-comprar-usado": [
+  [
+   [
+    "Elemento",
+    "Prioridad",
+    "Por qué"
+   ],
+   [
+    "Aceite y filtro de aceite",
+    "Inmediata",
+    "Es lo más barato y protege el motor"
+   ],
+   [
+    "Banda o cadena de distribución",
+    "Inmediata si no hay registro",
+    "Si se rompe, puede dañar el motor"
+   ],
+   [
+    "Líquido de frenos",
+    "Primer mes",
+    "Absorbe humedad con el tiempo"
+   ],
+   [
+    "Refrigerante",
+    "Primer mes",
+    "Evita recalentamientos en subidas"
+   ],
+   [
+    "Filtros de aire y de cabina",
+    "Primer mes",
+    "Baratos y fáciles de cambiar"
+   ],
+   [
+    "Llantas",
+    "Primer mes",
+    "Revisar profundidad, fecha y desgaste parejo"
+   ],
+   [
+    "Batería",
+    "Primer mes",
+    "Probar carga antes de que falle"
+   ],
+   [
+    "Alineación y balanceo",
+    "Primer mes",
+    "Evita gastar llantas nuevas"
+   ]
+  ]
+ ],
+ "kia-seltos-vs-ford-territory-usados": [
+  [
+   [
+    "",
+    "Kia Seltos",
+    "Ford Territory"
+   ],
+   [
+    "Precio en el patio",
+    "$20.500",
+    "$20.500"
+   ],
+   [
+    "Kilometraje",
+    "64.560 km",
+    "67.000 km"
+   ],
+   [
+    "Motor",
+    "1.6 atmosférico",
+    "1.5 turbo"
+   ],
+   [
+    "Caja",
+    "Automática",
+    "Automática"
+   ],
+   [
+    "Tamaño",
+    "Compacta de interior aprovechado",
+    "Más grande, viaja como mediana"
+   ],
+   [
+    "Respaldo",
+    "Red Kia con años en el país",
+    "Red Ford; fabricación en China"
+   ],
+   [
+    "Reventa",
+    "Historial largo y demanda estable",
+    "Curva todavía en formación"
+   ]
+  ]
+ ],
+ "automatico-o-manual-usado-cual-conviene": [
+  [
+   [
+    "",
+    "Manual",
+    "Automática convencional",
+    "CVT"
+   ],
+   [
+    "Pieza de desgaste principal",
+    "Embrague (disco y plato)",
+    "Aceite y filtro de la caja",
+    "Aceite y correa o cadena interna"
+   ],
+   [
+    "Mantenimiento clave",
+    "Revisar embrague al comprar",
+    "Cambio de aceite de caja según manual",
+    "Aceite específico CVT, sin sustitutos"
+   ],
+   [
+    "Si se descuida",
+    "Embrague patina",
+    "Cambios bruscos o tardíos",
+    "Tirones y zumbido al acelerar"
+   ],
+   [
+    "Talleres que la conocen",
+    "Casi todos",
+    "La mayoría",
+    "Menos, conviene especialista"
+   ]
+  ]
+ ],
+ "camioneta-4x4-o-4x2-cual-necesita": [
+  [
+   [
+    "Aspecto",
+    "4x2",
+    "4x4"
+   ],
+   [
+    "Precio de compra",
+    "Menor",
+    "Mayor en el mismo modelo y año"
+   ],
+   [
+    "Consumo",
+    "Menor",
+    "Algo mayor por el peso y la transmisión extra"
+   ],
+   [
+    "Componentes adicionales",
+    "—",
+    "Caja de transferencia y diferencial delantero"
+   ],
+   [
+    "Mantenimiento",
+    "Básico",
+    "Aceites adicionales y revisión del sistema"
+   ],
+   [
+    "Llantas",
+    "Desgaste normal",
+    "Conviene rotarlas y mantenerlas parejas"
+   ],
+   [
+    "Reventa",
+    "Buena",
+    "Mejor en zonas rurales"
+   ]
+  ]
+ ],
+ "llantas-auto-usado-cuando-cambiarlas": [
+  [
+   [
+    "Qué revisar",
+    "Cómo se mira",
+    "Cuándo hay que cambiarla"
+   ],
+   [
+    "Edad",
+    "Los cuatro últimos números del código DOT en el costado",
+    "Desde los cinco o seis años, revisarla a fondo; con grietas, cambiarla"
+   ],
+   [
+    "Labrado",
+    "Indicador de desgaste dentro de las ranuras",
+    "Cuando el labrado llega al indicador (cerca de 1,6 mm)"
+   ],
+   [
+    "Desgaste",
+    "Comparar el centro con los bordes y una llanta con otra",
+    "Si es disparejo, primero corregir la causa y después cambiarla"
+   ]
+  ],
+  [
+   [
+    "Patrón de desgaste",
+    "Causa probable",
+    "Qué hacer antes de comprar"
+   ],
+   [
+    "Gastada en el centro",
+    "Presión de aire alta de forma habitual",
+    "Poco grave; corregir la presión"
+   ],
+   [
+    "Gastada en los dos bordes",
+    "Presión baja de forma habitual",
+    "Revisar si hay una fuga lenta"
+   ],
+   [
+    "Gastada en un solo borde",
+    "Alineación desajustada",
+    "Pedir alineación; si persiste, revisar la suspensión"
+   ],
+   [
+    "Ondas o parches a lo largo",
+    "Amortiguadores cansados o rueda desbalanceada",
+    "Revisar amortiguadores en el elevador"
+   ],
+   [
+    "Dos llantas de un lado distintas al otro",
+    "Posible golpe fuerte",
+    "Revisar la estructura del auto"
+   ]
+  ]
+ ],
+ "decimo-tercer-sueldo-entrada-auto": [
+  [
+   [
+    "Décimo sumado a la entrada",
+    "Monto financiado",
+    "Cuota a 48 meses"
+   ],
+   [
+    "Nada",
+    "$14.350",
+    "$392"
+   ],
+   [
+    "$1.000",
+    "$13.350",
+    "$365"
+   ],
+   [
+    "$1.500",
+    "$12.850",
+    "$351"
+   ],
+   [
+    "$2.000",
+    "$12.350",
+    "$337"
+   ]
+  ]
+ ],
+ "vender-auto-que-aun-esta-pagando": [
+  [
+   [
+    "Camino",
+    "Cómo funciona",
+    "Para quién conviene"
+   ],
+   [
+    "Cancelar con sus ahorros",
+    "Usted paga el saldo, levanta la prenda y vende libre",
+    "Quien tiene el dinero disponible"
+   ],
+   [
+    "Cancelar con el dinero del comprador",
+    "El pago del comprador va directo a la entidad y el resto a usted",
+    "Ventas entre particulares con confianza mutua"
+   ],
+   [
+    "Entregarlo como parte de pago",
+    "El patio valora el auto y descuenta el saldo pendiente",
+    "Quien quiere cambiar de auto en una sola operación"
+   ]
+  ],
+  [
+   [
+    "Ejemplo",
+    "Auto A",
+    "Auto B"
+   ],
+   [
+    "Valor realista del auto",
+    "$15.000",
+    "$12.000"
+   ],
+   [
+    "Saldo para precancelar",
+    "$7.000",
+    "$12.500"
+   ],
+   [
+    "Lo que usted recibe",
+    "$8.000",
+    "Tiene que poner $500"
+   ]
+  ]
+ ],
+ "cuanto-vale-mi-auto-usado": [
+  [
+   [
+    "Factor",
+    "Sube el valor",
+    "Baja el valor"
+   ],
+   [
+    "Mantenimiento",
+    "Facturas o registro completo",
+    "Sin historial"
+   ],
+   [
+    "Estado",
+    "Pintura original, interior cuidado",
+    "Golpes, óxido, tapicería gastada"
+   ],
+   [
+    "Llantas y batería",
+    "Recientes",
+    "Por cambiar"
+   ],
+   [
+    "Papeles",
+    "Matrícula al día, sin multas ni gravámenes",
+    "Trámites pendientes"
+   ],
+   [
+    "Dueños",
+    "Un solo dueño",
+    "Varios traspasos seguidos"
+   ]
+  ]
+ ],
+ "cambio-de-motor-o-color-vehiculo-tramite": [
+  [
+   [
+    "Cambio",
+    "Papeles que suelen pedir",
+    "Por qué importan"
+   ],
+   [
+    "Motor nuevo o importado",
+    "Factura del motor a nombre del dueño",
+    "Demuestra el origen legal del motor"
+   ],
+   [
+    "Motor usado",
+    "Documento de compra y datos del vehículo de donde salió",
+    "Evita que sea un motor de un auto robado"
+   ],
+   [
+    "Color",
+    "Factura o constancia del taller que pintó",
+    "Respalda el cambio ante la agencia"
+   ],
+   [
+    "Ambos",
+    "Matrícula, cédula y revisión del vehículo",
+    "Confirman que el auto es el mismo"
+   ]
+  ]
+ ],
+ "placas-perdidas-que-hacer": [
+  [
+   [
+    "Situación",
+    "Qué puede pasar",
+    "Qué le protege"
+   ],
+   [
+    "Multas de radar con su placa",
+    "Le llegan citaciones que no son suyas",
+    "La denuncia con fecha anterior"
+   ],
+   [
+    "Accidente con su placa",
+    "Lo buscan como responsable",
+    "La denuncia y la ubicación de su auto ese día"
+   ],
+   [
+    "Placa usada en un delito",
+    "Su auto aparece en una investigación",
+    "La denuncia presentada a tiempo"
+   ]
+  ]
+ ],
+ "motor-turbo-o-atmosferico-altura": [
+  [
+   [
+    "Situación",
+    "Motor atmosférico",
+    "Motor turbo"
+   ],
+   [
+    "Ciudad, tráfico de Ibarra",
+    "Suficiente",
+    "Suficiente"
+   ],
+   [
+    "Subidas largas con carga",
+    "Pide bajar marcha",
+    "Mantiene mejor el ritmo"
+   ],
+   [
+    "Adelantar en carretera",
+    "Necesita más espacio",
+    "Responde antes"
+   ],
+   [
+    "Mantenimiento",
+    "Más simple",
+    "Exige aceite correcto y a tiempo"
+   ],
+   [
+    "Reparación mayor",
+    "Menos componentes",
+    "El turbo es una pieza cara"
+   ]
+  ]
+ ],
+ "revisar-auto-antes-de-viajar-fin-de-ano": [
+  [
+   [
+    "Qué revisar",
+    "Por qué importa en este viaje",
+    "Señal de alerta"
+   ],
+   [
+    "Frenos",
+    "Las bajadas a la Costa son largas y continuas",
+    "Pedal esponjoso, ruido metálico, vibración al frenar"
+   ],
+   [
+    "Refrigerante",
+    "El calor de la Costa exige al motor",
+    "Nivel bajo, manchas bajo el auto, aguja de temperatura alta"
+   ],
+   [
+    "Llantas",
+    "Lluvia y asfalto caliente",
+    "Labrado bajo, grietas, desgaste disparejo"
+   ],
+   [
+    "Batería",
+    "Más uso de aire acondicionado y luces",
+    "Arranque lento, más de tres o cuatro años de uso"
+   ],
+   [
+    "Luces y plumas",
+    "Lluvias fuertes y neblina en la bajada",
+    "Focos quemados, plumas que dejan franjas"
+   ],
+   [
+    "Aceite",
+    "Muchas horas de motor seguidas",
+    "Nivel bajo o cambio vencido"
+   ]
+  ]
+ ],
+ "consumo-real-auto-usado": [
+  [
+   [
+    "Dato",
+    "Ejemplo"
+   ],
+   [
+    "Kilómetros recorridos entre llenadas",
+    "320 km"
+   ],
+   [
+    "Galones que entraron en la segunda llenada",
+    "8 galones"
+   ],
+   [
+    "Consumo real",
+    "320 ÷ 8 = 40 km por galón"
+   ],
+   [
+    "Costo por kilómetro",
+    "Precio del galón del día ÷ 40"
+   ]
+  ]
+ ],
+ "luces-del-tablero-que-significan": [
+  [
+   [
+    "Color",
+    "Qué indica",
+    "Qué hacer"
+   ],
+   [
+    "Rojo",
+    "Falla seria o riesgo de daño inmediato",
+    "Detenerse en un lugar seguro y apagar el motor"
+   ],
+   [
+    "Amarillo o naranja",
+    "Algo requiere revisión",
+    "Seguir con precaución e ir al taller pronto"
+   ],
+   [
+    "Verde o azul",
+    "Un sistema está activo (luces, direccionales)",
+    "Nada: es informativo"
+   ]
+  ]
+ ],
+ "auto-usado-familia-con-ninos": [
+  [
+   [
+    "Tipo de auto",
+    "Ventaja para la familia",
+    "Lo que hay que mirar"
+   ],
+   [
+    "Sedán",
+    "Cómodo en carretera, cajuela cerrada",
+    "Boca de la cajuela estrecha para un coche grande"
+   ],
+   [
+    "SUV",
+    "Altura cómoda para subir niños, cajuela amplia",
+    "Consumo y precio mayores"
+   ],
+   [
+    "Minivan",
+    "Puertas corredizas y mucho espacio",
+    "Tamaño para parquear en el centro"
+   ]
+  ]
+ ],
+ "renault-duster-usada-ecuador": [
+  [
+   [
+    "Punto",
+    "Qué buscar",
+    "Por qué importa en la Duster"
+   ],
+   [
+    "Suspensión delantera",
+    "Golpeteos en baches, auto que se va de lado",
+    "Es la parte que más sufre en caminos de tierra"
+   ],
+   [
+    "Llantas",
+    "Desgaste disparejo entre lados",
+    "Delata alineación perdida por golpes"
+   ],
+   [
+    "Bajos del auto",
+    "Raspones fuertes, protector doblado",
+    "Indica uso fuera de asfalto exigente"
+   ],
+   [
+    "Sistema 4x4 (si tiene)",
+    "Que acople sin ruidos y sin luces de falla",
+    "Una reparación de tracción no es barata"
+   ],
+   [
+    "Embrague (versiones manuales)",
+    "Que no patine en subida",
+    "En la Sierra el embrague trabaja más"
+   ],
+   [
+    "Historial de mantenimiento",
+    "Facturas o libreta sellada",
+    "Separa una unidad cuidada de una explotada"
+   ]
+  ],
+  [
+   [
+    "Vehículo",
+    "Año",
+    "Kilometraje",
+    "Precio"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/koleos-4x2-2-5-cvt/\">Renault Koleos 2.5 CVT</a>",
+    "2012",
+    "276.000 km",
+    "$8.500"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/kia-seltos-1-6-t-a/\">Kia Seltos 1.6 automático</a>",
+    "—",
+    "64.560 km",
+    "$20.500"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/ford-territory-1-5-t-a/\">Ford Territory 1.5 automático</a>",
+    "—",
+    "67.000 km",
+    "$20.500"
+   ]
+  ]
+ ],
+ "nissan-kicks-usado-ecuador": [
+  [
+   [
+    "Punto",
+    "Qué buscar"
+   ],
+   [
+    "Caja CVT",
+    "Facturas de aceite, sin tirones ni zumbidos"
+   ],
+   [
+    "Motor",
+    "Arranque en frío limpio, sin humo ni ruidos metálicos"
+   ],
+   [
+    "Suspensión",
+    "Sin golpeteos en baches ni dirección que tire"
+   ],
+   [
+    "Frenos",
+    "Pedal firme, sin vibración al frenar desde 80 km/h"
+   ],
+   [
+    "Interior",
+    "Desgaste coherente con el kilometraje"
+   ],
+   [
+    "Papeles",
+    "Matrícula, gravámenes y multas por placa"
+   ]
+  ],
+  [
+   [
+    "Vehículo",
+    "Año",
+    "Kilometraje",
+    "Precio"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/kia-seltos-1-6-t-a/\">Kia Seltos 1.6 automático</a>",
+    "—",
+    "64.560 km",
+    "$20.500"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/ford-territory-1-5-t-a/\">Ford Territory 1.5 automático</a>",
+    "—",
+    "67.000 km",
+    "$20.500"
+   ]
+  ]
+ ],
+ "kia-sportage-usada-ecuador": [
+  [
+   [
+    "Etapa",
+    "Años aproximados",
+    "Qué esperar"
+   ],
+   [
+    "Anterior",
+    "Hasta mediados de la década pasada",
+    "Precio de entrada, revisar a fondo el desgaste acumulado"
+   ],
+   [
+    "Intermedia",
+    "Desde alrededor de 2016",
+    "El punto de equilibrio entre precio y equipamiento"
+   ],
+   [
+    "Reciente",
+    "Desde alrededor de 2022",
+    "Más tecnología y precio más alto; garantía de fábrica a confirmar"
+   ]
+  ],
+  [
+   [
+    "Vehículo",
+    "Año",
+    "Kilometraje",
+    "Precio"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/cx-5-active-ac-2-0-5p-4x2-ta/\">Mazda CX-5 Active</a>",
+    "2023",
+    "46.500 km",
+    "$31.900"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/tucson-gl-gaa-4x2-ta-bhwds6b-4186/\">Hyundai Tucson GL</a>",
+    "2007",
+    "281.682 km",
+    "$9.500"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/ford-territory-1-5-t-a/\">Ford Territory 1.5 automático</a>",
+    "—",
+    "67.000 km",
+    "$20.500"
+   ]
+  ]
+ ],
+ "nissan-x-trail-usada-ecuador": [
+  [
+   [
+    "Punto",
+    "Qué buscar",
+    "Por qué"
+   ],
+   [
+    "Caja CVT",
+    "Facturas del aceite, sin tirones ni zumbidos",
+    "Su reparación es de las más caras del auto"
+   ],
+   [
+    "Tracción (si es 4x4)",
+    "Que no aparezcan luces de falla",
+    "Componentes adicionales que mantener"
+   ],
+   [
+    "Tercera fila (si tiene)",
+    "Que los asientos se plieguen y anclen bien",
+    "Se usa poco y a veces se daña sin que nadie lo note"
+   ],
+   [
+    "Suspensión trasera",
+    "Sin golpes con el auto cargado",
+    "Una SUV familiar viaja con peso"
+   ],
+   [
+    "Electrónica",
+    "Cámara, sensores, pantalla",
+    "Equipamiento que encarece si falla"
+   ]
+  ],
+  [
+   [
+    "Vehículo",
+    "Año",
+    "Kilometraje",
+    "Precio"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/cx-5-active-ac-2-0-5p-4x2-ta/\">Mazda CX-5 Active</a>",
+    "2023",
+    "46.500 km",
+    "$31.900"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/ford-territory-1-5-t-a/\">Ford Territory 1.5 automático</a>",
+    "—",
+    "67.000 km",
+    "$20.500"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/toyota-sienna-xle/\">Toyota Sienna XLE</a>",
+    "2011",
+    "78.657 km",
+    "$38.000"
+   ]
+  ]
+ ],
+ "mejores-suv-usadas-ecuador": [
+  [
+   [
+    "Perfil",
+    "Qué priorizar",
+    "Modelos que encajan"
+   ],
+   [
+    "Ciudad",
+    "Tamaño compacto, consumo, caja automática",
+    "Kicks, Seltos, Tiggo"
+   ],
+   [
+    "Familia",
+    "Espacio, cajuela, comodidad atrás",
+    "Territory, CX-5, Sportage, X-Trail"
+   ],
+   [
+    "Carretera y campo",
+    "Altura al piso, suspensión, tracción si hace falta",
+    "Duster, Grand Vitara"
+   ],
+   [
+    "Presupuesto ajustado",
+    "Historial y estado por encima del año",
+    "Tucson y Koleos de años anteriores"
+   ]
+  ],
+  [
+   [
+    "Vehículo",
+    "Año",
+    "Kilometraje",
+    "Precio"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/tucson-gl-gaa-4x2-ta-bhwds6b-4186/\">Hyundai Tucson GL</a>",
+    "2007",
+    "281.682 km",
+    "$9.500"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/koleos-4x2-2-5-cvt/\">Renault Koleos 2.5 CVT</a>",
+    "2012",
+    "276.000 km",
+    "$8.500"
+   ]
+  ],
+  [
+   [
+    "Valor de la SUV",
+    "Seguro anual aproximado"
+   ],
+   [
+    "$10.000",
+    "$400 – $600"
+   ],
+   [
+    "$20.000",
+    "$700 – $1.000"
+   ],
+   [
+    "$30.000",
+    "$1.000 – $1.500"
+   ]
+  ]
+ ],
+ "chevrolet-dmax-usada-ecuador": [
+  [
+   [
+    "Decisión",
+    "Elija esto si…",
+    "Evítelo si…"
+   ],
+   [
+    "Diésel",
+    "Recorre muchos kilómetros al mes o carga peso seguido",
+    "La usa poco y en trayectos cortos de ciudad"
+   ],
+   [
+    "Gasolina",
+    "El uso es mixto y no recorre tanto",
+    "Va a cargar pesado todos los días"
+   ],
+   [
+    "Cabina doble",
+    "La camioneta también lleva a la familia",
+    "Necesita la mayor cajuela posible"
+   ],
+   [
+    "Cabina simple",
+    "Es una herramienta de trabajo y nada más",
+    "Va a llevar pasajeros con frecuencia"
+   ],
+   [
+    "4x4",
+    "Entra a caminos de tierra, lodo o pendientes fuertes",
+    "Se mueve solo por asfalto"
+   ]
+  ],
+  [
+   [
+    "Vehículo",
+    "Año",
+    "Kilometraje",
+    "Precio"
+   ],
+   [
+    "Maxus T60 Elite 4x4 diésel",
+    "2024",
+    "38.500 km",
+    "$23.000"
+   ],
+   [
+    "Changan Hunter 4x2 diésel",
+    "2026",
+    "4.500 km",
+    "$25.900"
+   ]
+  ]
+ ],
+ "chery-tiggo-usado-ecuador": [
+  [
+   [
+    "Modelo",
+    "Tamaño",
+    "Para quién"
+   ],
+   [
+    "Tiggo 2",
+    "SUV pequeña",
+    "Ciudad, primer auto, presupuesto ajustado"
+   ],
+   [
+    "Tiggo 4",
+    "SUV compacta",
+    "Pareja o familia pequeña, uso mixto"
+   ],
+   [
+    "Tiggo 7",
+    "SUV mediana",
+    "Familia con viajes frecuentes"
+   ],
+   [
+    "Tiggo 8",
+    "SUV con tercera fila",
+    "Familias de más de cinco personas"
+   ]
+  ],
+  [
+   [
+    "Vehículo",
+    "Año",
+    "Kilometraje",
+    "Precio"
+   ],
+   [
+    "Kia Seltos 1.6 automático",
+    "—",
+    "64.560 km",
+    "$20.500"
+   ],
+   [
+    "Ford Territory 1.5 automático",
+    "—",
+    "67.000 km",
+    "$20.500"
+   ]
+  ]
+ ],
+ "suzuki-grand-vitara-usado-ecuador": [
+  [
+   [
+    "Qué confirmar",
+    "Dónde se ve",
+    "Por qué importa"
+   ],
+   [
+    "Marca en la matrícula",
+    "Matrícula del vehículo",
+    "Suzuki y Chevrolet tienen redes de repuestos distintas"
+   ],
+   [
+    "Tracción",
+    "Palanca o perilla de 4x4, placa del vehículo",
+    "Una 4x4 tiene componentes extra que revisar"
+   ],
+   [
+    "Tipo de caja",
+    "Prueba de manejo",
+    "Manual y automática envejecen distinto"
+   ],
+   [
+    "Año de fabricación",
+    "Número de chasis",
+    "Ubica la unidad dentro de su generación"
+   ]
+  ],
+  [
+   [
+    "Vehículo",
+    "Año",
+    "Kilometraje",
+    "Precio"
+   ],
+   [
+    "Maxus T60 Elite 4x4 diésel",
+    "2024",
+    "38.500 km",
+    "$23.000"
+   ],
+   [
+    "BYD Tang eléctrico",
+    "2024",
+    "63.000 km",
+    "$45.000"
+   ]
+  ]
+ ],
+ "mazda-3-usado-ecuador": [
+  [
+   [
+    "Aspecto",
+    "Mazda 3",
+    "Rio o Sail"
+   ],
+   [
+    "Segmento",
+    "Compacto",
+    "Subcompacto"
+   ],
+   [
+    "Precio de compra usado",
+    "Más alto",
+    "Más bajo"
+   ],
+   [
+    "Manejo y acabados",
+    "Superiores",
+    "Correctos"
+   ],
+   [
+    "Costo de mantenimiento",
+    "Algo mayor",
+    "Contenido"
+   ],
+   [
+    "Para quién",
+    "Quien maneja mucho y valora el confort",
+    "Quien prioriza el costo total"
+   ]
+  ],
+  [
+   [
+    "Vehículo",
+    "Año",
+    "Kilometraje",
+    "Precio"
+   ],
+   [
+    "Mazda CX-5 Active",
+    "2023",
+    "46.500 km",
+    "$31.900"
+   ]
+  ]
+ ],
+ "hyundai-accent-usado-ecuador": [
+  [
+   [
+    "Dónde mirar",
+    "Qué buscar",
+    "Qué indica"
+   ],
+   [
+    "Marcos de puertas y cajuela",
+    "Restos de pintura amarilla",
+    "Repintado desde color de taxi"
+   ],
+   [
+    "Techo",
+    "Agujeros tapados o marcas de soporte",
+    "Hubo un letrero"
+   ],
+   [
+    "Tablero y consola",
+    "Perforaciones o cables cortados",
+    "Taxímetro o radio instalados"
+   ],
+   [
+    "Asiento trasero",
+    "Desgaste mayor que el delantero del acompañante",
+    "Muchos pasajeros atrás"
+   ],
+   [
+    "Historial en la ANT",
+    "Tipo de servicio registrado",
+    "Si estuvo matriculado como servicio público"
+   ]
+  ]
+ ],
+ "ford-escape-usada-ecuador": [
+  [
+   [
+    "Generación",
+    "Años aproximados",
+    "Motores habituales",
+    "Qué esperar"
+   ],
+   [
+    "Primera",
+    "2001 – 2007",
+    "4 cilindros y V6 a gasolina",
+    "Precio bajo, desgaste acumulado alto"
+   ],
+   [
+    "Segunda",
+    "2008 – 2012",
+    "4 cilindros y V6 a gasolina",
+    "Mecánica conocida, equipamiento básico"
+   ],
+   [
+    "Tercera",
+    "2013 – 2019",
+    "1.6 y 2.0 turbo EcoBoost, 2.5 sin turbo; 1.5 turbo desde 2017",
+    "La más equilibrada en precio y equipamiento"
+   ],
+   [
+    "Cuarta",
+    "2020 en adelante",
+    "1.5 turbo de tres cilindros, 2.0 turbo, híbrido 2.5",
+    "Más tecnología, precio de compra más alto"
+   ]
+  ],
+  [
+   [
+    "Vehículo",
+    "Año",
+    "Kilometraje",
+    "Precio"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/ford-territory-1-5-t-a/\">Ford Territory 1.5 automático</a>",
+    "—",
+    "67.000 km",
+    "$20.500"
+   ]
+  ]
+ ],
+ "kia-sorento-usada-ecuador": [
+  [
+   [
+    "Generación",
+    "Años aproximados",
+    "Construcción",
+    "Para quién"
+   ],
+   [
+    "Primera",
+    "2002 – 2009",
+    "Chasis de largueros, más cercana a un todoterreno",
+    "Quien necesita robustez y acepta un manejo más rústico"
+   ],
+   [
+    "Segunda",
+    "2010 – 2014",
+    "Monocasco, como un auto",
+    "Familia con presupuesto medio; revisar el motor 2.4"
+   ],
+   [
+    "Tercera",
+    "2015 – 2020",
+    "Monocasco, más grande y mejor equipada",
+    "Familia que viaja seguido"
+   ],
+   [
+    "Cuarta",
+    "2021 en adelante",
+    "Monocasco; en algunos mercados también híbrida",
+    "Quien prioriza tecnología y seguridad"
+   ]
+  ],
+  [
+   [
+    "Vehículo",
+    "Año",
+    "Kilometraje",
+    "Precio"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/toyota-sienna-xle/\">Toyota Sienna XLE</a>",
+    "2011",
+    "78.657 km",
+    "$38.000"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/tucson-gl-gaa-4x2-ta-bhwds6b-4186/\">Hyundai Tucson GL</a>",
+    "2007",
+    "281.682 km",
+    "$9.500"
+   ]
+  ]
+ ],
+ "toyota-rav4-usada-ecuador": [
+  [
+   [
+    "Generación",
+    "Años aproximados",
+    "Motores habituales",
+    "Qué revisar primero"
+   ],
+   [
+    "Tercera",
+    "2006 – 2012",
+    "2.4 y 2.0 a gasolina, V6 en algunos mercados",
+    "Consumo de aceite en el 2.4"
+   ],
+   [
+    "Cuarta",
+    "2013 – 2018",
+    "2.0 y 2.5 a gasolina",
+    "Instalación de la batería de 12 voltios"
+   ],
+   [
+    "Quinta",
+    "2019 en adelante",
+    "2.0 y 2.5 a gasolina, híbrida 2.5",
+    "Batería híbrida y mantenimiento en concesionario"
+   ]
+  ],
+  [
+   [
+    "Vehículo",
+    "Año",
+    "Kilometraje",
+    "Precio"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/cx-5-active-ac-2-0-5p-4x2-ta/\">Mazda CX-5 Active</a>",
+    "2023",
+    "46.500 km",
+    "$31.900"
+   ]
+  ]
+ ],
+ "hyundai-creta-usada-ecuador": [
+  [
+   [
+    "Generación",
+    "Años aproximados",
+    "Motor habitual en la región",
+    "Cajas"
+   ],
+   [
+    "Primera",
+    "2016 – 2020",
+    "1.6 a gasolina, unos 123 hp",
+    "Manual o automática de seis velocidades"
+   ],
+   [
+    "Segunda",
+    "2021 en adelante",
+    "1.5 Smartstream a gasolina, unos 114-115 hp",
+    "Manual de seis o automática IVT"
+   ]
+  ],
+  [
+   [
+    "Vehículo",
+    "Año",
+    "Kilometraje",
+    "Precio"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/kia-seltos-1-6-t-a/\">Kia Seltos 1.6 automático</a>",
+    "—",
+    "64.560 km",
+    "$20.500"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/ford-territory-1-5-t-a/\">Ford Territory 1.5 automático</a>",
+    "—",
+    "67.000 km",
+    "$20.500"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/tucson-gl-gaa-4x2-ta-bhwds6b-4186/\">Hyundai Tucson GL</a>",
+    "2007",
+    "281.682 km",
+    "$9.500"
+   ]
+  ]
+ ],
+ "suv-usadas-menos-de-15000-ecuador": [
+  [
+   [
+    "Si prioriza…",
+    "Lo más probable es que encuentre",
+    "Lo que sacrifica"
+   ],
+   [
+    "Tamaño",
+    "SUV mediana de generación anterior",
+    "Año y, a veces, kilometraje"
+   ],
+   [
+    "Año",
+    "SUV compacta más reciente",
+    "Espacio interior y cajuela"
+   ],
+   [
+    "Bajo kilometraje",
+    "SUV compacta o de entrada con poco uso",
+    "Tamaño o equipamiento"
+   ],
+   [
+    "Tracción 4x4",
+    "SUV con años encima",
+    "Comodidad y consumo"
+   ]
+  ],
+  [
+   [
+    "Plazo",
+    "Cuota mensual aproximada"
+   ],
+   [
+    "36 meses",
+    "$359"
+   ],
+   [
+    "48 meses",
+    "$287"
+   ],
+   [
+    "60 meses",
+    "$244"
+   ]
+  ],
+  [
+   [
+    "Vehículo",
+    "Año",
+    "Kilometraje",
+    "Precio"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/koleos-4x2-2-5-cvt/\">Renault Koleos 2.5 CVT</a>",
+    "2012",
+    "276.000 km",
+    "$8.500"
+   ],
+   [
+    "<a href=\"https://okcars.ec/vehiculos-okcars/tucson-gl-gaa-4x2-ta-bhwds6b-4186/\">Hyundai Tucson GL</a>",
+    "2007",
+    "281.682 km",
+    "$9.500"
+   ]
+  ]
+ ]
+}

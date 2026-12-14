@@ -100,7 +100,7 @@ POST_PRIUS = f"{M}/toyota-prius-c-usado-ecuador-kilometraje/"
 # ── costos referenciales del traspaso (del post publicado de traspaso) ──────
 COSTO_NOTARIA = "20 y 40 dólares"
 COSTO_GRAVAMENES = "5 y 10 dólares"
-COSTO_TASA_ANT = "30 y 50 dólares"
+COSTO_TASA_ANT = "7 y 13 dólares"   # corregido 2026-12-14; ver revision-2026-12/README.md
 PLAZO_ANT = "3 y 10 días hábiles"
 AVISO_COSTOS = ("Los valores son referenciales y cambian entre cantones y notarías. "
                 "Confírmelos en la agencia de tránsito de su zona antes de iniciar el trámite.")
@@ -147,8 +147,8 @@ FICHA = {
     "tucson": (f"{V}/tucson-gl-gaa-4x2-ta-bhwds6b-4186/",
                "Hyundai Tucson GL", "2007", "281.682", "$9.500"),
     "cx5": (f"{V}/cx-5-active-ac-2-0-5p-4x2-ta/", "Mazda CX-5 Active", "2023", "46.500", "$31.900"),
-    "seltos": (f"{V}/kia-seltos-1-6-t-a/", "Kia Seltos 1.6 automático", None, "64.560", "$20.500"),
-    "territory": (f"{V}/ford-territory-1-5-t-a/", "Ford Territory 1.5 automático", None,
+    "seltos": (f"{V}/kia-seltos-1-6-t-a/", "Kia Seltos 1.6 automático", "2021", "64.560", "$20.500"),
+    "territory": (f"{V}/ford-territory-1-5-t-a/", "Ford Territory 1.5 automático", "2022",
                   "67.000", "$20.500"),
 }
 

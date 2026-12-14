@@ -62,6 +62,16 @@ def quote(texto, autor):
             f"<!-- wp:paragraph -->\n<p>{texto}</p>\n<!-- /wp:paragraph -->\n"
             f"<cite>{autor}</cite>\n</blockquote>\n<!-- /wp:quote -->")
 
+def _filas(t):
+    """Acepta [cabecera, [filas]] y [cabecera, fila, fila...]. Antes solo se leia t[1] y las
+    tablas del segundo formato salian con una letra por celda (40 posts, corregidos 2026-12-14)."""
+    r = t[1:]
+    if len(r) == 1 and r[0] and isinstance(r[0][0], (list, tuple)):
+        r = r[0]
+    assert all(len(x) == len(t[0]) for x in r), f"tabla con columnas desiguales: {t[0]}"
+    return r
+
+
 def tabla(head, rows):
     th = "".join(f"<th>{h}</th>" for h in head)
     tb = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in rows)
@@ -94,7 +104,7 @@ def render(bloques):
         elif "quote" in b:
             out.append(quote(b["quote"], b["cite"]))
         elif "tabla" in b:
-            out.append(tabla(b["tabla"][0], b["tabla"][1]))
+            out.append(tabla(b["tabla"][0], _filas(b["tabla"])))
         elif "faq" in b:
             out.append(h2(b.get("faq_titulo", "Preguntas frecuentes")))
             for q_, a_ in b["faq"]:

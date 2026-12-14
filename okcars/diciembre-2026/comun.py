@@ -62,5 +62,7 @@ POST_SIENNA = f"{M}/minivan-usada-ecuador-toyota-sienna/"
 CAPTIVA = f"{M}/chevrolet-captiva-turbo-usada-ecuador/"
 CROSSTREK = f"{M}/subaru-crosstrek-usada-ecuador/"
 
-# ── calendario: 5 posts, los miércoles de diciembre, a las 09:00 ────────────
-FECHAS = [f"2026-12-{d:02d}T09:00:00" for d in (2, 9, 16, 23, 30)]
+# ── calendario: uno por semana, los miércoles a las 09:00 (reprogramado el 2026-12-14) ──
+# lote_s usa FECHAS[0]=Escape, [1]=Sorento, [2]=RAV4, [3]=Creta, [4]=SUV menos de 15.000
+FECHAS = ["2026-12-23T09:00:00", "2027-01-06T09:00:00", "2026-12-16T09:00:00",
+          "2027-01-13T09:00:00", "2026-12-30T09:00:00"]

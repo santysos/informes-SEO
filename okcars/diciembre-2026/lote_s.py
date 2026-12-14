@@ -23,7 +23,7 @@ from comun import (CAT, CHECKLIST, CITA, CONSUMO, CUATRO_X_CUATRO, CUOTA, DEVALU
                    POST_SELTOS, POST_SIENNA, POST_TERRITORY, POST_TUCSON, PRECIO_JUSTO,
                    PRIMER_MANT, PRUEBA_MANEJO, REVENTA, REVISION, SEGURO_REGLA, SEGURO_PRECIO,
                    SPORTAGE, SUV_SEDAN, TIGGO, VERIFICAR_DEUDAS, VITARA, XTRAIL, DESDE_8000,
-                   COSTO_NOTARIA, COSTO_TASA_ANT, CAPTIVA, cierre, cuota, enlace_ficha,
+                   TRASPASO, CAPTIVA, cierre, cuota, enlace_ficha,
                    guarda, link)
 
 NHTSA = "https://www.nhtsa.gov/recalls"
@@ -806,9 +806,10 @@ suv15 = {
         "del auto. Después de la compra llegan gastos que no se pueden postergar:",
 
         {"ul": [
-            f"<strong>Traspaso.</strong> Notaría entre {COSTO_NOTARIA} y tasa de la "
-            f"agencia de tránsito entre {COSTO_TASA_ANT}, como referencia; los valores "
-            "cambian según el cantón.",
+            "<strong>Traspaso.</strong> El impuesto del 1 % del precio o del avalúo (unos $150 "
+            "en una SUV de $15.000) más entre $54 y $85 de notaría, certificado, tasa y "
+            "matrícula. El detalle está en "
+            f"{link(TRASPASO, 'los pasos del traspaso')}.",
             f"<strong>Primer mantenimiento.</strong> Aceite, filtros, frenos y lo que "
             f"aparezca en la revisión. Qué incluir está en "
             f"{link(PRIMER_MANT, 'el primer mantenimiento después de comprar')}.",
