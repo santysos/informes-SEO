@@ -166,24 +166,22 @@ def documento(numero, filas_items, filas_tot, nota):
 
 # ─── Contenido de los ítems ─────────────────────────────────────────────────
 ITEM_A = fila("a",
-    "OPTIMIZACI&Oacute;N SEO DE GERTEXEQUIPMENT.COM PARA LATINOAM&Eacute;RICA",
-    ["58 fichas de m&aacute;quinas reescritas en espa&ntilde;ol: t&iacute;tulo, descripci&oacute;n para Google y texto de uso",
-     "9 categor&iacute;as con texto propio; traducci&oacute;n corregida y sitio orientado a M&eacute;xico y Sudam&eacute;rica",
-     "Cotizaci&oacute;n por WhatsApp y formulario en cada m&aacute;quina, Google Analytics y Google Search Console",
-     "Direcciones ordenadas con redirecci&oacute;n de las anteriores"],
+    "P&Aacute;GINA DE GERTEX LISTA PARA LATINOAM&Eacute;RICA",
+    ["Las 58 m&aacute;quinas con el nombre que la gente busca y una explicaci&oacute;n clara en espa&ntilde;ol",
+     "Toda la p&aacute;gina en buen espa&ntilde;ol, pensada para M&eacute;xico y Sudam&eacute;rica",
+     "Bot&oacute;n de WhatsApp en cada m&aacute;quina y conteo de cotizaciones pedidas"],
     "680.00")
 
 ITEM_B = fila("b",
-    "PLAN SEO MAQUINARIA LATINOAM&Eacute;RICA &ndash; 6 MESES (UN SOLO PAGO)",
-    ["20 art&iacute;culos al mes en globaltrading.asia, 120 en total: 14 de maquinaria pesada para M&eacute;xico y Sudam&eacute;rica (con enlace a los modelos de Gertex) y 6 de importaci&oacute;n a Ecuador",
-     "T&iacute;tulos y descripciones ajustados cada mes e informe mensual de los dos sitios",
+    "ART&Iacute;CULOS DE MAQUINARIA PARA APARECER EN GOOGLE &ndash; 6 MESES (UN SOLO PAGO)",
+    ["20 art&iacute;culos al mes en globaltrading.asia, 120 en total, que llevan a las m&aacute;quinas de Gertex",
+     "Informe mensual corto: cu&aacute;ntas personas llegaron y cu&aacute;ntas pidieron cotizaci&oacute;n",
      "Opci&oacute;n mensual: $ 150.00 por mes durante 6 meses ($ 900.00)"],
     "600.00")
 
-NOTA = ("Optimizaci&oacute;n de Gertex: 60 % al empezar ($ 408.00) y 40 % a la entrega ($ 272.00); entrega en 4 semanas "
-        "desde que recibamos el acceso a Wix y los datos de Global Trading. Plan SEO: un solo pago "
-        "de $ 600.00 o $ 150.00 al inicio de cada mes.<br>"
-        "No incluye publicidad pagada, versiones en ingl&eacute;s, alem&aacute;n o portugu&eacute;s, plan de Wix, ni sesi&oacute;n de fotos o video.")
+NOTA = ("P&aacute;gina de Gertex: 60 % al empezar ($ 408.00) y 40 % al entregar ($ 272.00); lista en 4 semanas "
+        "desde que recibamos el acceso y los datos. Art&iacute;culos: un solo pago de $ 600.00 o $ 150.00 al inicio de cada mes.<br>"
+        "No incluye publicidad pagada, fotos o videos nuevos de maquinaria, ni el plan de Wix de Gertex.")
 
 DOCS = {
  "proforma": documento(
