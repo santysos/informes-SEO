@@ -165,37 +165,35 @@ def documento(numero, filas_items, filas_tot, nota):
 </body></html>"""
 
 # ─── Contenido de los ítems ─────────────────────────────────────────────────
-ITEM_A = fila("a",
-    "GLOBALTRADING.ASIA PREPARADA PARA MAQUINARIA",
-    ["Secci&oacute;n de maquinaria pesada, una p&aacute;gina por equipo (11) y p&aacute;ginas para M&eacute;xico, Per&uacute;, Chile y Colombia"],
-    "280.00")
+ITEM_A = fila("1",
+    "OPCI&Oacute;N 1 &ndash; SOLO GLOBALTRADING.ASIA",
+    ["P&aacute;gina preparada para maquinaria pesada (una p&aacute;gina por equipo y por pa&iacute;s)",
+     "120 art&iacute;culos de maquinaria en 6 meses (20 al mes) e informe cada mes",
+     "Precio normal $ 880.00 &middot; se ahorra $ 90.00"],
+    "790.00")
 
-ITEM_B = fila("b",
-    "GERTEXEQUIPMENT.COM EN ESPA&Ntilde;OL E INGL&Eacute;S, LISTA PARA GOOGLE",
-    ["Toda la p&aacute;gina en los dos idiomas; las 58 m&aacute;quinas con nombre y explicaci&oacute;n clara; WhatsApp y conteo de cotizaciones"],
-    "580.00")
+ITEM_B = fila("2",
+    "OPCI&Oacute;N 2 &ndash; SOLO GERTEXEQUIPMENT.COM",
+    ["P&aacute;gina en espa&ntilde;ol e ingl&eacute;s, las 58 m&aacute;quinas con nombre y explicaci&oacute;n clara, bot&oacute;n de WhatsApp",
+     "120 art&iacute;culos de maquinaria en 6 meses (10 en espa&ntilde;ol y 10 en ingl&eacute;s al mes) e informe cada mes",
+     "Precio normal $ 1,180.00 &middot; se ahorra $ 130.00"],
+    "1,050.00")
 
-ITEM_C = fila("c",
-    "ART&Iacute;CULOS DE MAQUINARIA EN GLOBALTRADING.ASIA &ndash; 6 MESES (UN SOLO PAGO)",
-    ["20 art&iacute;culos al mes, 120 en total, e informe mensual de c&oacute;mo avanza la p&aacute;gina en Google",
-     "Opci&oacute;n mensual: $ 150.00 por mes durante 6 meses ($ 900.00)"],
-    "600.00")
+ITEM_C = fila("3",
+    "OPCI&Oacute;N 3 &ndash; LAS DOS P&Aacute;GINAS (RECOMENDADA)",
+    ["Todo lo de la opci&oacute;n 1 y la opci&oacute;n 2, con un solo informe mensual de las dos p&aacute;ginas",
+     "Precio normal $ 2,060.00 &middot; se ahorra $ 270.00"],
+    "1,790.00")
 
-ITEM_D = fila("d",
-    "ART&Iacute;CULOS DE MAQUINARIA EN GERTEX &ndash; 6 MESES (UN SOLO PAGO)",
-    ["20 art&iacute;culos al mes (10 en espa&ntilde;ol y 10 en ingl&eacute;s), 120 en total, e informe mensual",
-     "Opci&oacute;n mensual: $ 150.00 por mes durante 6 meses ($ 900.00)"],
-    "600.00")
-
-NOTA = ("<b>Precio especial pagando todo al empezar:</b> las dos p&aacute;ginas $ 1,790.00 (se ahorra $ 270.00); "
-        "solo globaltrading.asia, &iacute;tems a + c, $ 790.00; solo Gertex, &iacute;tems b + d, $ 1,050.00.<br>"
-        "Por separado: a y b un solo pago al empezar; c y d $ 600.00 en un pago o $ 150.00 al inicio de cada mes. "
-        "Listo en 6 semanas desde que recibamos el acceso y los datos. No incluye publicidad pagada, fotos o videos nuevos, ni el plan de Wix.")
+NOTA = ("<b>Elija una opci&oacute;n.</b> El total corresponde a la opci&oacute;n 3. Cada opci&oacute;n se paga en un solo pago, al empezar; "
+        "las p&aacute;ginas quedan listas en 6 semanas desde que recibamos el acceso y los datos.<br>"
+        "Pago por partes: preparar globaltrading.asia $ 280.00; preparar Gertex $ 580.00; art&iacute;culos e informe $ 150.00 al mes "
+        "por p&aacute;gina, durante 6 meses. No incluye publicidad pagada, fotos o videos nuevos, ni el plan de Wix.")
 
 DOCS = {
  "proforma": documento(
-    PROFORMA, ITEM_A + ITEM_B + ITEM_C + ITEM_D,
-    totales([("Subtotal:", "$ 2,060.00", ""), ("Descuento:", "$ 270.00", ""),
+    PROFORMA, ITEM_A + ITEM_B + ITEM_C,
+    totales([("Subtotal opci&oacute;n 3:", "$ 2,060.00", ""), ("Descuento:", "$ 270.00", ""),
              ("IVA 15%:", "", ""), ("TOTAL SIN IVA:", "$ 1,790.00", "total")]),
     NOTA),
 }

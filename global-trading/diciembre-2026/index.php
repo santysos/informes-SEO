@@ -205,41 +205,53 @@ section{scroll-margin-top:64px}
   <div class="secnum">04</div>
   <div>
     <p class="label">Inversión · Proforma <?= $PROFORMA ?></p>
-    <h2 class="mt-3 text-3xl md:text-4xl font-semibold leading-tight">Valores más IVA.</h2>
+    <h2 class="mt-3 text-3xl md:text-4xl font-semibold leading-tight">Elija cómo quiere empezar.</h2>
+    <p class="mt-4 text-lg muted">Cada opción incluye preparar la página, 6 meses de artículos y un informe cada mes. Se paga una sola vez, al empezar. Valores más IVA.</p>
 
-    <div class="mt-10">
-      <p class="label" style="color:var(--muted)">Por separado</p>
-      <div class="grid grid-cols-[1fr_auto] items-baseline gap-4 py-5 rule"><p class="text-lg">globaltrading.asia preparada para maquinaria</p><p class="big text-3xl font-semibold">$280</p></div>
-      <div class="grid grid-cols-[1fr_auto] items-baseline gap-4 py-5 rule"><p class="text-lg">Gertex en español e inglés, lista para aparecer en Google</p><p class="big text-3xl font-semibold">$580</p></div>
-      <div class="grid grid-cols-[1fr_auto] items-baseline gap-4 py-5 rule" style="border-bottom:1px solid var(--line)"><p class="text-lg">6 meses de artículos e informe mensual, por cada página<br><span class="text-sm muted">o $150 al mes</span></p><p class="big text-3xl font-semibold">$600</p></div>
+    <div class="grid md:grid-cols-3 gap-8 mt-12">
+      <div class="pt-6" style="border-top:2px solid var(--line)">
+        <p class="label" style="color:var(--muted)">Opción 1</p>
+        <p class="mt-2 text-xl font-semibold" style="font-family:Outfit">Solo globaltrading.asia</p>
+        <p class="big text-5xl font-semibold mt-5">$790</p>
+        <p class="text-sm mt-2"><span class="muted line-through">$880</span> · <span style="color:var(--acc)">se ahorra $90</span></p>
+        <ul class="mt-6 space-y-2 text-[15px]">
+          <li>✓ Página preparada para maquinaria</li>
+          <li>✓ 120 artículos en 6 meses</li>
+          <li>✓ Informe cada mes</li>
+        </ul>
+      </div>
+      <div class="pt-6" style="border-top:2px solid var(--line)">
+        <p class="label" style="color:var(--muted)">Opción 2</p>
+        <p class="mt-2 text-xl font-semibold" style="font-family:Outfit">Solo Gertex</p>
+        <p class="big text-5xl font-semibold mt-5">$1.050</p>
+        <p class="text-sm mt-2"><span class="muted line-through">$1.180</span> · <span style="color:var(--acc)">se ahorra $130</span></p>
+        <ul class="mt-6 space-y-2 text-[15px]">
+          <li>✓ Página en español e inglés</li>
+          <li>✓ 120 artículos en 6 meses</li>
+          <li>✓ Informe cada mes</li>
+        </ul>
+      </div>
+      <div class="pt-6" style="border-top:4px solid var(--acc)">
+        <p class="label">Opción 3 · Recomendada</p>
+        <p class="mt-2 text-xl font-semibold" style="font-family:Outfit">Las dos páginas</p>
+        <p class="big text-5xl font-semibold mt-5" style="color:var(--acc)">$1.790</p>
+        <p class="text-sm mt-2"><span class="muted line-through">$2.060</span> · <b style="color:var(--acc)">se ahorra $270</b></p>
+        <ul class="mt-6 space-y-2 text-[15px]">
+          <li>✓ Todo lo de la opción 1</li>
+          <li>✓ Todo lo de la opción 2</li>
+          <li>✓ Un solo informe con las dos páginas</li>
+        </ul>
+      </div>
     </div>
 
-    <div class="mt-14">
-      <p class="label">Precio especial si contrata el servicio completo</p>
-      <div class="grid sm:grid-cols-3 mt-6 rule" style="border-bottom:1px solid var(--line)">
-        <div class="py-7 sm:pr-6">
-          <p class="font-semibold">Solo globaltrading.asia</p>
-          <p class="text-sm muted mt-1">Preparación + 6 meses</p>
-          <p class="text-sm muted mt-4 line-through">$880</p>
-          <p class="big text-5xl font-semibold">$790</p>
-          <p class="mt-2 text-sm" style="color:var(--acc)">Se ahorra $90</p>
-        </div>
-        <div class="py-7 sm:px-6 sm:border-l" style="border-color:var(--line)">
-          <p class="font-semibold">Solo Gertex</p>
-          <p class="text-sm muted mt-1">Español e inglés + 6 meses</p>
-          <p class="text-sm muted mt-4 line-through">$1.180</p>
-          <p class="big text-5xl font-semibold">$1.050</p>
-          <p class="mt-2 text-sm" style="color:var(--acc)">Se ahorra $130</p>
-        </div>
-        <div class="py-7 sm:pl-6 sm:border-l" style="border-color:var(--line)">
-          <p class="font-semibold">Las dos páginas</p>
-          <p class="text-sm muted mt-1">Todo lo anterior</p>
-          <p class="text-sm muted mt-4 line-through">$2.060</p>
-          <p class="big text-5xl font-semibold" style="color:var(--acc)">$1.790</p>
-          <p class="mt-2 text-sm font-semibold" style="color:var(--acc)">Se ahorra $270</p>
-        </div>
+    <div class="mt-16 pt-8 rule">
+      <p class="text-lg font-semibold">¿Prefiere pagar por partes?</p>
+      <div class="mt-4">
+        <div class="grid grid-cols-[1fr_auto] gap-4 py-3 rule"><p>Preparar globaltrading.asia para maquinaria</p><p class="font-semibold">$280</p></div>
+        <div class="grid grid-cols-[1fr_auto] gap-4 py-3 rule"><p>Preparar Gertex en español e inglés</p><p class="font-semibold">$580</p></div>
+        <div class="grid grid-cols-[1fr_auto] gap-4 py-3 rule" style="border-bottom:1px solid var(--line)"><p>Artículos e informe, por cada página</p><p class="font-semibold">$150 al mes, por 6 meses</p></div>
       </div>
-      <p class="text-sm muted mt-4">Los precios especiales se pagan en un solo pago, al empezar. No incluyen publicidad pagada, fotos o videos nuevos de maquinaria, ni el plan de Wix de Gertex.</p>
+      <p class="text-sm muted mt-4">No incluye publicidad pagada, fotos o videos nuevos de maquinaria, ni el plan de Wix de Gertex.</p>
     </div>
 
     <div class="mt-14">
