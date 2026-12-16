@@ -52,7 +52,7 @@ td.r,th.r{text-align:right}
 <header class="max-w-4xl mx-auto px-5 pt-12 pb-8">
   <img src="/informes/assets/creativeweb-blanco.png" alt="Creative Web" class="h-8 w-auto mb-5">
   <p class="eyebrow text-blue-400 mb-3">Informe y propuesta · Proforma <?= $PROFORMA ?></p>
-  <h1 class="text-3xl md:text-4xl font-bold text-white leading-tight">Global Trading Asia: lo que logró el SEO en 2026 y cómo llevarlo a la maquinaria pesada en Latinoamérica</h1>
+  <h1 class="text-3xl md:text-4xl font-bold text-white leading-tight">Global Trading Asia: lo que logró el SEO en 2026 y cómo llevarlo a la maquinaria pesada en Latinoamérica con Gertex</h1>
   <p class="mt-4 text-slate-400">Para Galo Salamea · 16 de diciembre de 2026 · Datos de Google Search Console y Google Analytics hasta el 14 de diciembre.</p>
   <a href="logout.php" class="inline-block mt-4 text-xs text-slate-500 hover:text-slate-300">Salir</a>
 </header>
@@ -63,6 +63,7 @@ td.r,th.r{text-align:right}
       <a href="#resultados" class="px-3 py-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/60 whitespace-nowrap transition">Resultados</a>
       <a href="#pendiente" class="px-3 py-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/60 whitespace-nowrap transition">Lo que falta</a>
       <a href="#maquinaria" class="px-3 py-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/60 whitespace-nowrap transition">Maquinaria</a>
+      <a href="#gertex" class="px-3 py-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/60 whitespace-nowrap transition">Gertex</a>
       <a href="#plan" class="px-3 py-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/60 whitespace-nowrap transition">Plan</a>
       <a href="#inversion" class="px-3 py-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/60 whitespace-nowrap transition">Inversión</a>
       <a href="#datos" class="px-3 py-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/60 whitespace-nowrap transition">Para empezar</a>
@@ -80,12 +81,12 @@ td.r,th.r{text-align:right}
     <p class="text-sm text-slate-400 mt-1">desde Google, partiendo de cero en marzo</p>
   </a>
   <a href="#esc1" class="glass p-5 hover:border-amber-500/40 transition">
-    <p class="eyebrow text-amber-400">Sección maquinaria</p>
+    <p class="eyebrow text-amber-400">Gertex para Latinoamérica</p>
     <p class="num text-3xl font-bold text-white mt-2">$680</p>
-    <p class="text-sm text-slate-400 mt-1">+ IVA · pago único · 16 páginas</p>
+    <p class="text-sm text-slate-400 mt-1">+ IVA · pago único · 58 máquinas en español</p>
   </a>
   <a href="#esc2" class="glass p-5 hover:border-amber-500/40 transition">
-    <p class="eyebrow text-amber-400">Plan SEO 6 meses</p>
+    <p class="eyebrow text-amber-400">SEO maquinaria 6 meses</p>
     <p class="num text-3xl font-bold text-white mt-2">$150<span class="text-lg text-slate-400">/mes</span></p>
     <p class="text-sm text-slate-400 mt-1">+ IVA · 120 artículos · o $600 en un pago</p>
   </a>
@@ -94,8 +95,17 @@ td.r,th.r{text-align:right}
 <!-- 1. Resultados -->
 <section id="resultados" class="mt-16">
   <p class="eyebrow text-blue-400">1 · Resultados</p>
-  <h2 class="text-2xl font-bold text-white mt-2">De un sitio que Google no podía leer a 150 clics al mes</h2>
-  <p class="mt-3 text-slate-400">En marzo el sitio tenía 0 visitas desde Google: el servidor bloqueaba a Google. Lo desbloqueamos y publicamos 42 artículos. El primer clic llegó el 24 de marzo.</p>
+  <h2 class="text-2xl font-bold text-white mt-2">Con 40 artículos de 120, el sitio pasó de 0 a 150 clics al mes</h2>
+
+  <div class="glass p-5 mt-5 border-blue-500/30">
+    <p class="text-sm font-semibold text-white">Qué hicimos y por qué</p>
+    <ul class="mt-2 space-y-1.5 text-sm text-slate-300 list-disc pl-5">
+      <li>En el trabajo anterior desarrollamos el sitio web globaltrading.asia.</li>
+      <li>El plan SEO de 120 artículos no llegó a acordarse.</li>
+      <li>Aun así, publicamos 40 de los 120 como semilla, para demostrarle que el SEO funciona con su sitio.</li>
+      <li>Antes hubo que desbloquear el sitio: el servidor no dejaba entrar a Google. El primer clic llegó el 24 de marzo.</li>
+    </ul>
+  </div>
 
   <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-6">
     <div class="glass p-4"><p class="num text-2xl font-bold text-white">87.259</p><p class="text-xs text-slate-400 mt-1">veces que el sitio apareció en Google</p></div>
@@ -144,8 +154,8 @@ td.r,th.r{text-align:right}
       <p class="text-sm text-slate-400 mt-1">En octubre, 2 de cada 3 visitas llegaron desde Google.</p>
     </div>
     <div class="glass p-5">
-      <p class="eyebrow text-slate-500">Frente a la meta de marzo</p>
-      <p class="mt-2 text-sm text-slate-300">La meta era 800 visitas desde Google al mes con 100 artículos. Se publicaron 42 y se llegó a 206. El trabajo se detuvo antes de llegar.</p>
+      <p class="eyebrow text-slate-500">Con un tercio del plan</p>
+      <p class="mt-2 text-sm text-slate-300">Con 40 artículos de 120, el sitio llegó a 206 visitas desde Google en julio. Usted nos contó que ya recibe contactos desde la web. La prueba funcionó.</p>
     </div>
   </div>
 </section>
@@ -161,7 +171,7 @@ td.r,th.r{text-align:right}
     </div>
     <div class="glass p-5">
       <p class="num text-xl font-bold text-white">22 %</p>
-      <p class="text-sm text-slate-400 mt-1">de los clics son de gente buscando entrar a Ecuapass. Traen visitas, pero quien busca eso casi nunca viene a comprar.</p>
+      <p class="text-sm text-slate-400 mt-1">de los clics vienen de búsquedas de Ecuapass. Por eso los contactos que llegan hoy son consultas de trámites básicos de exportación, no compras grandes. Los 40 artículos se escribieron como semilla general; el siguiente paso es apuntar a lo que más le deja.</p>
     </div>
     <div class="glass p-5">
       <p class="num text-xl font-bold text-white">0 páginas</p>
@@ -209,36 +219,67 @@ td.r,th.r{text-align:right}
   </div>
 
   <div class="glass p-5 mt-4 border-amber-500/30">
-    <p class="text-sm text-white font-semibold">Recomendación: una sección dentro de globaltrading.asia, no un sitio nuevo</p>
-    <p class="text-sm text-slate-400 mt-2">globaltrading.asia ya aparece en Google 10.000 a 15.000 veces al mes. Un dominio nuevo empieza sin ese historial y tarda meses en ganarse la confianza de Google. La sección nueva hereda lo ganado.</p>
+    <p class="text-sm text-white font-semibold">Dos sitios, dos trabajos</p>
+    <div class="grid md:grid-cols-2 gap-4 mt-3 text-sm">
+      <div><p class="text-blue-400 font-semibold">globaltrading.asia trae a la gente</p><p class="text-slate-400 mt-1">Ya aparece en Google 10.000 a 15.000 veces al mes. Ahí van los artículos de maquinaria, cada uno con enlace a las máquinas de Gertex.</p></div>
+      <div><p class="text-amber-400 font-semibold">gertexequipment.com cierra la venta</p><p class="text-slate-400 mt-1">Tiene las 58 máquinas. Hay que dejarlo listo para que Google lo muestre en Latinoamérica y para que el visitante cotice.</p></div>
+    </div>
   </div>
 </section>
 
-<!-- 4. Plan -->
+<!-- 4. Gertex -->
+<section id="gertex" class="mt-16">
+  <p class="eyebrow text-amber-400">4 · gertexequipment.com</p>
+  <h2 class="text-2xl font-bold text-white mt-2">Buen catálogo, pero Google no tiene qué mostrar en Latinoamérica</h2>
+  <p class="mt-3 text-slate-400">Lo revisamos página por página el 16 de diciembre.</p>
+  <div class="grid md:grid-cols-2 gap-4 mt-6">
+    <div class="glass p-5">
+      <p class="num text-xl font-bold text-white">58 fichas casi vacías</p>
+      <p class="text-sm text-slate-400 mt-1">Cada máquina tiene unas 90 palabras: solo la tabla técnica. El título que ve Google es el código del modelo («GL-E6060 W | GERTEX»), que nadie busca, y ninguna tiene descripción.</p>
+    </div>
+    <div class="glass p-5">
+      <p class="num text-xl font-bold text-white">Español a medias</p>
+      <p class="text-sm text-slate-400 mt-1">En la versión en español, el título y la descripción que ve Google siguen en inglés. El menú mezcla idiomas y hay errores de traducción: «Hogar» en vez de Inicio, «GERTEZ», una ruta en chino.</p>
+    </div>
+    <div class="glass p-5">
+      <p class="num text-xl font-bold text-white">Pensado para España</p>
+      <p class="text-sm text-slate-400 mt-1">El idioma principal es el inglés y el español está marcado para España. México y Sudamérica no aparecen en ninguna parte del sitio.</p>
+    </div>
+    <div class="glass p-5">
+      <p class="num text-xl font-bold text-white">Sin WhatsApp ni medición</p>
+      <p class="text-sm text-slate-400 mt-1">El único contacto es un teléfono de China (+86) que no se puede pulsar, y no tiene Google Analytics. Hoy no hay forma de saber cuántos piden cotización.</p>
+    </div>
+  </div>
+  <div class="glass p-5 mt-4">
+    <p class="text-sm text-slate-300"><b class="text-white">También:</b> direcciones con códigos viejos (la ficha GL-E6060 W vive en «cdm6060n-weichai»; hay una «copia-de-gl-r514» y dos LG120), páginas sin título principal, y faltan tres líneas que usted nos nombró: plantas de hormigón, plantas de asfalto y tractores.</p>
+  </div>
+</section>
+
+<!-- 5. Plan -->
 <section id="plan" class="mt-16">
-  <p class="eyebrow text-amber-400">4 · El plan</p>
-  <h2 class="text-2xl font-bold text-white mt-2">Primero las páginas que venden, después los artículos que las alimentan</h2>
+  <p class="eyebrow text-amber-400">5 · El plan</p>
+  <h2 class="text-2xl font-bold text-white mt-2">Primero Gertex listo para vender, después 6 meses de artículos que lo alimentan</h2>
 
   <div class="glass p-5 mt-6">
     <p class="eyebrow text-amber-400">Fase 1 · semanas 1 a 4</p>
-    <p class="text-white font-semibold mt-1">Sección Maquinaria Pesada</p>
+    <p class="text-white font-semibold mt-1">Gertex optimizado para Latinoamérica</p>
     <ul class="mt-3 space-y-1.5 text-sm text-slate-300 list-disc pl-5">
-      <li><b class="text-white">Página principal</b> de maquinaria para construcción, minería y agricultura.</li>
-      <li><b class="text-white">11 páginas por equipo:</b> excavadoras, retroexcavadoras, motoniveladoras, rodillos, minicargadoras, maquinaria de asfalto, trituradoras, plantas de hormigón, plantas de asfalto, tractores y montacargas.</li>
-      <li><b class="text-white">4 páginas por país:</b> México, Perú, Chile y Colombia. Cómo llega la máquina, en cuánto tiempo y con qué papeles.</li>
-      <li><b class="text-white">Formulario de cotización</b> (equipo, país, uso) y WhatsApp. Cada pedido queda medido en Google Analytics.</li>
-      <li>El inicio y los datos de la empresa para Google dejan de decir solo «Ecuador» y nombran Latinoamérica.</li>
+      <li><b class="text-white">58 fichas reescritas en español:</b> título que la gente sí busca («Excavadora GL-135E de 13 toneladas»), descripción para Google y un texto de uso: para qué obra sirve, qué motor lleva, cómo se despacha.</li>
+      <li><b class="text-white">9 categorías con texto propio</b> (excavadoras, cargadoras, motoniveladoras, minicargadoras, rodillos, trituradoras, asfaltadoras, montacargas, retroexcavadoras) y las que falten.</li>
+      <li><b class="text-white">Español para Latinoamérica:</b> traducción corregida en todo el sitio, inicio y «nosotros» que hablen de México y Sudamérica.</li>
+      <li><b class="text-white">Cotización por WhatsApp y formulario</b> en cada máquina, medidos con Google Analytics, y el sitio dado de alta en Google Search Console.</li>
+      <li>Direcciones ordenadas, con redirección de las viejas para no perder lo que ya tenga Google.</li>
     </ul>
   </div>
 
   <div class="glass p-5 mt-4">
     <p class="eyebrow text-amber-400">Fase 2 · meses 1 a 6</p>
-    <p class="text-white font-semibold mt-1">20 artículos al mes, uno por día hábil</p>
+    <p class="text-white font-semibold mt-1">120 artículos nuevos, la mayoría de maquinaria</p>
     <table class="mt-3">
       <tbody>
-        <tr><td class="text-white font-semibold w-16">14/mes</td><td>Maquinaria: guías por equipo, marcas chinas comparadas, cuánto cuesta traer una máquina a cada país, repuestos, minería y agricultura.</td></tr>
-        <tr><td class="text-white font-semibold">6/mes</td><td>Importación a Ecuador, para recuperar lo que ya funcionaba.</td></tr>
-        <tr><td class="text-white font-semibold">Cada mes</td><td>Títulos nuevos en las páginas que aparecen mucho y reciben pocos clics, e informe con clics por país, cotizaciones y posiciones.</td></tr>
+        <tr><td class="text-white font-semibold w-16">14/mes</td><td>Maquinaria en globaltrading.asia: qué excavadora elegir según la obra, cuánto cuesta traer una máquina a México, Perú, Chile o Colombia, repuestos, minería y agricultura. Cada uno enlaza a los modelos de Gertex.</td></tr>
+        <tr><td class="text-white font-semibold">6/mes</td><td>Importación a Ecuador, para no perder lo que ya funciona.</td></tr>
+        <tr><td class="text-white font-semibold">Cada mes</td><td>Títulos ajustados en las páginas que aparecen mucho y reciben pocos clics, e informe con visitas por país, cotizaciones y posiciones de los dos sitios.</td></tr>
       </tbody>
     </table>
     <p class="text-xs text-slate-500 mt-3">Los datos de aduana y de impuestos de cada país salen de fuentes oficiales. Precios de máquinas, solo los que usted autorice.</p>
@@ -250,32 +291,32 @@ td.r,th.r{text-align:right}
   </div>
 </section>
 
-<!-- 5. Inversión -->
+<!-- 6. Inversión -->
 <section id="inversion" class="mt-16">
-  <p class="eyebrow text-amber-400">5 · Inversión · Proforma <?= $PROFORMA ?></p>
+  <p class="eyebrow text-amber-400">6 · Inversión · Proforma <?= $PROFORMA ?></p>
   <h2 class="text-2xl font-bold text-white mt-2">Dos partes que se contratan juntas</h2>
 
   <div class="grid md:grid-cols-2 gap-4 mt-6 items-stretch">
     <div id="esc1" class="glass p-6 flex flex-col" style="scroll-margin-top:78px">
       <p class="eyebrow text-amber-400">a · Pago único</p>
-      <p class="text-white font-semibold mt-1">Sección Maquinaria Pesada</p>
+      <p class="text-white font-semibold mt-1">Gertex optimizado para Latinoamérica</p>
       <p class="num text-4xl font-bold text-white mt-3">$680 <span class="text-base text-slate-400 font-medium">+ IVA</span></p>
       <ul class="mt-4 space-y-1.5 text-sm text-slate-300 flex-1">
-        <li>✓ 16 páginas: principal, 11 equipos, 4 países</li>
-        <li>✓ Formulario de cotización y WhatsApp medidos</li>
-        <li>✓ Ajuste del inicio y de los datos para Google</li>
-        <li>✓ Entrega en 4 semanas desde que recibimos sus datos</li>
+        <li>✓ 58 fichas y 9 categorías reescritas en español</li>
+        <li>✓ Traducción corregida y sitio orientado a Latinoamérica</li>
+        <li>✓ WhatsApp, formulario, Analytics y Search Console</li>
+        <li>✓ Entrega en 4 semanas desde que recibimos el acceso y sus datos</li>
       </ul>
       <p class="text-xs text-slate-500 mt-4">60 % al empezar ($408) y 40 % a la entrega ($272).</p>
     </div>
     <div id="esc2" class="glass p-6 flex flex-col" style="scroll-margin-top:78px">
       <p class="eyebrow text-amber-400">b · 6 meses</p>
-      <p class="text-white font-semibold mt-1">Plan SEO Latinoamérica</p>
+      <p class="text-white font-semibold mt-1">Plan SEO maquinaria Latinoamérica</p>
       <p class="num text-4xl font-bold text-white mt-3">$150 <span class="text-base text-slate-400 font-medium">/mes + IVA</span></p>
       <ul class="mt-4 space-y-1.5 text-sm text-slate-300 flex-1">
         <li>✓ 20 artículos al mes, 120 en total</li>
         <li>✓ Títulos y descripciones ajustados cada mes</li>
-        <li>✓ Informe mensual de resultados</li>
+        <li>✓ Informe mensual de los dos sitios</li>
         <li>✓ <b class="text-white">O $600 + IVA en un solo pago: se ahorra $300</b></li>
       </ul>
       <p class="text-xs text-slate-500 mt-4">Mensual: se paga al inicio de cada mes.</p>
@@ -286,41 +327,41 @@ td.r,th.r{text-align:right}
     <div class="glass p-5">
       <p class="text-sm font-semibold text-white">Incluye</p>
       <ul class="mt-2 space-y-1 text-sm text-slate-400">
-        <li>Redacción, diseño y publicación en su WordPress</li>
-        <li>Fotos de las que usted entregue o de fábricas que lo autoricen</li>
-        <li>Medición de cotizaciones y WhatsApp</li>
+        <li>Redacción y publicación en WordPress (Global) y en Wix (Gertex)</li>
+        <li>Fotos de las que usted entregue o de las fábricas</li>
+        <li>Medición de cotizaciones y WhatsApp en los dos sitios</li>
       </ul>
     </div>
     <div class="glass p-5">
       <p class="text-sm font-semibold text-white">No incluye</p>
       <ul class="mt-2 space-y-1 text-sm text-slate-400">
         <li>Publicidad pagada en Google o Meta</li>
-        <li>Sitio en portugués (Brasil) o inglés</li>
-        <li>Sesión de fotos o video de maquinaria</li>
+        <li>Versiones en inglés, alemán o portugués</li>
+        <li>Plan de Wix, sesión de fotos o video de maquinaria</li>
       </ul>
     </div>
   </div>
 </section>
 
-<!-- 6. Para empezar -->
+<!-- 7. Para empezar -->
 <section id="datos" class="mt-16">
-  <p class="eyebrow text-amber-400">6 · Para empezar</p>
+  <p class="eyebrow text-amber-400">7 · Para empezar</p>
   <h2 class="text-2xl font-bold text-white mt-2">Lo que necesitamos de usted</h2>
   <p class="mt-3 text-slate-400">Sin estos datos las páginas quedan genéricas, y una página genérica de maquinaria no compite.</p>
   <div class="grid md:grid-cols-2 gap-x-6 gap-y-2 mt-5 text-sm text-slate-300">
-    <p>1. Marcas y fábricas con las que trabaja</p>
-    <p>2. ¿Máquinas nuevas, usadas o ambas?</p>
-    <p>3. A qué países ya envió y dónde entrega: puerto o destino final</p>
-    <p>4. Tiempos reales: fábrica → puerto → cliente</p>
-    <p>5. Garantía, repuestos y servicio técnico en cada país</p>
-    <p>6. Rangos de precio que se pueden publicar (o ninguno)</p>
-    <p>7. Fotos de máquinas que ya despachó y 2 o 3 casos reales</p>
-    <p>8. Qué WhatsApp y horario atienden a México y Sudamérica</p>
+    <p>1. Acceso de colaborador al Wix de Gertex</p>
+    <p>2. Qué relación tiene Global con Gertex en cada país</p>
+    <p>3. ¿Máquinas nuevas, usadas o ambas?</p>
+    <p>4. A qué países ya envió y dónde entrega: puerto o destino final</p>
+    <p>5. Tiempos reales: fábrica → puerto → cliente</p>
+    <p>6. Garantía, repuestos y servicio técnico en cada país</p>
+    <p>7. Rangos de precio que se pueden publicar (o ninguno)</p>
+    <p>8. Fotos de máquinas despachadas, 2 o 3 casos y el WhatsApp para Latinoamérica</p>
   </div>
 </section>
 
 <footer class="mt-20 pt-6 border-t border-slate-800">
-  <p class="text-xs text-slate-500">Valores sin IVA. Proforma <?= $PROFORMA ?>, válida por 30 días. Fuentes: Google Search Console y Google Analytics de globaltrading.asia (1-ene al 14-dic-2026) y herramienta de palabras clave de Bing (junio a diciembre de 2026).</p>
+  <p class="text-xs text-slate-500">Valores sin IVA. Proforma <?= $PROFORMA ?>, válida por 30 días. Fuentes: Google Search Console y Google Analytics de globaltrading.asia (1-ene al 14-dic-2026), revisión de gertexequipment.com (16-dic-2026) y herramienta de palabras clave de Bing (junio a diciembre de 2026).</p>
   <div class="flex items-center gap-3 mt-3">
     <img src="/informes/assets/creativeweb-blanco.png" alt="Creative Web" class="h-6 w-auto opacity-80">
     <p class="text-xs text-slate-500">Otavalo, Ecuador · diciembre de 2026 · <a href="pdf/proforma.pdf" class="text-blue-400 hover:underline">Descargar proforma (PDF)</a></p>

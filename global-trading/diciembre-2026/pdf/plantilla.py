@@ -166,25 +166,24 @@ def documento(numero, filas_items, filas_tot, nota):
 
 # ─── Contenido de los ítems ─────────────────────────────────────────────────
 ITEM_A = fila("a",
-    "SECCI&Oacute;N MAQUINARIA PESADA EN GLOBALTRADING.ASIA",
-    ["P&aacute;gina principal de maquinaria para construcci&oacute;n, miner&iacute;a y agricultura",
-     "11 p&aacute;ginas por equipo: excavadoras, retroexcavadoras, motoniveladoras, rodillos, minicargadoras, maquinaria de asfalto, trituradoras, plantas de hormig&oacute;n, plantas de asfalto, tractores y montacargas",
-     "4 p&aacute;ginas por pa&iacute;s: M&eacute;xico, Per&uacute;, Chile y Colombia",
-     "Formulario de cotizaci&oacute;n y WhatsApp medidos en Google Analytics; ajuste del inicio y de los datos de la empresa para Google"],
+    "OPTIMIZACI&Oacute;N SEO DE GERTEXEQUIPMENT.COM PARA LATINOAM&Eacute;RICA",
+    ["58 fichas de m&aacute;quinas reescritas en espa&ntilde;ol: t&iacute;tulo, descripci&oacute;n para Google y texto de uso",
+     "9 categor&iacute;as con texto propio; traducci&oacute;n corregida y sitio orientado a M&eacute;xico y Sudam&eacute;rica",
+     "Cotizaci&oacute;n por WhatsApp y formulario en cada m&aacute;quina, Google Analytics y Google Search Console",
+     "Direcciones ordenadas con redirecci&oacute;n de las anteriores"],
     "680.00")
 
 ITEM_B = fila("b",
-    "PLAN SEO LATINOAM&Eacute;RICA &ndash; 6 MESES (UN SOLO PAGO)",
-    ["20 art&iacute;culos al mes, 120 en total: 14 de maquinaria pesada para M&eacute;xico y Sudam&eacute;rica y 6 de importaci&oacute;n a Ecuador",
-     "Un art&iacute;culo por d&iacute;a h&aacute;bil, con preguntas frecuentes y enlace a cotizaci&oacute;n",
-     "T&iacute;tulos y descripciones ajustados cada mes e informe mensual de resultados",
+    "PLAN SEO MAQUINARIA LATINOAM&Eacute;RICA &ndash; 6 MESES (UN SOLO PAGO)",
+    ["20 art&iacute;culos al mes en globaltrading.asia, 120 en total: 14 de maquinaria pesada para M&eacute;xico y Sudam&eacute;rica (con enlace a los modelos de Gertex) y 6 de importaci&oacute;n a Ecuador",
+     "T&iacute;tulos y descripciones ajustados cada mes e informe mensual de los dos sitios",
      "Opci&oacute;n mensual: $ 150.00 por mes durante 6 meses ($ 900.00)"],
     "600.00")
 
-NOTA = ("Secci&oacute;n de maquinaria: 60 % al empezar ($ 408.00) y 40 % a la entrega ($ 272.00); entrega en 4 semanas "
-        "desde que Global Trading entregue marcas, pa&iacute;ses de env&iacute;o, tiempos y fotos. Plan SEO: un solo pago "
+NOTA = ("Optimizaci&oacute;n de Gertex: 60 % al empezar ($ 408.00) y 40 % a la entrega ($ 272.00); entrega en 4 semanas "
+        "desde que recibamos el acceso a Wix y los datos de Global Trading. Plan SEO: un solo pago "
         "de $ 600.00 o $ 150.00 al inicio de cada mes.<br>"
-        "No incluye publicidad pagada, versi&oacute;n en portugu&eacute;s o ingl&eacute;s, ni sesi&oacute;n de fotos o video.")
+        "No incluye publicidad pagada, versiones en ingl&eacute;s, alem&aacute;n o portugu&eacute;s, plan de Wix, ni sesi&oacute;n de fotos o video.")
 
 DOCS = {
  "proforma": documento(
