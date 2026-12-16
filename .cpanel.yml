@@ -667,3 +667,15 @@ deployment:
     - /bin/cp -f katherine-paredes/proforma-diciembre-2026/logout.php $BASEPATH/katherine-paredes/proforma-diciembre-2026/
     - /bin/cp -f katherine-paredes/proforma-diciembre-2026/pdf/proforma-1-2-1341.pdf $BASEPATH/katherine-paredes/proforma-diciembre-2026/pdf/
     - chmod 644 $BASEPATH/katherine-paredes/proforma-diciembre-2026/*.php $BASEPATH/katherine-paredes/proforma-diciembre-2026/.htaccess $BASEPATH/katherine-paredes/proforma-diciembre-2026/pdf/*.pdf
+    # ---- Global Trading: resultados SEO 2026 + plan Maquinaria Pesada LatAm, proforma 1-2-1343 (login GT-Salamea-2026) ----
+    - /bin/mkdir -p $BASEPATH/global-trading/diciembre-2026/pdf
+    - chmod 755 $BASEPATH/global-trading/diciembre-2026
+    - chmod 755 $BASEPATH/global-trading/diciembre-2026/pdf
+    - /bin/cp -f global-trading/diciembre-2026/.htaccess $BASEPATH/global-trading/diciembre-2026/
+    - /bin/cp -f global-trading/diciembre-2026/login.php $BASEPATH/global-trading/diciembre-2026/
+    - /bin/cp -f global-trading/diciembre-2026/index.php $BASEPATH/global-trading/diciembre-2026/
+    - /bin/cp -f global-trading/diciembre-2026/logout.php $BASEPATH/global-trading/diciembre-2026/
+    - /bin/cp -f global-trading/diciembre-2026/pdf/proforma.pdf $BASEPATH/global-trading/diciembre-2026/pdf/
+    - chmod 644 $BASEPATH/global-trading/diciembre-2026/*.php
+    - chmod 644 $BASEPATH/global-trading/diciembre-2026/.htaccess
+    - chmod 644 $BASEPATH/global-trading/diciembre-2026/pdf/*.pdf
