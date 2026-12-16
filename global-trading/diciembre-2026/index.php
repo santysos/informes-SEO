@@ -39,6 +39,7 @@ section{scroll-margin-top:64px}
 .muted{color:var(--muted)}
 .rule{border-top:1px solid var(--line)}
 .nav a{color:var(--muted)}
+@media(max-width:480px){.nav .flex{gap:18px}}
 .nav a.on{color:var(--ink);box-shadow:inset 0 -2px 0 var(--acc)}
 .bar{background:var(--ink);border-radius:3px 3px 0 0}
 .bar.hi{background:var(--acc)}
@@ -81,7 +82,7 @@ section{scroll-margin-top:64px}
 
 <!-- 1 -->
 <section id="logros" class="grid md:grid-cols-[140px_1fr] gap-6 py-20">
-  <div class="secnum">01</div>
+  <div class="secnum hidden md:block">01</div>
   <div>
     <p class="label">Lo que ya logramos</p>
     <h2 class="mt-3 text-3xl md:text-4xl font-semibold leading-tight">Con 40 artículos, su página empezó a recibir clientes desde Google.</h2>
@@ -114,7 +115,7 @@ section{scroll-margin-top:64px}
 
 <!-- 2 -->
 <section id="falta" class="grid md:grid-cols-[140px_1fr] gap-6 py-20 rule">
-  <div class="secnum">02</div>
+  <div class="secnum hidden md:block">02</div>
   <div>
     <p class="label">Lo que falta</p>
     <h2 class="mt-3 text-3xl md:text-4xl font-semibold leading-tight">Hoy le escriben por trámites, no por maquinaria.</h2>
@@ -146,7 +147,7 @@ section{scroll-margin-top:64px}
 
 <!-- 3 -->
 <section id="propuesta" class="grid md:grid-cols-[140px_1fr] gap-6 py-20 rule">
-  <div class="secnum">03</div>
+  <div class="secnum hidden md:block">03</div>
   <div>
     <p class="label">Nuestra propuesta</p>
     <h2 class="mt-3 text-3xl md:text-4xl font-semibold leading-tight">Sus dos páginas trabajando para vender maquinaria.</h2>
@@ -202,7 +203,7 @@ section{scroll-margin-top:64px}
 
 <!-- 4 -->
 <section id="inversion" class="grid md:grid-cols-[140px_1fr] gap-6 py-20 rule">
-  <div class="secnum">04</div>
+  <div class="secnum hidden md:block">04</div>
   <div>
     <p class="label">Inversión · Proforma <?= $PROFORMA ?></p>
     <h2 class="mt-3 text-3xl md:text-4xl font-semibold leading-tight">Elija cómo quiere empezar.</h2>
@@ -219,6 +220,7 @@ section{scroll-margin-top:64px}
           <li>✓ 120 artículos en 6 meses</li>
           <li>✓ Informe cada mes</li>
         </ul>
+        <a href="https://wa.me/593999174980?text=Hola%20Santiago%2C%20soy%20Galo%20Salamea%20de%20Global%20Trading.%20Apruebo%20la%20opci%C3%B3n%201%3A%20solo%20globaltrading.asia%20%28%24790%20%2B%20IVA%29." target="_blank" rel="noopener" class="mt-7 inline-flex items-center justify-center w-full rounded-full px-5 py-3 text-sm font-semibold transition " style="border:1.5px solid var(--ink);color:var(--ink)">Elegir esta opción</a>
       </div>
       <div class="pt-6" style="border-top:2px solid var(--line)">
         <p class="label" style="color:var(--muted)">Opción 2</p>
@@ -230,6 +232,7 @@ section{scroll-margin-top:64px}
           <li>✓ 120 artículos en 6 meses</li>
           <li>✓ Informe cada mes</li>
         </ul>
+        <a href="https://wa.me/593999174980?text=Hola%20Santiago%2C%20soy%20Galo%20Salamea%20de%20Global%20Trading.%20Apruebo%20la%20opci%C3%B3n%202%3A%20solo%20Gertex%20%28%241.050%20%2B%20IVA%29." target="_blank" rel="noopener" class="mt-7 inline-flex items-center justify-center w-full rounded-full px-5 py-3 text-sm font-semibold transition " style="border:1.5px solid var(--ink);color:var(--ink)">Elegir esta opción</a>
       </div>
       <div class="pt-6" style="border-top:4px solid var(--acc)">
         <p class="label">Opción 3 · Recomendada</p>
@@ -241,6 +244,7 @@ section{scroll-margin-top:64px}
           <li>✓ Todo lo de la opción 2</li>
           <li>✓ Un solo informe con las dos páginas</li>
         </ul>
+        <a href="https://wa.me/593999174980?text=Hola%20Santiago%2C%20soy%20Galo%20Salamea%20de%20Global%20Trading.%20Apruebo%20la%20opci%C3%B3n%203%3A%20las%20dos%20p%C3%A1ginas%20%28%241.790%20%2B%20IVA%29." target="_blank" rel="noopener" class="mt-7 inline-flex items-center justify-center w-full rounded-full px-5 py-3 text-sm font-semibold transition text-white" style="background:var(--acc)">Elegir esta opción</a>
       </div>
     </div>
 
@@ -249,9 +253,18 @@ section{scroll-margin-top:64px}
       <div class="mt-4">
         <div class="grid grid-cols-[1fr_auto] gap-4 py-3 rule"><p>Preparar globaltrading.asia para maquinaria</p><p class="font-semibold">$280</p></div>
         <div class="grid grid-cols-[1fr_auto] gap-4 py-3 rule"><p>Preparar Gertex en español e inglés</p><p class="font-semibold">$580</p></div>
-        <div class="grid grid-cols-[1fr_auto] gap-4 py-3 rule" style="border-bottom:1px solid var(--line)"><p>Artículos e informe, por cada página</p><p class="font-semibold">$150 al mes, por 6 meses</p></div>
+        <div class="grid grid-cols-[1fr_auto] gap-4 py-3 rule" style="border-bottom:1px solid var(--line)"><p>Artículos e informe, por cada página, durante 6 meses</p><p class="font-semibold">$150 al mes</p></div>
       </div>
       <p class="text-sm muted mt-4">No incluye publicidad pagada, fotos o videos nuevos de maquinaria, ni el plan de Wix de Gertex.</p>
+    </div>
+
+    <div class="mt-14 py-10 text-center rule" style="border-bottom:1px solid var(--line)">
+      <p class="text-2xl md:text-3xl font-semibold" style="font-family:Outfit">¿Listo para empezar o tiene preguntas?</p>
+      <p class="mt-3 muted">Escríbanos directamente a Santiago Oña, 099 917 4980.</p>
+      <a href="https://wa.me/593999174980?text=Hola%20Santiago%2C%20soy%20Galo%20Salamea%20de%20Global%20Trading.%20Revis%C3%A9%20la%20propuesta%20de%20maquinaria%20y%20quiero%20conversar." target="_blank" rel="noopener" class="mt-6 inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-white font-semibold" style="background:#25d366">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg>
+        Escribir por WhatsApp
+      </a>
     </div>
 
     <div class="mt-14">
@@ -274,7 +287,7 @@ section{scroll-margin-top:64px}
       <img src="/informes/assets/creativeweb-blanco.png" alt="Creative Web" class="h-6 w-auto opacity-90">
       <p class="text-xs text-slate-400">Otavalo, Ecuador · diciembre de 2026 · Válida por 30 días</p>
     </div>
-    <a href="pdf/proforma.pdf" class="text-sm font-medium text-white border border-white/30 rounded-full px-5 py-2 hover:bg-white hover:text-[#0f1b2d] transition">Descargar proforma (PDF)</a>
+    <div class="flex flex-wrap gap-3"><a href="https://wa.me/593999174980?text=Hola%20Santiago%2C%20soy%20Galo%20Salamea%20de%20Global%20Trading.%20Revis%C3%A9%20la%20propuesta%20de%20maquinaria%20y%20quiero%20conversar." target="_blank" rel="noopener" class="text-sm font-semibold text-white rounded-full px-5 py-2" style="background:#25d366">WhatsApp 099 917 4980</a><a href="pdf/proforma.pdf" class="text-sm font-medium text-white border border-white/30 rounded-full px-5 py-2 hover:bg-white hover:text-[#0f1b2d] transition">Descargar proforma (PDF)</a></div>
   </div>
 </footer>
 
