@@ -85,7 +85,7 @@ section{scroll-margin-top:64px}
   <div>
     <p class="label">Lo que ya logramos</p>
     <h2 class="mt-3 text-3xl md:text-4xl font-semibold leading-tight">Con 40 artículos, su página empezó a recibir clientes desde Google.</h2>
-    <p class="mt-5 text-lg muted max-w-2xl">Hicimos su página web. Además, como prueba, escribimos 40 artículos de los 120 que le propusimos, para que su página aparezca cuando alguien busca en Google.</p>
+    <p class="mt-5 text-lg muted max-w-2xl">Hicimos su página web. En ese momento no se contrató el plan de 6 meses para aparecer en Google. Aun así, escribimos <b style="color:var(--ink)">40 artículos de los 120 del plan, sin costo para usted</b>, para demostrarle que funciona.</p>
 
     <div class="grid grid-cols-1 sm:grid-cols-3 mt-12 rule">
       <div class="pt-6 sm:pr-6"><p class="big text-5xl font-semibold">0<span class="muted font-light"> → </span>150</p><p class="mt-2 muted">personas al mes llegan desde Google</p></div>
