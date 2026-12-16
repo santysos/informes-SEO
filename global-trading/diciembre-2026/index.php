@@ -149,30 +149,50 @@ section{scroll-margin-top:64px}
   <div class="secnum">03</div>
   <div>
     <p class="label">Nuestra propuesta</p>
-    <h2 class="mt-3 text-3xl md:text-4xl font-semibold leading-tight">Que quien busca maquinaria en Latinoamérica lo encuentre a usted.</h2>
+    <h2 class="mt-3 text-3xl md:text-4xl font-semibold leading-tight">Sus dos páginas trabajando para vender maquinaria.</h2>
+    <p class="mt-5 text-lg muted max-w-2xl">globaltrading.asia ya es conocida por Google. Gertex tiene las máquinas. Las preparamos a las dos y luego les damos 6 meses de artículos.</p>
 
     <div class="timeline mt-12 space-y-14">
       <div class="relative">
         <span class="dot" style="left:-34px"></span>
-        <p class="label">Paso 1 · 4 semanas</p>
-        <p class="mt-2 text-2xl font-semibold" style="font-family:Outfit">Dejar lista la página de Gertex</p>
-        <ul class="mt-4 space-y-2 text-lg muted">
-          <li>— Cada una de las 58 máquinas con el nombre que la gente busca y una explicación clara en español.</li>
-          <li>— Toda la página en buen español, pensada para México y Sudamérica.</li>
-          <li>— Botón de WhatsApp en cada máquina para pedir cotización.</li>
-          <li>— Contar cuántas personas piden cotización cada mes.</li>
-        </ul>
+        <p class="label">Paso 1 · 6 semanas</p>
+        <p class="mt-2 text-2xl font-semibold" style="font-family:Outfit">Preparar las dos páginas</p>
+        <div class="grid sm:grid-cols-2 gap-8 mt-5">
+          <div>
+            <p class="font-semibold">globaltrading.asia</p>
+            <ul class="mt-2 space-y-2 muted">
+              <li>— Una sección nueva de maquinaria pesada: construcción, minería y agricultura.</li>
+              <li>— Una página por equipo: excavadoras, retroexcavadoras, motoniveladoras, rodillos, minicargadoras, asfalto, trituradoras, plantas de hormigón y de asfalto, tractores y montacargas.</li>
+              <li>— Páginas para México, Perú, Chile y Colombia.</li>
+              <li>— La página deja de hablar solo de Ecuador.</li>
+            </ul>
+          </div>
+          <div>
+            <p class="font-semibold">gertexequipment.com</p>
+            <ul class="mt-2 space-y-2 muted">
+              <li>— Toda la página en <b style="color:var(--ink)">español y en inglés</b>, bien escrita en los dos idiomas.</li>
+              <li>— Las 58 máquinas con el nombre que la gente busca y una explicación clara.</li>
+              <li>— Botón de WhatsApp en cada máquina para pedir cotización.</li>
+              <li>— Contar cuántas personas piden cotización cada mes.</li>
+            </ul>
+          </div>
+        </div>
       </div>
       <div class="relative">
         <span class="dot" style="left:-34px"></span>
         <p class="label">Paso 2 · 6 meses</p>
-        <p class="mt-2 text-2xl font-semibold" style="font-family:Outfit">20 artículos al mes sobre maquinaria</p>
-        <ul class="mt-4 space-y-2 text-lg muted">
-          <li>— Respuestas a lo que la gente busca: qué excavadora conviene, cuánto cuesta traerla a México, Perú o Colombia, repuestos.</li>
-          <li>— Se publican en globaltrading.asia, que Google ya conoce, y cada artículo lleva a las máquinas de Gertex.</li>
-          <li>— Algunos siguen con importación a Ecuador, para no perder lo que ya funciona.</li>
-          <li>— <b style="color:var(--ink)">Cada mes le enviamos un informe</b> de cómo avanza su página en Google: cuántas personas llegaron, desde qué países, en qué búsquedas aparece y cuántas pidieron cotización.</li>
-        </ul>
+        <p class="mt-2 text-2xl font-semibold" style="font-family:Outfit">Artículos de maquinaria en las dos páginas</p>
+        <div class="grid sm:grid-cols-2 gap-8 mt-5">
+          <div>
+            <p class="font-semibold">globaltrading.asia · 20 al mes</p>
+            <p class="mt-2 muted">Qué máquina conviene según la obra, cuánto cuesta traerla a cada país, repuestos. Cada artículo lleva a las máquinas de Gertex.</p>
+          </div>
+          <div>
+            <p class="font-semibold">gertexequipment.com · 20 al mes</p>
+            <p class="mt-2 muted">10 en español y 10 en inglés, sobre los modelos y sus usos, para que Gertex aparezca por sí sola en Google.</p>
+          </div>
+        </div>
+        <p class="mt-6"><b>Cada mes le enviamos un informe</b> <span class="muted">de cómo avanzan las dos páginas en Google: cuántas personas llegaron, desde qué países, en qué búsquedas aparecen y cuántas pidieron cotización.</span></p>
       </div>
     </div>
 
@@ -185,24 +205,22 @@ section{scroll-margin-top:64px}
   <div class="secnum">04</div>
   <div>
     <p class="label">Inversión · Proforma <?= $PROFORMA ?></p>
-    <h2 class="mt-3 text-3xl md:text-4xl font-semibold leading-tight">Dos pasos. Valores más IVA.</h2>
+    <h2 class="mt-3 text-3xl md:text-4xl font-semibold leading-tight">Valores más IVA.</h2>
 
-    <div class="grid sm:grid-cols-2 mt-10 rule" style="border-bottom:1px solid var(--line)">
-      <div class="py-8 sm:pr-8">
-        <p class="label" style="color:var(--muted)">Paso 1 · un solo pago</p>
-        <p class="mt-2 text-lg font-medium">Página de Gertex lista</p>
-        <p class="big text-6xl font-semibold mt-4">$680</p>
-        <p class="mt-4 muted">Se paga una sola vez, al empezar.</p>
-      </div>
-      <div class="py-8 sm:pl-8 sm:border-l" style="border-color:var(--line)">
-        <p class="label" style="color:var(--muted)">Paso 2 · 6 meses</p>
-        <p class="mt-2 text-lg font-medium">120 artículos de maquinaria</p>
-        <p class="big text-6xl font-semibold mt-4">$150<span class="text-2xl font-light muted"> al mes</span></p>
-        <p class="mt-4">O <b>$600 en un solo pago: <span style="color:var(--acc)">se ahorra $300.</span></b></p>
-        <p class="mt-2 muted">Incluye el informe mensual de cómo avanza su página en Google.</p>
-      </div>
+    <div class="mt-10">
+      <p class="label" style="color:var(--muted)">Paso 1 · un solo pago, al empezar</p>
+      <div class="grid grid-cols-[1fr_auto] items-baseline gap-4 py-5 rule"><p class="text-lg">globaltrading.asia preparada para maquinaria</p><p class="big text-3xl font-semibold">$680</p></div>
+      <div class="grid grid-cols-[1fr_auto] items-baseline gap-4 py-5 rule" style="border-bottom:1px solid var(--line)"><p class="text-lg">Gertex en español e inglés, lista para vender</p><p class="big text-3xl font-semibold">$880</p></div>
     </div>
-    <p class="text-sm muted mt-4">No incluye publicidad pagada, fotos o videos nuevos de maquinaria, ni el plan de Wix de Gertex.</p>
+
+    <div class="mt-10">
+      <p class="label" style="color:var(--muted)">Paso 2 · 6 meses, incluye el informe mensual</p>
+      <div class="grid grid-cols-[1fr_auto] items-baseline gap-4 py-5 rule"><p class="text-lg">20 artículos al mes en globaltrading.asia</p><p class="big text-3xl font-semibold">$150<span class="text-base font-light muted"> al mes</span></p></div>
+      <div class="grid grid-cols-[1fr_auto] items-baseline gap-4 py-5 rule" style="border-bottom:1px solid var(--line)"><p class="text-lg">20 artículos al mes en Gertex, en español e inglés</p><p class="big text-3xl font-semibold">$150<span class="text-base font-light muted"> al mes</span></p></div>
+      <p class="mt-4">Cada plan se puede pagar en un solo pago de <b>$600: <span style="color:var(--acc)">se ahorra $300 en cada uno.</span></b></p>
+    </div>
+
+    <p class="text-sm muted mt-6">No incluye publicidad pagada, fotos o videos nuevos de maquinaria, ni el plan de Wix de Gertex.</p>
 
     <div class="mt-14">
       <p class="text-lg font-semibold">Para empezar, necesitamos de usted</p>

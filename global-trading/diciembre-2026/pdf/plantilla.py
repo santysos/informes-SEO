@@ -166,31 +166,38 @@ def documento(numero, filas_items, filas_tot, nota):
 
 # ─── Contenido de los ítems ─────────────────────────────────────────────────
 ITEM_A = fila("a",
-    "P&Aacute;GINA DE GERTEX LISTA PARA LATINOAM&Eacute;RICA",
-    ["Las 58 m&aacute;quinas con el nombre que la gente busca y una explicaci&oacute;n clara en espa&ntilde;ol",
-     "Toda la p&aacute;gina en buen espa&ntilde;ol, pensada para M&eacute;xico y Sudam&eacute;rica",
-     "Bot&oacute;n de WhatsApp en cada m&aacute;quina y conteo de cotizaciones pedidas"],
+    "GLOBALTRADING.ASIA PREPARADA PARA MAQUINARIA",
+    ["Secci&oacute;n de maquinaria pesada, una p&aacute;gina por equipo (11) y p&aacute;ginas para M&eacute;xico, Per&uacute;, Chile y Colombia"],
     "680.00")
 
 ITEM_B = fila("b",
-    "ART&Iacute;CULOS DE MAQUINARIA PARA APARECER EN GOOGLE &ndash; 6 MESES (UN SOLO PAGO)",
-    ["20 art&iacute;culos al mes en globaltrading.asia, 120 en total, que llevan a las m&aacute;quinas de Gertex",
-     "Informe cada mes de c&oacute;mo avanza la p&aacute;gina en Google: personas que llegaron, pa&iacute;ses, b&uacute;squedas en las que aparece y cotizaciones pedidas",
+    "GERTEXEQUIPMENT.COM EN ESPA&Ntilde;OL E INGL&Eacute;S",
+    ["Toda la p&aacute;gina en los dos idiomas; las 58 m&aacute;quinas con nombre y explicaci&oacute;n clara; WhatsApp y conteo de cotizaciones"],
+    "880.00")
+
+ITEM_C = fila("c",
+    "ART&Iacute;CULOS DE MAQUINARIA EN GLOBALTRADING.ASIA &ndash; 6 MESES (UN SOLO PAGO)",
+    ["20 art&iacute;culos al mes, 120 en total, e informe mensual de c&oacute;mo avanza la p&aacute;gina en Google",
      "Opci&oacute;n mensual: $ 150.00 por mes durante 6 meses ($ 900.00)"],
     "600.00")
 
-NOTA = ("P&aacute;gina de Gertex: un solo pago de $ 680.00 al empezar; lista en 4 semanas "
-        "desde que recibamos el acceso y los datos. Art&iacute;culos: un solo pago de $ 600.00 o $ 150.00 al inicio de cada mes.<br>"
+ITEM_D = fila("d",
+    "ART&Iacute;CULOS DE MAQUINARIA EN GERTEX &ndash; 6 MESES (UN SOLO PAGO)",
+    ["20 art&iacute;culos al mes (10 en espa&ntilde;ol y 10 en ingl&eacute;s), 120 en total, e informe mensual",
+     "Opci&oacute;n mensual: $ 150.00 por mes durante 6 meses ($ 900.00)"],
+    "600.00")
+
+NOTA = ("&Iacute;tems a y b: un solo pago al empezar; listos en 6 semanas desde que recibamos el acceso y los datos. "
+        "&Iacute;tems c y d: un solo pago de $ 600.00 cada uno o $ 150.00 al inicio de cada mes.<br>"
         "No incluye publicidad pagada, fotos o videos nuevos de maquinaria, ni el plan de Wix de Gertex.")
 
 DOCS = {
  "proforma": documento(
-    PROFORMA, ITEM_A + ITEM_B,
-    totales([("Subtotal:", "$ 1,280.00", ""), ("Descuento:", "", ""),
-             ("IVA 15%:", "", ""), ("TOTAL SIN IVA:", "$ 1,280.00", "total")]),
+    PROFORMA, ITEM_A + ITEM_B + ITEM_C + ITEM_D,
+    totales([("Subtotal:", "$ 2,760.00", ""), ("Descuento:", "", ""),
+             ("IVA 15%:", "", ""), ("TOTAL SIN IVA:", "$ 2,760.00", "total")]),
     NOTA),
 }
-
 if __name__ == "__main__":
     for nombre, html in DOCS.items():
         ruta = os.path.join(HERE, nombre + ".html")
