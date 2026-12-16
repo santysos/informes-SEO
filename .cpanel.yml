@@ -679,3 +679,8 @@ deployment:
     - chmod 644 $BASEPATH/global-trading/diciembre-2026/*.php
     - chmod 644 $BASEPATH/global-trading/diciembre-2026/.htaccess
     - chmod 644 $BASEPATH/global-trading/diciembre-2026/pdf/*.pdf
+    - /bin/mkdir -p $BASEPATH/global-trading/diciembre-2026/img
+    - /bin/cp -f global-trading/diciembre-2026/img/logo-global.webp $BASEPATH/global-trading/diciembre-2026/img/
+    - /bin/cp -f global-trading/diciembre-2026/img/flota-gertex.jpg $BASEPATH/global-trading/diciembre-2026/img/
+    - chmod 755 $BASEPATH/global-trading/diciembre-2026/img
+    - chmod 644 $BASEPATH/global-trading/diciembre-2026/img/*
