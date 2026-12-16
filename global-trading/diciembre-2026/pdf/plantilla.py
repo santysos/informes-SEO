@@ -168,12 +168,12 @@ def documento(numero, filas_items, filas_tot, nota):
 ITEM_A = fila("a",
     "GLOBALTRADING.ASIA PREPARADA PARA MAQUINARIA",
     ["Secci&oacute;n de maquinaria pesada, una p&aacute;gina por equipo (11) y p&aacute;ginas para M&eacute;xico, Per&uacute;, Chile y Colombia"],
-    "680.00")
+    "280.00")
 
 ITEM_B = fila("b",
-    "GERTEXEQUIPMENT.COM EN ESPA&Ntilde;OL E INGL&Eacute;S",
+    "GERTEXEQUIPMENT.COM EN ESPA&Ntilde;OL E INGL&Eacute;S, LISTA PARA GOOGLE",
     ["Toda la p&aacute;gina en los dos idiomas; las 58 m&aacute;quinas con nombre y explicaci&oacute;n clara; WhatsApp y conteo de cotizaciones"],
-    "880.00")
+    "580.00")
 
 ITEM_C = fila("c",
     "ART&Iacute;CULOS DE MAQUINARIA EN GLOBALTRADING.ASIA &ndash; 6 MESES (UN SOLO PAGO)",
@@ -187,17 +187,19 @@ ITEM_D = fila("d",
      "Opci&oacute;n mensual: $ 150.00 por mes durante 6 meses ($ 900.00)"],
     "600.00")
 
-NOTA = ("&Iacute;tems a y b: un solo pago al empezar; listos en 6 semanas desde que recibamos el acceso y los datos. "
-        "&Iacute;tems c y d: un solo pago de $ 600.00 cada uno o $ 150.00 al inicio de cada mes.<br>"
-        "No incluye publicidad pagada, fotos o videos nuevos de maquinaria, ni el plan de Wix de Gertex.")
+NOTA = ("<b>Precio especial pagando todo al empezar:</b> las dos p&aacute;ginas $ 1,790.00 (se ahorra $ 270.00); "
+        "solo globaltrading.asia, &iacute;tems a + c, $ 790.00; solo Gertex, &iacute;tems b + d, $ 1,050.00.<br>"
+        "Por separado: a y b un solo pago al empezar; c y d $ 600.00 en un pago o $ 150.00 al inicio de cada mes. "
+        "Listo en 6 semanas desde que recibamos el acceso y los datos. No incluye publicidad pagada, fotos o videos nuevos, ni el plan de Wix.")
 
 DOCS = {
  "proforma": documento(
     PROFORMA, ITEM_A + ITEM_B + ITEM_C + ITEM_D,
-    totales([("Subtotal:", "$ 2,760.00", ""), ("Descuento:", "", ""),
-             ("IVA 15%:", "", ""), ("TOTAL SIN IVA:", "$ 2,760.00", "total")]),
+    totales([("Subtotal:", "$ 2,060.00", ""), ("Descuento:", "$ 270.00", ""),
+             ("IVA 15%:", "", ""), ("TOTAL SIN IVA:", "$ 1,790.00", "total")]),
     NOTA),
 }
+
 if __name__ == "__main__":
     for nombre, html in DOCS.items():
         ruta = os.path.join(HERE, nombre + ".html")

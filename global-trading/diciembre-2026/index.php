@@ -208,19 +208,39 @@ section{scroll-margin-top:64px}
     <h2 class="mt-3 text-3xl md:text-4xl font-semibold leading-tight">Valores más IVA.</h2>
 
     <div class="mt-10">
-      <p class="label" style="color:var(--muted)">Paso 1 · un solo pago, al empezar</p>
-      <div class="grid grid-cols-[1fr_auto] items-baseline gap-4 py-5 rule"><p class="text-lg">globaltrading.asia preparada para maquinaria</p><p class="big text-3xl font-semibold">$680</p></div>
-      <div class="grid grid-cols-[1fr_auto] items-baseline gap-4 py-5 rule" style="border-bottom:1px solid var(--line)"><p class="text-lg">Gertex en español e inglés, lista para vender</p><p class="big text-3xl font-semibold">$880</p></div>
+      <p class="label" style="color:var(--muted)">Por separado</p>
+      <div class="grid grid-cols-[1fr_auto] items-baseline gap-4 py-5 rule"><p class="text-lg">globaltrading.asia preparada para maquinaria</p><p class="big text-3xl font-semibold">$280</p></div>
+      <div class="grid grid-cols-[1fr_auto] items-baseline gap-4 py-5 rule"><p class="text-lg">Gertex en español e inglés, lista para aparecer en Google</p><p class="big text-3xl font-semibold">$580</p></div>
+      <div class="grid grid-cols-[1fr_auto] items-baseline gap-4 py-5 rule" style="border-bottom:1px solid var(--line)"><p class="text-lg">6 meses de artículos e informe mensual, por cada página<br><span class="text-sm muted">o $150 al mes</span></p><p class="big text-3xl font-semibold">$600</p></div>
     </div>
 
-    <div class="mt-10">
-      <p class="label" style="color:var(--muted)">Paso 2 · 6 meses, incluye el informe mensual</p>
-      <div class="grid grid-cols-[1fr_auto] items-baseline gap-4 py-5 rule"><p class="text-lg">20 artículos al mes en globaltrading.asia</p><p class="big text-3xl font-semibold">$150<span class="text-base font-light muted"> al mes</span></p></div>
-      <div class="grid grid-cols-[1fr_auto] items-baseline gap-4 py-5 rule" style="border-bottom:1px solid var(--line)"><p class="text-lg">20 artículos al mes en Gertex, en español e inglés</p><p class="big text-3xl font-semibold">$150<span class="text-base font-light muted"> al mes</span></p></div>
-      <p class="mt-4">Cada plan se puede pagar en un solo pago de <b>$600: <span style="color:var(--acc)">se ahorra $300 en cada uno.</span></b></p>
+    <div class="mt-14">
+      <p class="label">Precio especial si contrata el servicio completo</p>
+      <div class="grid sm:grid-cols-3 mt-6 rule" style="border-bottom:1px solid var(--line)">
+        <div class="py-7 sm:pr-6">
+          <p class="font-semibold">Solo globaltrading.asia</p>
+          <p class="text-sm muted mt-1">Preparación + 6 meses</p>
+          <p class="text-sm muted mt-4 line-through">$880</p>
+          <p class="big text-5xl font-semibold">$790</p>
+          <p class="mt-2 text-sm" style="color:var(--acc)">Se ahorra $90</p>
+        </div>
+        <div class="py-7 sm:px-6 sm:border-l" style="border-color:var(--line)">
+          <p class="font-semibold">Solo Gertex</p>
+          <p class="text-sm muted mt-1">Español e inglés + 6 meses</p>
+          <p class="text-sm muted mt-4 line-through">$1.180</p>
+          <p class="big text-5xl font-semibold">$1.050</p>
+          <p class="mt-2 text-sm" style="color:var(--acc)">Se ahorra $130</p>
+        </div>
+        <div class="py-7 sm:pl-6 sm:border-l" style="border-color:var(--line)">
+          <p class="font-semibold">Las dos páginas</p>
+          <p class="text-sm muted mt-1">Todo lo anterior</p>
+          <p class="text-sm muted mt-4 line-through">$2.060</p>
+          <p class="big text-5xl font-semibold" style="color:var(--acc)">$1.790</p>
+          <p class="mt-2 text-sm font-semibold" style="color:var(--acc)">Se ahorra $270</p>
+        </div>
+      </div>
+      <p class="text-sm muted mt-4">Los precios especiales se pagan en un solo pago, al empezar. No incluyen publicidad pagada, fotos o videos nuevos de maquinaria, ni el plan de Wix de Gertex.</p>
     </div>
-
-    <p class="text-sm muted mt-6">No incluye publicidad pagada, fotos o videos nuevos de maquinaria, ni el plan de Wix de Gertex.</p>
 
     <div class="mt-14">
       <p class="text-lg font-semibold">Para empezar, necesitamos de usted</p>
