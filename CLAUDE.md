@@ -1,6 +1,6 @@
 # CLAUDE.md — Repositorio informes-SEO
 
-Contexto operativo para futuras sesiones de Claude trabajando en este repo. Última actualización: 2026-10-09.
+Contexto operativo para futuras sesiones de Claude trabajando en este repo. Última actualización: 2026-12-22.
 
 ---
 
@@ -333,6 +333,36 @@ segunda actualización. Usar esa copia como base del mes 3.
   marcas usan datos oficiales y las tarjetas de producto son solo de lo que vende VYV.
 - La Application Password anterior estaba revocada (401). Si vuelve a fallar, pedir una nueva
   y que el usuario la guarde en `.env` desde su Terminal, no por el chat.
+
+### 15. Global Trading Asia — globaltrading.asia + gertexequipment.com (Galo Salamea)
+
+Importación desde China (oficinas Shanghái y Cuenca). Escribir en **usted** y **sin jerga técnica**
+(nada de SEO, clics, posición: «aparecer en Google», «personas que llegaron»).
+
+- **Contrato (aprobado 2026-12-22): opción 3, $1.790 + IVA por 12 meses**, un solo pago. Incluye:
+  preparar globaltrading.asia para maquinaria pesada, dejar Gertex (Wix) en español e inglés, 20
+  artículos/mes en Global y 20/mes en Gertex (10 ES + 10 EN), informe mensual.
+- Foco: maquinaria pesada de construcción, minería y agrícola para Latinoamérica + México
+  (México ≈ la mitad de la demanda según Bing).
+- **Arranca el jueves 2026-12-24 con el brief de la empresa.** Antes de escribir faltan: marcas que
+  vende, nuevas/usadas, países y tiempos de envío, garantía, precios publicables, WhatsApp para
+  otros países. No inventar nada de eso.
+- **Bitácora obligatoria:** todo lo que se haga, por pequeño que sea, va con fecha en
+  `global-trading/BITACORA.md`. De ahí sale el informe mensual a Galo.
+- Plan del mes 1 (20 temas): `global-trading/blog-2027-01/PLAN.md`. Propuesta/proforma 1-2-1343:
+  `creativeweb.com.ec/informes/global-trading/diciembre-2026/` (clave `GT-Salamea-2026`).
+- Datos: GA4 `properties/527148982`, GSC `https://www.globaltrading.asia/`. 42 posts publicados
+  (40 nuestros, gratis), el último el 23-mar-2026. Gertex: Wix, sin acceso a su Search Console;
+  el usuario entra a Wix desde Firefox.
+- ⚠️ `~/DESARROLLO/CLAUDIO/pexels-featured-images.sh` tiene en texto plano una Application
+  Password de globaltrading.asia: rotarla y pasarla a `.env` antes de publicar.
+
+### Actualizaciones de diciembre
+
+- **Multitecnología VYV (2026-12-21):** 40 posts publicados + 20 programados del 4 al 29-ene-2027
+  (días hábiles, 08:00) = los 60 del contrato. El cron de WP pierde programados (el del 20-dic se
+  publicó a mano): revisar en enero. En 4 semanas al 18-dic: clics 1.087→1.348, whatsapp_click
+  55→74, pero solo ~3 WhatsApp/mes entran por un artículo; 92-94 % de los clics es marca.
 
 ## Stack técnico
 
