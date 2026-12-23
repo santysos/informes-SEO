@@ -52,3 +52,16 @@ https://www.bionext.com.ec/categoria-producto/enmiendas-suelo/
 https://www.bionext.com.ec/blog/
 https://www.bionext.com.ec/quienes-somos/
 https://www.bionext.com.ec/bioestimulantes/bionext-silicio-paredes-celulares/
+
+## Estado 2026-12-23 — reemplaza la lista del día 5
+111 de 118 URLs del sitemap en Google (`indexacion-2026-12-23.json`; 3 de las 7 restantes son carrito, pago y cuenta, fuera a propósito). Ya volvieron las 10 fichas caídas salvo Zinc 10 y Fulvic. Pedir solo estas 4:
+https://www.bionext.com.ec/producto/bionext-zinc-10/
+https://www.bionext.com.ec/producto/bionext-fulvic-wp/
+https://www.bionext.com.ec/quienes-somos/
+https://www.bionext.com.ec/blog/
+
+- Semanas (clics / impresiones): 30-nov 48 / 1.114 · 7-dic 73 / 2.804 · 14-dic 76 / 2.881.
+- `whatsapp_click` 9→23-dic: 2 (1 de Ecuador). Botones, enlace y evento presentes en las 9 páginas revisadas; falta un clic de prueba real.
+- Visitas de Ecuador: 50 → 63 → 77 por semana. El salto del total (326 usuarios la semana 51) es de fuera: no contarlo.
+- Por corregir: 11 artículos de mayo (631, 636, 645, 653, 659, 664, 669, 675, 680, 689, 698) con título de 108-125 caracteres y sin descripción. El 680 (calendario agrícola) es el artículo con más impresiones (1.816 en 30 días, pos. 6,7) y dice 2026.
+- Servidor: 1,6-2,3 s en responder cada página y ~5 s con 4 pedidos a la vez; sin señales de caché de página. Un PDF: 0,6 s.
