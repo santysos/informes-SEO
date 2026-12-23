@@ -59,8 +59,8 @@ $PROFORMA = '1-2-1345';
   <div class="grid sm:grid-cols-3 gap-4 mt-10">
     <?php foreach ([
       ['#flete','a · Flete automático','En todos los pedidos web por Servientrega','284,50'],
-      ['#dropshipping','b · Dropshipping','Central, conector, pedidos automáticos y piloto','1.128,75'],
-      ['#inversion','Total','Pago único, sin opcionales','1.413,25'],
+      ['#dropshipping','b · Dropshipping','Central, conector, pedidos automáticos y piloto','1.145,80'],
+      ['#inversion','Total','Pago único, sin opcionales','1.430,30'],
     ] as $t): ?>
     <a href="<?= $t[0] ?>" class="card p-6 hover:border-[#e94560]/60 transition flex flex-col">
       <p class="mono text-xs uppercase tracking-wider text-[#e94560] mb-2"><?= $t[1] ?></p>
@@ -182,6 +182,7 @@ $PROFORMA = '1-2-1345';
         'Revendedores autorizados y llaves de acceso',
         'Costo de cada revendedor según su grupo de precios actual',
         'Stock con margen de seguridad de 2 unidades, configurable',
+        'Ajuste de la conexión con GSC: su stock respeta las unidades apartadas por pedidos web aún no facturados',
         'Avisos automáticos de stock, precio y productos retirados',
         'Panel con revendedores, pedidos y errores de conexión',
       ]],
@@ -207,6 +208,7 @@ $PROFORMA = '1-2-1345';
         'Piloto con un revendedor, el que ya lo solicitó',
         'Manual para VYV y manual para el revendedor',
         'Una capacitación a su equipo',
+        '6 meses de soporte desde la entrega',
       ]],
     ] as $b): ?>
       <div class="card p-6">
@@ -263,28 +265,26 @@ $PROFORMA = '1-2-1345';
         <tr>
           <td class="px-6 py-5">
             <p class="font-semibold">b &middot; Canal de dropshipping para revendedores</p>
-            <p class="text-sm text-[#94a3b8] mt-1">Central en la tienda de VYV, conector para WooCommerce, pedidos automáticos, conexión abierta documentada, piloto, manuales y capacitación.</p>
+            <p class="text-sm text-[#94a3b8] mt-1">Central en la tienda de VYV, conector para WooCommerce, pedidos automáticos, ajuste de la conexión con GSC, conexión abierta documentada, piloto, manuales y capacitación.</p>
           </td>
-          <td class="px-6 py-5 text-right text-lg font-bold mono whitespace-nowrap">$&nbsp;1.128,75</td>
+          <td class="px-6 py-5 text-right text-lg font-bold mono whitespace-nowrap">$&nbsp;1.145,80</td>
         </tr>
       </tbody>
       <tfoot class="bg-[#111a2c]">
         <tr>
           <td class="px-6 py-4 text-right font-semibold">Total</td>
-          <td class="px-6 py-4 text-right text-xl font-extrabold mono whitespace-nowrap">$&nbsp;1.413,25</td>
+          <td class="px-6 py-4 text-right text-xl font-extrabold mono whitespace-nowrap">$&nbsp;1.430,30</td>
         </tr>
       </tfoot>
     </table>
   </div>
-  <p class="text-sm text-[#94a3b8] mb-10">Forma de pago: <strong class="text-[#e8edf5]">70 % al aprobar</strong> y <strong class="text-[#e8edf5]">30 % a la entrega</strong>.</p>
+  <p class="text-sm text-[#94a3b8] mb-10">Forma de pago: <strong class="text-[#e8edf5]">70 % al aprobar</strong> y <strong class="text-[#e8edf5]">30 % a la entrega</strong>. Incluye <strong class="text-[#e8edf5]">6 meses de soporte</strong> desde la entrega.</p>
 
   <h3 id="opcionales" class="text-lg font-semibold mb-4" style="scroll-margin-top:5.5rem">Opcionales</h3>
   <div class="grid sm:grid-cols-2 gap-4">
     <?php foreach ([
-      ['c', 'Ajuste de la conexión con GSC', '$&nbsp;183,60', 'pago único', 'El stock que envía GSC respeta las unidades apartadas por pedidos web aún no facturados. Sin este ajuste, el siguiente envío de GSC borra esa reserva. Lo recomendamos para dropshipping.'],
-      ['d', 'Términos del programa', '$&nbsp;118,40', 'pago único', 'Borrador de las condiciones para sus revendedores: pagos, envíos, devoluciones, garantía y uso de fotos. Recomendamos una revisión legal final.'],
-      ['e', 'Alta asistida de un revendedor', '$&nbsp;36,25', 'por tienda', 'Instalamos y configuramos el conector en la tienda WooCommerce del revendedor que lo solicite.'],
-      ['f', 'Mantenimiento mensual', '$&nbsp;46,80', 'por mes', 'Monitoreo de la central, actualizaciones de compatibilidad del conector y soporte a VYV, desde la entrega.'],
+      ['c', 'Alta asistida de un revendedor', '$&nbsp;69,99', 'por tienda', 'Instalamos y configuramos el conector en la tienda WooCommerce del revendedor, con 2 horas de capacitación para su equipo.'],
+      ['d', 'Mantenimiento mensual', '$&nbsp;46,80', 'por mes', 'Si lo desea, desde el mes 7, al terminar los 6 meses de soporte incluidos. Cubre monitoreo de la central, actualizaciones de compatibilidad del conector y soporte a VYV.'],
     ] as $o): ?>
       <div class="card p-6 flex flex-col">
         <p class="mono text-xs text-[#94a3b8] mb-2"><?= $o[0] ?> &middot; opcional</p>

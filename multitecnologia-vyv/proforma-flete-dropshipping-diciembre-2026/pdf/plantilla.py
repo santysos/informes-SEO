@@ -69,7 +69,7 @@ table.items th {
 table.items td { border: .35mm solid #7fa9cc; padding: 1mm 4mm; vertical-align: middle; }
 td.item  { width: 13mm; text-align: center; font-size: 10.5pt; }
 td.valor { width: 27mm; text-align: center; font-size: 11.5pt; white-space: nowrap; }
-td.desc  { font-size: 8.1pt; line-height: 1.27; }
+td.desc  { font-size: 8.7pt; line-height: 1.33; }
 td.desc b { font-size: 9pt; display: block; margin-bottom: .5mm; }
 
 /* totales */
@@ -178,41 +178,32 @@ ITEM_B = fila("b",
     ["<u>Central en la tienda de VYV:</u> selecci&oacute;n de productos disponibles, revendedores autorizados con llave de acceso, costo de cada revendedor seg&uacute;n su grupo de precios, stock con margen de seguridad de 2 unidades, avisos autom&aacute;ticos de cambios y panel de control",
      "<u>Conector para WooCommerce</u> (tienda del revendedor): importaci&oacute;n de productos con fotos y variaciones, regla de ganancia, stock y costo sincronizados",
      "<u>Pedidos autom&aacute;ticos:</u> la venta del revendedor crea el pedido en VYV con su precio y el flete, con entrega al revendedor o al comprador final; control de duplicados y de stock, env&iacute;o ciego, estado y gu&iacute;a de vuelta",
+     "<u>Ajuste de la conexi&oacute;n con GSC:</u> el stock que env&iacute;a GSC respeta las unidades apartadas por pedidos web a&uacute;n no facturados",
      "<u>Conexi&oacute;n abierta (API)</u> documentada para revendedores con otras plataformas",
      "Piloto con un revendedor, manual para VYV, manual para el revendedor y una capacitaci&oacute;n"],
-    "1,128.75")
+    "1,145.80")
 
 ITEM_C = fila("c",
-    "OPCIONAL &ndash; AJUSTE DE LA CONEXI&Oacute;N CON GSC",
-    ["El stock que env&iacute;a GSC respeta las unidades apartadas por pedidos web a&uacute;n no facturados (evita vender m&aacute;s de lo disponible)"],
-    "183.60")
+    "OPCIONAL &ndash; ALTA ASISTIDA DE UN REVENDEDOR",
+    ["Instalaci&oacute;n y configuraci&oacute;n del conector en la tienda WooCommerce de un revendedor, con 2 horas de capacitaci&oacute;n. Valor por tienda"],
+    "69.99")
 
 ITEM_D = fila("d",
-    "OPCIONAL &ndash; T&Eacute;RMINOS DEL PROGRAMA DE DROPSHIPPING",
-    ["Borrador de las condiciones para revendedores: pagos, env&iacute;os, devoluciones, garant&iacute;a y uso de fotos. Se recomienda revisi&oacute;n legal final"],
-    "118.40")
-
-ITEM_E = fila("e",
-    "OPCIONAL &ndash; ALTA ASISTIDA DE UN REVENDEDOR",
-    ["Instalaci&oacute;n y configuraci&oacute;n del conector en la tienda WooCommerce de un revendedor. Valor por tienda"],
-    "36.25")
-
-ITEM_F = fila("f",
-    "OPCIONAL &ndash; MANTENIMIENTO MENSUAL",
-    ["Monitoreo de la central, actualizaciones de compatibilidad del conector y soporte a VYV. Valor por mes, desde la entrega"],
+    "OPCIONAL &ndash; MANTENIMIENTO MENSUAL DESDE EL MES 7",
+    ["Al terminar los 6 meses de soporte incluidos: monitoreo de la central, actualizaciones de compatibilidad del conector y soporte a VYV. Valor por mes"],
     "46.80")
 
 NOTA = ("Forma de pago: 70 % al aprobar y 30 % a la entrega. Plazo estimado desde la aprobaci&oacute;n y la entrega del Excel "
-        "con SKU y peso y de las respuestas pendientes. Los &iacute;tems c, d, e y f son opcionales y no est&aacute;n sumados en el total. "
+        "con SKU y peso y de las respuestas pendientes. Incluye 6 meses de soporte desde la entrega. Los &iacute;tems c y d son opcionales y no est&aacute;n sumados en el total. "
         "<br>"
         "No incluye flete por peso de otros transportistas ni Gal&aacute;pagos, gu&iacute;as desde la tienda, conectores para Shopify, "
         "Tiendanube o Mercado Libre, soporte a tiendas de revendedores, pasarela de pago ni cambios dentro de GSC.")
 
 DOCS = {
  "cotizacion": documento(
-    PROFORMA, ITEM_A + ITEM_B + ITEM_C + ITEM_D + ITEM_E + ITEM_F,
-    totales([("Subtotal:", "$ 1,413.25", ""), ("Descuento:", "", ""),
-             ("IVA 15%:", "", ""), ("TOTAL SIN IVA:", "$ 1,413.25", "total")]),
+    PROFORMA, ITEM_A + ITEM_B + ITEM_C + ITEM_D,
+    totales([("Subtotal:", "$ 1,430.30", ""), ("Descuento:", "", ""),
+             ("IVA 15%:", "", ""), ("TOTAL SIN IVA:", "$ 1,430.30", "total")]),
     NOTA),
 }
 
