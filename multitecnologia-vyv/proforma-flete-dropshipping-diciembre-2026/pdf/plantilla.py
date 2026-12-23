@@ -171,7 +171,7 @@ ITEM_A = fila("a", "FLETE AUTOM&Aacute;TICO DE SERVIENTREGA EN LA TIENDA",
      "<u>GSC:</u> el flete se env&iacute;a como l&iacute;nea del pedido con el c&oacute;digo OS10",
      "<u>Pesos:</u> carga del peso de los productos desde el Excel de VYV, por SKU, y regla para productos sin peso",
      "Tarifas editables desde la administraci&oacute;n, pruebas con pedidos reales y gu&iacute;a breve para su equipo"],
-    "250.00")
+    "284.50")
 
 ITEM_B = fila("b",
     "CANAL DE DROPSHIPPING PARA REVENDEDORES",
@@ -180,27 +180,27 @@ ITEM_B = fila("b",
      "<u>Pedidos autom&aacute;ticos:</u> la venta del revendedor crea el pedido en VYV con su precio y el flete, con entrega al revendedor o al comprador final; control de duplicados y de stock, env&iacute;o ciego, estado y gu&iacute;a de vuelta",
      "<u>Conexi&oacute;n abierta (API)</u> documentada para revendedores con otras plataformas",
      "Piloto con un revendedor, manual para VYV, manual para el revendedor y una capacitaci&oacute;n"],
-    "1,100.00")
+    "1,128.75")
 
 ITEM_C = fila("c",
     "OPCIONAL &ndash; AJUSTE DE LA CONEXI&Oacute;N CON GSC",
     ["El stock que env&iacute;a GSC respeta las unidades apartadas por pedidos web a&uacute;n no facturados (evita vender m&aacute;s de lo disponible)"],
-    "180.00")
+    "183.60")
 
 ITEM_D = fila("d",
     "OPCIONAL &ndash; T&Eacute;RMINOS DEL PROGRAMA DE DROPSHIPPING",
     ["Borrador de las condiciones para revendedores: pagos, env&iacute;os, devoluciones, garant&iacute;a y uso de fotos. Se recomienda revisi&oacute;n legal final"],
-    "120.00")
+    "118.40")
 
 ITEM_E = fila("e",
     "OPCIONAL &ndash; ALTA ASISTIDA DE UN REVENDEDOR",
     ["Instalaci&oacute;n y configuraci&oacute;n del conector en la tienda WooCommerce de un revendedor. Valor por tienda"],
-    "35.00")
+    "36.25")
 
 ITEM_F = fila("f",
     "OPCIONAL &ndash; MANTENIMIENTO MENSUAL",
     ["Monitoreo de la central, actualizaciones de compatibilidad del conector y soporte a VYV. Valor por mes, desde la entrega"],
-    "45.00")
+    "46.80")
 
 NOTA = ("Forma de pago: 70 % al aprobar y 30 % a la entrega. Plazo estimado desde la aprobaci&oacute;n y la entrega del Excel "
         "con SKU y peso y de las respuestas pendientes. Los &iacute;tems c, d, e y f son opcionales y no est&aacute;n sumados en el total. "
@@ -211,8 +211,8 @@ NOTA = ("Forma de pago: 70 % al aprobar y 30 % a la entrega. Plazo estimado desd
 DOCS = {
  "cotizacion": documento(
     PROFORMA, ITEM_A + ITEM_B + ITEM_C + ITEM_D + ITEM_E + ITEM_F,
-    totales([("Subtotal:", "$ 1,350.00", ""), ("Descuento:", "", ""),
-             ("IVA 15%:", "", ""), ("TOTAL SIN IVA:", "$ 1,350.00", "total")]),
+    totales([("Subtotal:", "$ 1,413.25", ""), ("Descuento:", "", ""),
+             ("IVA 15%:", "", ""), ("TOTAL SIN IVA:", "$ 1,413.25", "total")]),
     NOTA),
 }
 

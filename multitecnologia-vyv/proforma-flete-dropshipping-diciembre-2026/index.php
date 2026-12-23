@@ -58,9 +58,9 @@ $PROFORMA = '1-2-1345';
   </p>
   <div class="grid sm:grid-cols-3 gap-4 mt-10">
     <?php foreach ([
-      ['#flete','a · Flete automático','En todos los pedidos web por Servientrega','250'],
-      ['#dropshipping','b · Dropshipping','Central, conector, pedidos automáticos y piloto','1.100'],
-      ['#inversion','Total','Pago único, sin opcionales','1.350'],
+      ['#flete','a · Flete automático','En todos los pedidos web por Servientrega','284,50'],
+      ['#dropshipping','b · Dropshipping','Central, conector, pedidos automáticos y piloto','1.128,75'],
+      ['#inversion','Total','Pago único, sin opcionales','1.413,25'],
     ] as $t): ?>
     <a href="<?= $t[0] ?>" class="card p-6 hover:border-[#e94560]/60 transition flex flex-col">
       <p class="mono text-xs uppercase tracking-wider text-[#e94560] mb-2"><?= $t[1] ?></p>
@@ -258,20 +258,20 @@ $PROFORMA = '1-2-1345';
             <p class="font-semibold">a &middot; Flete automático de Servientrega</p>
             <p class="text-sm text-[#94a3b8] mt-1">Carga de pesos, cálculo por trayecto, cobro en el pedido y línea OS10 en GSC.</p>
           </td>
-          <td class="px-6 py-5 text-right text-lg font-bold mono whitespace-nowrap">$&nbsp;250</td>
+          <td class="px-6 py-5 text-right text-lg font-bold mono whitespace-nowrap">$&nbsp;284,50</td>
         </tr>
         <tr>
           <td class="px-6 py-5">
             <p class="font-semibold">b &middot; Canal de dropshipping para revendedores</p>
             <p class="text-sm text-[#94a3b8] mt-1">Central en la tienda de VYV, conector para WooCommerce, pedidos automáticos, conexión abierta documentada, piloto, manuales y capacitación.</p>
           </td>
-          <td class="px-6 py-5 text-right text-lg font-bold mono whitespace-nowrap">$&nbsp;1.100</td>
+          <td class="px-6 py-5 text-right text-lg font-bold mono whitespace-nowrap">$&nbsp;1.128,75</td>
         </tr>
       </tbody>
       <tfoot class="bg-[#111a2c]">
         <tr>
           <td class="px-6 py-4 text-right font-semibold">Total</td>
-          <td class="px-6 py-4 text-right text-xl font-extrabold mono whitespace-nowrap">$&nbsp;1.350</td>
+          <td class="px-6 py-4 text-right text-xl font-extrabold mono whitespace-nowrap">$&nbsp;1.413,25</td>
         </tr>
       </tfoot>
     </table>
@@ -281,10 +281,10 @@ $PROFORMA = '1-2-1345';
   <h3 id="opcionales" class="text-lg font-semibold mb-4" style="scroll-margin-top:5.5rem">Opcionales</h3>
   <div class="grid sm:grid-cols-2 gap-4">
     <?php foreach ([
-      ['c', 'Ajuste de la conexión con GSC', '$&nbsp;180', 'pago único', 'El stock que envía GSC respeta las unidades apartadas por pedidos web aún no facturados. Sin este ajuste, el siguiente envío de GSC borra esa reserva. Lo recomendamos para dropshipping.'],
-      ['d', 'Términos del programa', '$&nbsp;120', 'pago único', 'Borrador de las condiciones para sus revendedores: pagos, envíos, devoluciones, garantía y uso de fotos. Recomendamos una revisión legal final.'],
-      ['e', 'Alta asistida de un revendedor', '$&nbsp;35', 'por tienda', 'Instalamos y configuramos el conector en la tienda WooCommerce del revendedor que lo solicite.'],
-      ['f', 'Mantenimiento mensual', '$&nbsp;45', 'por mes', 'Monitoreo de la central, actualizaciones de compatibilidad del conector y soporte a VYV, desde la entrega.'],
+      ['c', 'Ajuste de la conexión con GSC', '$&nbsp;183,60', 'pago único', 'El stock que envía GSC respeta las unidades apartadas por pedidos web aún no facturados. Sin este ajuste, el siguiente envío de GSC borra esa reserva. Lo recomendamos para dropshipping.'],
+      ['d', 'Términos del programa', '$&nbsp;118,40', 'pago único', 'Borrador de las condiciones para sus revendedores: pagos, envíos, devoluciones, garantía y uso de fotos. Recomendamos una revisión legal final.'],
+      ['e', 'Alta asistida de un revendedor', '$&nbsp;36,25', 'por tienda', 'Instalamos y configuramos el conector en la tienda WooCommerce del revendedor que lo solicite.'],
+      ['f', 'Mantenimiento mensual', '$&nbsp;46,80', 'por mes', 'Monitoreo de la central, actualizaciones de compatibilidad del conector y soporte a VYV, desde la entrega.'],
     ] as $o): ?>
       <div class="card p-6 flex flex-col">
         <p class="mono text-xs text-[#94a3b8] mb-2"><?= $o[0] ?> &middot; opcional</p>
