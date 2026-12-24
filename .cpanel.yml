@@ -324,6 +324,11 @@ deployment:
     # Permisos Bionext Aprobacion
     - chmod 644 $BASEPATH/bionext/aprobacion-plan-editorial/*.php
     - chmod 644 $BASEPATH/bionext/aprobacion-plan-editorial/.htaccess
+    # Deploy Bionext Informe diciembre 2026 (con login)
+    - /bin/mkdir -p $BASEPATH/bionext/informe-diciembre-2026/assets
+    - /bin/cp -rf bionext/informe-diciembre-2026/. $BASEPATH/bionext/informe-diciembre-2026/
+    - chmod 755 $BASEPATH/bionext/informe-diciembre-2026 $BASEPATH/bionext/informe-diciembre-2026/assets
+    - chmod 644 $BASEPATH/bionext/informe-diciembre-2026/*.php $BASEPATH/bionext/informe-diciembre-2026/.htaccess $BASEPATH/bionext/informe-diciembre-2026/assets/*
     # Crear estructura Electronica del Norte Proforma (con login)
     - /bin/mkdir -p $BASEPATH/electronica-del-norte/proforma-junio-2026
     - chmod 755 $BASEPATH/electronica-del-norte
