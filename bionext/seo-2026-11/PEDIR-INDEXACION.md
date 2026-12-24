@@ -65,3 +65,7 @@ https://www.bionext.com.ec/blog/
 - Visitas de Ecuador: 50 → 63 → 77 por semana. El salto del total (326 usuarios la semana 51) es de fuera: no contarlo.
 - Por corregir: 11 artículos de mayo (631, 636, 645, 653, 659, 664, 669, 675, 680, 689, 698) con título de 108-125 caracteres y sin descripción. El 680 (calendario agrícola) es el artículo con más impresiones (1.816 en 30 días, pos. 6,7) y dice 2026.
 - Servidor: 1,6-2,3 s en responder cada página y ~5 s con 4 pedidos a la vez; sin señales de caché de página. Un PDF: 0,6 s.
+
+## 2026-12-24 — títulos y descripciones de los 11 artículos de mayo
+Publicados y verificados en vivo (`titulos_mayo.py`; respaldo en `antes/yoast-posts-mayo.json`; volver atrás con `--revertir`). No se tocó el texto ni la fecha. Guardar cada artículo toma ~1 minuto en el servidor. Medir el 21-ene-2027 contra 23-nov→22-dic: calendario 28 clics / 1.816 impr.; cacao 12 / 983.
+Calendario 2027: `bionext/calendario-2027/BORRADOR.md`, sin publicar; espera OK del usuario y 7 validaciones de Bionext.
