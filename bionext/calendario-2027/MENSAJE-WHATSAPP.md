@@ -6,11 +6,15 @@ https://www.creativeweb.com.ec/informes/bionext/informe-diciembre-2026/
 Clave: Bionext-2026
 
 En resumen:
-• 31 artículos creados y los 31 publicados. El plan que aprobaron está completo.
+• 31 artículos creados y los 31 publicados, incluidos los 20 que ustedes eligieron.
 • Las visitas desde Google en Ecuador pasaron de unas 30 por semana a cerca de 60.
+• Ahora sabemos cuántas personas tocan el botón de WhatsApp, desde qué ciudad y en qué página: 11 de Ecuador desde el 5 de noviembre.
 • 111 de las 118 páginas del sitio ya están en Google. El 20 de noviembre eran 36.
 
-Ahí también está lo que vamos a trabajar hasta febrero. Para avanzar necesito su ayuda: al final del informe hay unas preguntas cortas sobre el calendario 2027 y los datos de 6 productos. Marcan las respuestas y me llegan por WhatsApp.
+Ahí también está lo que vamos a trabajar hasta febrero. Para avanzar necesito su ayuda con dos cosas, al final del informe:
+1. Elegir los próximos artículos: marcan «Sí» o «No» en cada tema.
+2. Confirmar unos datos del calendario 2027 y de 6 productos.
+Al terminar tocan «Enviar por WhatsApp» y me llega todo.
 
 # Solo si prefieren responder por chat y no en el informe
 

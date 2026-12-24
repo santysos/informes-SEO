@@ -2,6 +2,8 @@
 session_start();
 if (empty($_SESSION['auth_bionext_informe'])) { header('Location: login.php'); exit; }
 $articulos = require __DIR__ . '/articulos.php';
+$temas = require __DIR__ . '/temas.php';
+$nTemas = array_sum(array_map('count', $temas));
 $meses = ['2026-05' => 'Mayo', '2026-10' => 'Octubre', '2026-11' => 'Noviembre'];
 // Google Search Console, solo Ecuador, semanas de lunes a domingo
 $semanas = [
@@ -43,6 +45,19 @@ $fichas = [
   ['Fulvic 90', 'Registro', '234-F-AGR-CH', '1254-F-AGR'],
 ];
 $total = count($calendario) + count($fichas);
+// GA4, whatsapp_click solo Ecuador, 5-nov a 23-dic-2026: 26 toques, 11 personas
+$contactos = [
+  ['13 dic', 'Pichincha', 'Catálogo de productos', 'Google'],
+  ['3 dic', 'La Concordia', 'Distribuidores', 'Google'],
+  ['30 nov', 'Cuenca', 'Asesoría técnica', 'ChatGPT'],
+  ['27 nov', 'Babahoyo', 'Cinco páginas del catálogo', 'Google'],
+  ['27 nov', 'Pichincha', 'Catálogo de productos', 'Google'],
+  ['24 nov', 'Guayaquil', 'Inmunor', 'Google'],
+  ['17 nov', 'Guayaquil', 'Contacto', 'Google'],
+  ['17 nov', 'Quito', 'Contacto', 'Google'],
+  ['15 nov', 'Tungurahua', 'Quelatos correctores', 'Google'],
+  ['10 nov', 'Imbabura (2 personas)', 'Inmunor y Elicitores', 'Google'],
+];
 ?>
 <!DOCTYPE html>
 <html lang="es">
@@ -77,7 +92,7 @@ nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--linea);z
 nav .c{display:flex;gap:28px;overflow-x:auto;scrollbar-width:none}
 nav a{white-space:nowrap;padding:16px 0 13px;border-bottom:3px solid transparent;color:var(--gris);text-decoration:none;font-size:16px;font-weight:500}
 nav a:hover{color:var(--azul)}nav a.on{color:var(--azul);border-color:var(--lima)}
-nav a:last-child{margin-left:auto;color:var(--azul);font-weight:600}
+nav a:nth-last-child(2){margin-left:auto}nav a:nth-last-child(-n+2){color:var(--azul);font-weight:600}
 section{padding-top:clamp(48px,5.5vw,92px);padding-bottom:clamp(48px,5.5vw,92px)}
 section.s{background:var(--suave)}
 .cifras{display:grid;grid-template-columns:repeat(4,1fr);margin:28px 0 12px;border-top:2px solid var(--azul)}
@@ -119,6 +134,19 @@ form h3{margin:44px 0 4px;font-size:25px}form fieldset{border:0;margin:0;padding
 .q{background:#fff;border:1px solid var(--linea);border-radius:12px;padding:20px 22px;display:flex;flex-direction:column}
 .q.ok{border-color:#7AB300;box-shadow:inset 4px 0 0 var(--lima)}
 .q legend,.q .tt{font-weight:600;font-size:18px;color:var(--azul);float:left;width:100%;padding:0}.q p{margin:4px 0 14px;clear:both}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,96px);align-items:start}
+.oscura .cifras{grid-template-columns:1fr 1fr;border-color:var(--lima)}.oscura .cifras b{color:#fff}.oscura .cifras small,.oscura .nota{color:#C3D1E0}.oscura .cifras div{padding-bottom:14px}
+.tabla{overflow-x:auto}.tabla h3{margin-bottom:10px}.oscura table{max-width:none}.oscura th{color:#C3D1E0}.oscura th,.oscura td{border-color:#2B4C73}.oscura td:first-child{white-space:nowrap}
+.tres>div>p{margin-top:12px}.oscura .saludos li{color:#fff}.oscura .saludos span{display:block;font-size:15px}
+.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));column-gap:clamp(24px,4vw,72px);margin-top:14px}
+form fieldset.tema{display:grid;grid-template-columns:1fr auto;column-gap:18px;align-items:center;border-top:1px solid var(--linea);padding:13px 0}
+.tema legend{float:left;grid-column:1;font-weight:500;line-height:1.35;padding:0}.tema small{grid-column:1;color:var(--gris);font-size:15px}.tema .sn{grid-column:2;grid-row:1/3;display:flex}
+.sn label{position:relative}.sn input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.sn span{display:block;min-width:54px;text-align:center;padding:10px 14px;border:1px solid #A9B7C6;font-weight:600;background:#fff}.sn label:first-child span{border-radius:9px 0 0 9px}.sn label:last-child span{border-radius:0 9px 9px 0;border-left:0}
+.sn label:hover span{background:var(--suave)}.sn input:focus-visible+span{outline:3px solid var(--lima);outline-offset:2px}
+.sn input[value="Sí"]:checked+span{background:#4C7600;border-color:#4C7600;color:#fff}.sn input[value="No"]:checked+span{background:var(--gris);color:#fff}
+.tema:has(input[value="No"]:checked) legend{color:var(--gris);text-decoration:line-through}
+#otros{font:inherit;width:100%;border:1px solid #A9B7C6;border-radius:9px;padding:12px 14px;margin-top:10px;resize:vertical}
 .ancha{grid-column:1/-1}.prod{background:#fff;border:1px solid var(--linea);border-radius:12px;padding:20px 22px 8px}.prod h4{margin:0 0 4px;font-size:20px;color:var(--azul)}
 .prod .q{border:0;border-top:1px solid var(--linea);border-radius:0;padding:14px 0 16px;display:block}.prod h4+.q{border-top:0}.prod .q legend{font-size:16px;color:var(--tinta);margin-bottom:8px}.prod .q .ops{clear:both}.prod .q.ok{box-shadow:none}.prod .q.ok legend::after{content:" ✓";color:#4C7600}
 .ops{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
@@ -129,11 +157,11 @@ form h3{margin:44px 0 4px;font-size:25px}form fieldset{border:0;margin:0;padding
 .ops input:focus-visible+span{outline:3px solid var(--lima);outline-offset:2px}
 .q textarea{font:inherit;width:100%;margin-top:10px;border:1px solid #A9B7C6;border-radius:9px;padding:10px 12px;min-height:50px;resize:vertical;color:var(--tinta)}
 .q textarea[hidden]{display:none}
-.envio{position:sticky;bottom:0;background:#fff;border-top:1px solid var(--linea);margin:36px calc(var(--m)*-1) 0;padding:14px var(--m);display:flex;align-items:center;gap:24px;z-index:4}
+.envio{position:sticky;bottom:0;background:#fff;border-top:1px solid var(--linea);padding-top:14px;padding-bottom:14px;display:flex;align-items:center;gap:24px;z-index:4}
 .envio progress{flex:1;height:8px;appearance:none;border:0;min-width:40px}.envio progress::-webkit-progress-bar{background:var(--linea);border-radius:9px}.envio progress::-webkit-progress-value{background:#7AB300;border-radius:9px}.envio progress::-moz-progress-bar{background:#7AB300}
 .boton{background:var(--lima);color:var(--azul);font-weight:700;border:0;padding:14px 24px;border-radius:10px;white-space:nowrap}.boton:hover{background:#A6E617}.boton:disabled{background:var(--linea);color:var(--gris);cursor:not-allowed}
 footer{background:var(--azul);color:#D6E0EC;padding-top:26px;padding-bottom:26px;font-size:15px}footer .c{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}footer img{height:26px}footer a{color:#fff}
-@media(max-width:980px){.heroe,.g{grid-template-columns:1fr}.tres{grid-template-columns:1fr}.cifras{grid-template-columns:1fr 1fr}nav a:last-child{margin-left:0}}
+@media(max-width:980px){.heroe,.g,.dos{grid-template-columns:1fr}.tres{grid-template-columns:1fr}.cifras{grid-template-columns:1fr 1fr}nav a:nth-last-child(2){margin-left:0}}
 @media(max-width:640px){body{font-size:16px}.logos img{height:34px}.logos img+img{height:22px}.barras{height:220px}.col:nth-child(3n+2) span,.col:nth-child(3n) span{display:none}.col b{font-size:14px}.cifras div{padding-right:12px}.falta{grid-template-columns:1fr}.envio{gap:12px;flex-wrap:wrap}.envio progress{order:3;flex-basis:100%}.envio #cuenta{flex:1}.boton{padding:12px 16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
@@ -146,7 +174,7 @@ footer{background:var(--azul);color:#D6E0EC;padding-top:26px;padding-bottom:26px
     <div><p class="arr">Visitas por semana desde Google, Ecuador</p><div class="salto"><span class="a">30<small>octubre</small></span><span class="f" aria-label="a">→</span><span class="d">60<small>diciembre</small></span></div><p class="pie">Cifras aproximadas. Diciembre: promedio de las semanas del 7 y del 14.</p></div>
   </div>
 </header>
-<nav aria-label="Secciones"><div class="c"><a href="#resultado">Resultado</a><a href="#articulos">Artículos</a><a href="#hecho">Lo trabajado</a><a href="#sigue">Lo que sigue</a><a href="#ustedes">Responder preguntas</a></div></nav>
+<nav aria-label="Secciones"><div class="c"><a href="#resultado">Resultado</a><a href="#contactos">Contactos</a><a href="#articulos">Artículos</a><a href="#hecho">Lo trabajado</a><a href="#sigue">Lo que sigue</a><a href="#temas">Elegir artículos</a><a href="#ustedes">Confirmar datos</a></div></nav>
 <main>
 
 <section id="resultado" class="c">
@@ -163,11 +191,25 @@ footer{background:var(--azul);color:#D6E0EC;padding-top:26px;padding-bottom:26px
   <figure><figcaption>Veces que apareció en Google por semana, Ecuador</figcaption><?= barras($semanas, 2, $num) ?></figure>
 </div>
 <details><summary>Ver los números semana por semana</summary><table><tr><th>Semana del</th><th>Visitas</th><th>Apariciones</th></tr><?php foreach ($semanas as $f): ?><tr><td><?= $f[0] ?></td><td><?= $f[1] ?></td><td><?= $num($f[2]) ?></td></tr><?php endforeach; ?></table></details>
-<div class="falta"><b>≈ 10</b><div><h3>Lo que falta: más consultas por WhatsApp</h3><p>Unas 10 personas de Ecuador tocaron el botón desde el 5 de noviembre, cuando empezamos a contarlas. Ya llega más gente; el siguiente paso es que más de ellas escriban.</p></div></div>
+</section>
+
+<section id="contactos" class="c oscura">
+<div class="dos"><div>
+<h2>Ahora sabemos cuántas personas los contactan desde la web</h2>
+<p>El sitio nuevo cuenta cada toque al botón de WhatsApp desde el 5 de noviembre. También registra desde qué ciudad o provincia, en qué página y cómo llegó la persona. Antes no se medía.</p>
+<div class="cifras"><div><b>11</b><span>personas tocaron WhatsApp</span><small>26 toques en total</small></div><div><b>40</b><span>descargaron hojas técnicas</span><small>65 descargas</small></div><div><b>2</b><span>tocaron el teléfono</span></div><div><b>0</b><span>formularios enviados</span></div></div>
+<p class="nota">Solo Ecuador, del 5 de noviembre al 23 de diciembre. Todavía son pocos: con más visitas llegando, el siguiente paso es que más personas escriban.</p>
+</div>
+<div class="tabla"><h3>Desde dónde tocaron WhatsApp</h3><table><tr><th>Fecha</th><th>Desde</th><th>Página</th><th>Llegó por</th></tr><?php foreach ($contactos as $k): ?><tr><td><?= $k[0] ?></td><td><?= $e($k[1]) ?></td><td><?= $e($k[2]) ?></td><td><?= $k[3] ?></td></tr><?php endforeach; ?></table></div></div>
+<div class="tres">
+<div><h3>Cómo reconocerlos en su WhatsApp</h3><p>El mensaje llega ya escrito y dice de dónde viene:</p><ul class="saludos"><li>«Hola Bionext, me interesa cotizar el producto INMUNOR»<span>Desde un producto</span></li><li>«Hola Bionext, leí un artículo del blog y necesito asesoría técnica»<span>Desde un artículo</span></li><li>«Hola Bionext, me interesa obtener información»<span>Desde el resto del sitio</span></li></ul></div>
+<div><h3>Lo que solo ustedes ven</h3><p>El nombre y el número de cada persona llegan a su WhatsApp, y los formularios a ventas1@bionext.com.ec. Nosotros no vemos sus conversaciones. Un toque tampoco asegura que la persona haya enviado el mensaje.</p></div>
+<div><h3>Lo que les proponemos</h3><p>Anoten cuántos de esos mensajes reciben y cuántos terminan en venta, y nos lo pasan una vez al mes. Así sabremos qué productos y artículos traen clientes, no solo visitas.</p></div>
+</div>
 </section>
 
 <section id="articulos" class="c s">
-<div class="cab"><div><h2>31 artículos creados, 31 publicados</h2><p>11 de mayo y los 20 del plan que ustedes aprobaron, que ya está completo. Trajeron 79 visitas en 4 semanas; antes, 6.</p></div>
+<div class="cab"><div><h2>31 artículos creados, 31 publicados</h2><p>11 de mayo y 20 que ustedes eligieron de los primeros 30 temas. Trajeron 79 visitas en 4 semanas; antes, 6.</p></div>
 <div class="filtros" role="group" aria-label="Filtrar por mes"><button type="button" data-m="" aria-pressed="true">Más visitados</button><?php foreach ($meses as $k => $n): ?><button type="button" data-m="<?= $k ?>" aria-pressed="false"><?= $n ?> (<?= count(array_filter($articulos, fn($a) => $a[0] === $k)) ?>)</button><?php endforeach; ?></div></div>
 <ul class="arts"><?php foreach ($articulos as $k => $a): ?><li<?= $k > 8 ? ' hidden' : '' ?> data-m="<?= $a[0] ?>"><a href="<?= $e($a[2]) ?>" target="_blank" rel="noopener"><b><?= $a[3] ?><small><?= $a[3] === 1 ? 'visita' : 'visitas' ?></small></b><span><strong><?= $e($a[1]) ?></strong><em><?= $meses[$a[0]] ?> · <?= $a[4] ? 'apareció ' . $num($a[4]) . ' veces' : 'aún sin apariciones' ?></em></span></a></li><?php endforeach; ?></ul>
 <button type="button" class="mas">Ver los 31 artículos</button>
@@ -178,7 +220,7 @@ footer{background:var(--azul);color:#D6E0EC;padding-top:26px;padding-bottom:26px
 <p>En mayo el sitio anterior se llenó de páginas falsas de apuestas creadas por terceros. Bionext pasó de aparecer unas 4.000 veces al mes en Google a 338 en junio. Desde entonces el trabajo fue recuperar ese espacio.</p>
 <div class="tres">
 <div><h3>Octubre</h3><ul><li>Pusimos en línea el sitio nuevo, limpio y sin las páginas falsas.</li><li>Empezamos a publicar el plan editorial.</li></ul></div>
-<div><h3>Noviembre</h3><ul><li>Completamos los 20 artículos del plan.</li><li>Ampliamos 12 fichas de producto con usos, dosis, mezclas y preguntas frecuentes.</li><li>Recuperamos 27 enlaces antiguos de hojas técnicas y 2 de categorías que daban error.</li><li>Empezamos a contar los toques al botón de WhatsApp.</li><li>Revisamos con Google que el sitio no tenga alertas de seguridad.</li></ul></div>
+<div><h3>Noviembre</h3><ul><li>Completamos los 20 artículos que ustedes eligieron.</li><li>Ampliamos 12 fichas de producto con usos, dosis, mezclas y preguntas frecuentes.</li><li>Recuperamos 27 enlaces antiguos de hojas técnicas y 2 de categorías que daban error.</li><li>Empezamos a contar los toques al botón de WhatsApp.</li><li>Revisamos con Google que el sitio no tenga alertas de seguridad.</li></ul></div>
 <div><h3>Diciembre</h3><ul><li>Pedimos a Google que volviera a visitar las fichas que había dejado de mostrar. De las 12 que ampliamos, ya están 10.</li><li>Mejoramos el título y la descripción con que salen en Google los 11 artículos de mayo.</li><li>Preparamos el borrador del calendario agrícola 2027.</li></ul></div>
 </div>
 </section>
@@ -186,16 +228,30 @@ footer{background:var(--azul);color:#D6E0EC;padding-top:26px;padding-bottom:26px
 <section id="sigue" class="c oscura">
 <h2>Lo que vamos a trabajar</h2>
 <div class="tres">
-<div><h3>Apenas nos respondan</h3><ul><li><b>Publicar el calendario agrícola 2027</b><span>Es su artículo más visto y la gente ya empieza a buscar el del próximo año.</span></li><li><b>Corregir 6 fichas de producto</b><span>Para que el sitio y la hoja técnica digan lo mismo.</span></li></ul></div>
-<div><h3>Enero</h3><ul><li><b>Hacer que el sitio abra más rápido</b><span>Hoy cada página tarda alrededor de 2 segundos en empezar a responder.</span></li><li><b>Lograr que entren Zinc 10 % y Fulvic 90</b><span>Son las dos fichas ampliadas que Google aún no muestra.</span></li><li><b>Medir los títulos nuevos, el 21 de enero</b><span>Y ajustar los que no mejoren.</span></li></ul></div>
-<div><h3>Hasta febrero</h3><ul><li><b>Ampliar los artículos de mayo</b><span>Empezamos por cacao y banano. Tienen la mitad del contenido que los más recientes.</span></li><li><b>Mejorar la invitación a escribir por WhatsApp</b><span>Para convertir más visitas en consultas.</span></li><li><b>Proponerles nuevos temas</b><span>Ustedes los aprueban antes de que escribamos.</span></li></ul></div>
+<div><h3>Apenas nos respondan</h3><ul><li><b>Escribir los artículos que elijan</b><span>Se publican de forma espaciada, no todos el mismo día.</span></li><li><b>Publicar el calendario agrícola 2027</b><span>Es su artículo más visto y la gente ya empieza a buscar el del próximo año.</span></li><li><b>Corregir 6 fichas de producto</b><span>Para que el sitio y la hoja técnica digan lo mismo.</span></li></ul></div>
+<div><h3>Enero</h3><ul><li><b>Hacer que el sitio abra más rápido</b><span>Hoy cada página tarda alrededor de 2 segundos en empezar a responder.</span></li><li><b>Lograr que entren Zinc 10 % y Fulvic 90</b><span>Son las dos fichas ampliadas que Google aún no muestra.</span></li><li><b>Probar los formularios de contacto</b><span>No hay ninguno registrado; queremos confirmar que llegan bien a su correo.</span></li><li><b>Medir los títulos nuevos, el 21 de enero</b><span>Y ajustar los que no mejoren.</span></li></ul></div>
+<div><h3>Hasta febrero</h3><ul><li><b>Ampliar los artículos de mayo</b><span>Empezamos por cacao y banano. Tienen la mitad del contenido que los más recientes.</span></li><li><b>Mejorar la invitación a escribir por WhatsApp</b><span>Y que todos los mensajes lleguen con el saludo que dice de dónde vienen.</span></li></ul></div>
 </div>
 </section>
 
-<section id="ustedes" class="c s" style="padding-bottom:0">
-<h2>Lo que necesitamos de ustedes</h2>
-<p>Marquen sus respuestas y al final toquen «Enviar por WhatsApp». Pueden responder solo una parte y seguir después desde el mismo equipo.</p>
 <form id="f">
+<section id="temas" class="c">
+<div class="cab"><div><h2>Elijan los próximos artículos</h2><p>Su plan de SEO es de 6 meses y ustedes deciden qué se escribe. Del primer grupo de 30 temas eligieron 20, y ya están publicados. Este es el segundo grupo: marquen «Sí» en los que quieren y «No» en los que no.</p></div>
+<div class="filtros"><button type="button" id="todos">Marcar todos «Sí»</button><button type="button" id="limpiar">Borrar selección</button></div></div>
+<p class="nota">El número indica cuántas veces apareció Bionext en Google con ese tema en el último año, en Ecuador.</p>
+<?php $k = 0; foreach ($temas as $grupo => $lista): ?>
+<h3><?= $e($grupo) ?></h3>
+<div class="lista"><?php foreach ($lista as $t): $k++; ?>
+<fieldset class="tema" data-n="<?= $k ?>" data-t="<?= $e($t[0]) ?>"><legend><?= $k ?>. <?= $e($t[0]) ?></legend><small><?= $e(implode(' · ', array_filter([$t[1] ? 'Apareció ' . $num($t[1]) . ' veces' : '', $t[2]]))) ?></small>
+<div class="sn"><label><input type="radio" name="t<?= $k ?>" value="Sí"><span>Sí</span></label><label><input type="radio" name="t<?= $k ?>" value="No"><span>No</span></label></div></fieldset><?php endforeach; ?></div>
+<?php endforeach; ?>
+<h3><label for="otros">¿Falta algún tema?</label></h3>
+<textarea id="otros" name="otros" rows="3" placeholder="Por ejemplo: un producto que quieran vender más o una pregunta que sus clientes repiten"></textarea>
+</section>
+
+<section id="ustedes" class="c s">
+<h2>Datos por confirmar</h2>
+<p>Marquen sus respuestas y toquen «Enviar por WhatsApp»: llegan junto con los artículos que eligieron. Pueden responder solo una parte y seguir después desde el mismo equipo.</p>
 <h3>Calendario agrícola 2027</h3>
 <div class="pre"><?php foreach ($calendario as $i => $q): $n = "c$i"; ?>
 <fieldset class="q<?= $q[2] ? '' : ' ancha' ?>" data-t="<?= $e($q[0]) ?>"><legend><?= $e($q[0]) ?></legend><p><?= $e($q[1]) ?></p>
@@ -210,9 +266,9 @@ footer{background:var(--azul);color:#D6E0EC;padding-top:26px;padding-bottom:26px
 <div class="ops"><label><input type="radio" name="<?= $n ?>" value="<?= $e($q[2]) ?> (sitio)"><span><small>En el sitio</small><?= $e($q[2]) ?></span></label><label><input type="radio" name="<?= $n ?>" value="<?= $e($q[3]) ?> (hoja técnica)"><span><small>En la hoja técnica</small><?= $e($q[3]) ?></span></label><label><input type="radio" name="<?= $n ?>" value="Otro dato" data-otra><span><small>Ninguno</small>Otro dato</span></label></div>
 <textarea name="<?= $n ?>t" rows="1" aria-label="<?= $e("$prod, $q[1]") ?>: dato correcto" placeholder="Escriba el dato correcto" hidden></textarea></fieldset><?php endforeach; ?></div>
 <?php endforeach; ?></div>
-<div class="envio"><span id="cuenta" aria-live="polite">0 de <?= $total ?> respondidas</span><progress id="prog" max="<?= $total ?>" value="0" aria-label="Avance"></progress><button class="boton" type="submit" disabled>Enviar por WhatsApp</button></div>
-</form>
 </section>
+<div class="envio c"><span id="cuenta" aria-live="polite"></span><progress id="prog" max="<?= $total + $nTemas ?>" value="0" aria-label="Avance"></progress><button class="boton" type="submit" disabled>Enviar por WhatsApp</button></div>
+</form>
 </main>
 <footer><div class="c"><img src="/informes/assets/creativeweb-blanco.png" alt="Creative Web"><span>Otavalo, Ecuador · diciembre de 2026</span><a href="logout.php">Salir</a></div></footer>
 <script>
@@ -229,12 +285,19 @@ mas.onclick=()=>{lis.forEach(l=>l.hidden=false);mas.hidden=true;lis[9].querySele
 const f=document.getElementById('f'),K='bionext-informe-2026-12';
 const leer=q=>{const r=q.querySelector('input:checked'),t=q.querySelector('textarea'),x=t.value.trim();if(!q.querySelector('input'))return x;if(!r)return'';return 'otra' in r.dataset?(x?r.value+': '+x:''):r.value};
 const pintar=()=>{let n=0;$$('.q',f).forEach(q=>{const r=q.querySelector('input:checked');if(q.querySelector('input'))q.querySelector('textarea').hidden=!(r&&'otra' in r.dataset);const ok=!!leer(q);q.classList.toggle('ok',ok);n+=ok});
-document.getElementById('cuenta').textContent=n+' de <?= $total ?> respondidas';document.getElementById('prog').value=n;f.querySelector('.boton').disabled=!n};
+const m=$$('.tema input:checked',f).length;document.getElementById('cuenta').textContent='Artículos: '+m+' de <?= $nTemas ?> · Datos: '+n+' de <?= $total ?>';document.getElementById('prog').value=n+m;f.querySelector('.boton').disabled=!(n+m||f.elements.otros.value.trim())};
+const guardar=()=>{pintar();try{localStorage.setItem(K,JSON.stringify(Object.fromEntries(new FormData(f))))}catch(e){}};
+document.getElementById('todos').onclick=()=>{$$('.tema input[value="Sí"]',f).forEach(x=>x.checked=true);guardar()};
+document.getElementById('limpiar').onclick=()=>{$$('.tema input',f).forEach(x=>x.checked=false);guardar()};
 try{const g=JSON.parse(localStorage.getItem(K)||'{}');for(const[k,v]of Object.entries(g)){const c=f.elements[k];if(c)c.value=v}}catch(e){}
 pintar();
-f.addEventListener('input',()=>{pintar();try{localStorage.setItem(K,JSON.stringify(Object.fromEntries(new FormData(f))))}catch(e){}});
+f.addEventListener('input',guardar);
 f.addEventListener('change',e=>{if(e.target.dataset&&'otra' in e.target.dataset)e.target.closest('.q').querySelector('textarea').focus()});
-const mensaje=()=>{const l=$$('.q',f).map(q=>[q.dataset.t,leer(q)]).filter(x=>x[1]);return 'Hola Santiago, estas son las respuestas de Bionext:\n\n'+l.map(x=>'• '+x[0]+': '+x[1]).join('\n')};
+const mensaje=()=>{const T=v=>$$('.tema',f).filter(x=>x.querySelector('input[value="'+v+'"]:checked')),si=T('Sí'),no=T('No'),o=f.elements.otros.value.trim(),l=$$('.q',f).map(q=>[q.dataset.t,leer(q)]).filter(x=>x[1]),p=['Hola Santiago, estas son las respuestas de Bionext.'];
+if(si.length)p.push('*Artículos que SÍ ('+si.length+'):*\n'+si.map(x=>x.dataset.n+'. '+x.dataset.t).join('\n'));
+if(no.length)p.push('*Artículos que NO ('+no.length+'):* '+no.map(x=>x.dataset.n).join(', '));
+if(o)p.push('*Otros temas:* '+o);
+if(l.length)p.push('*Datos:*\n'+l.map(x=>'• '+x[0]+': '+x[1]).join('\n'));return p.join('\n\n')};
 f.addEventListener('submit',e=>{e.preventDefault();window.open('https://wa.me/593999174980?text='+encodeURIComponent(mensaje()),'_blank','noopener')});
 </script>
 </body></html>
