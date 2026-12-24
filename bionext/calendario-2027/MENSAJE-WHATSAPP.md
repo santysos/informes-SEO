@@ -10,7 +10,9 @@ En resumen:
 • Las visitas desde Google en Ecuador pasaron de unas 30 por semana a cerca de 60.
 • 111 de las 118 páginas del sitio ya están en Google. El 20 de noviembre eran 36.
 
-Ahí también está lo que vamos a trabajar en enero y febrero. Para avanzar necesito su ayuda con dos cosas, se las envío enseguida.
+Ahí también está lo que vamos a trabajar hasta febrero. Para avanzar necesito su ayuda: al final del informe hay unas preguntas cortas sobre el calendario 2027 y los datos de 6 productos. Marcan las respuestas y me llegan por WhatsApp.
+
+# Solo si prefieren responder por chat y no en el informe
 
 ## 2. Calendario 2027
 *1. Calendario agrícola 2027*
